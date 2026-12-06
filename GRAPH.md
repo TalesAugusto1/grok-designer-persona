@@ -38,6 +38,14 @@ graphify path "principles/motion.md" "skills/emil-design-eng/SKILL.md"   # short
 graphify section "MOT-7"          # print the text of a Markdown section (use after a query)
 ```
 
+If a word matches many nodes in different files (for example `motion` matches 55 headings, mostly Hallmark theme files), graphify exits 3 with an "Ambiguous" list. Start from the node you mean with `--seed`, or use a more specific word:
+
+```bash
+graphify query "motion rules" --seed principles/motion.md --budget 500 --depth 1
+graphify query "contrast" --budget 600 --depth 1      # finds A11Y-1 plus the Astryx contrast spec
+graphify query "logo" --budget 600 --depth 1          # finds logo-v3-NOTES.md, brand-logo.md
+```
+
 If `query` is truncated, lower `--depth` or raise `--budget`. Never read `graph.json` or `graph.html` whole.
 
 ## Limits
