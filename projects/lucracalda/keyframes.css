@@ -1,0 +1,54 @@
+/* Union of @keyframes from the v4 JSX export headers */
+@keyframes enter-up {
+  from { opacity: 0; transform: translateY(8px) }
+}
+
+@keyframes pop-in {
+  from { opacity: 0; transform: scale(0.95) }
+}
+
+@keyframes v4-bar-grow {
+  from { transform: scaleX(0) }
+  to { transform: scaleX(1) }
+}
+
+@keyframes v4-rise {
+  from { opacity: 0; transform: translateY(10px) }
+  to { opacity: 1; transform: none }
+}
+
+@keyframes v4-pop {
+  0% { opacity: 0; transform: scale(0.6) }
+  70% { opacity: 1; transform: scale(1.06) }
+  100% { opacity: 1; transform: scale(1) }
+}
+
+@keyframes v4-float {
+  0%, 100% { transform: translateY(0) }
+  50% { transform: translateY(-4px) }
+}
+
+@keyframes v4-reveal {
+  from { clip-path: inset(0 100% 0 0) }
+  to { clip-path: inset(0 0 0 0) }
+}
+
+@keyframes v4-shimmer {
+  0% { transform: translateX(-120%) }
+  60%, 100% { transform: translateX(260%) }
+}
+
+@keyframes v4-nudge {
+  0%, 70%, 100% { transform: translateX(0) }
+  80% { transform: translateX(3px) }
+  90% { transform: translateX(-1px) }
+}
+
+@keyframes v4-pulse {
+  0%, 100% { transform: scale(1); opacity: 1 }
+  50% { transform: scale(1.18); opacity: 0.55 }
+}
+
+@keyframes blur-swap {
+  from { opacity: 0.4; filter: blur(2px) }
+}

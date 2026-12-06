@@ -1,0 +1,13 @@
+# LucraCalda project notes
+
+Text artifacts only. Binaries stay on the original box (referenced by path, not copied):
+
+| Asset | Path on the box |
+|---|---|
+| Logo v3 directions board (PNG/SVG) and the three direction folders | `/workspace/precifica-doces-design/logo/v3/` (`lucracalda-v3-directions.png`, `A-balanca/`, `B-preco-circulado/`, `C-brigadeiro/`) |
+| v4 reference screens (6 PNGs at 2x) and OpenPaper JSX export | `/workspace/team/handoff/lucracalda-v4/screens/`, `.../code/` |
+| OpenPaper file | "Precifica Doces — Redesign mobile" on Tales's PC, page "Redesign v4 · Visual" (and "Auth v4.1" once Cursor creates it) |
+
+Files here: [auth review and Cursor prompts](auth-v4-review.md), [v4 handoff](HANDOFF.md), [tokens.css](tokens.css), [tokens.json](tokens.json), [keyframes.css](keyframes.css), [logo v3 notes](logo-v3-NOTES.md), [logo v2 critique](lucracalda-critique.md), [Instagram identity](instagram-identity.md).
+
+Status (2026-12-06): v4 approved and handed to Dev; logo direction B "Preço circulado" recommended, not yet chosen; auth login title decided "Que bom te ver de novo"; auth visual layer decided "Caderno + marca d'água Ateliê" (prompt written, Cursor is applying).

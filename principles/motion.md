@@ -1,0 +1,125 @@
+# Motion
+
+Related: [ui-craft.md](ui-craft.md), [accessibility.md](accessibility.md), [anti-slop-audit.md](anti-slop-audit.md). Applied: [auth background layer and animation spec](../projects/lucracalda/auth-v4-review.md), [keyframes](../projects/lucracalda/keyframes.css).
+
+Source keys: **EMIL** = [skills/emil-design-eng/SKILL.md](../skills/emil-design-eng/SKILL.md); **EMIL-PERF** = [sources/emil-kowalski-skills/performance-cheatsheet.md](../sources/emil-kowalski-skills/performance-cheatsheet.md); **ANTI** = [skills/design-anti-slop-and-craft/SKILL.md](../skills/design-anti-slop-and-craft/SKILL.md); **NOTES** = [sources/design-tools/NOTES.md](../sources/design-tools/NOTES.md) (Hairline's ten rules, MIT); **TASTE** = [taste-skill motion.md](../sources/new-short-insiderforce/taste-skill/references/motion.md); **IMP** = [Impeccable animate.md](../sources/new-short-insiderforce/impeccable/reference/animate.md).
+
+### MOT-1 Ask first: should it animate at all? By frequency: 100+/day none, tens/day remove…
+
+Ask first: should it animate at all? By frequency: 100+/day none, tens/day remove or reduce, occasional standard, rare/first-time may delight. Never animate keyboard-initiated actions.
+
+_Source:_ EMIL "Animation Decision Framework" 1
+
+### MOT-2 Every animation needs a purpose: spatial consistency, state indication,…
+
+Every animation needs a purpose: spatial consistency, state indication, explanation, feedback, preventing jarring change. "It looks cool" on a frequent surface is not one.
+
+_Source:_ EMIL framework 2; IMP animate.md intro ("decoration without purpose is animation debt")
+
+### MOT-3 Easing: entering/exiting = ease-out
+
+Easing: entering/exiting = ease-out; moving on screen = ease-in-out; hover/color = ease; constant motion = linear. Use custom curves (`cubic-bezier(0.23,1,0.32,1)`), never ease-in on UI.
+
+_Source:_ EMIL framework 3
+
+### MOT-4 Durations: press 100-160ms, tooltips 125-200ms, dropdowns 150-250ms,…
+
+Durations: press 100-160ms, tooltips 125-200ms, dropdowns 150-250ms, modals/drawers 200-500ms; UI stays under 300ms. Exit faster than enter.
+
+_Source:_ EMIL framework 4, "Review Checklist"
+
+### MOT-5 Springs only for drag with momentum, interruptible gestures and decorative…
+
+Springs only for drag with momentum, interruptible gestures and decorative "alive" elements; keep bounce 0.1-0.3 (`duration: 0.5, bounce: 0.2`).
+
+_Source:_ EMIL "Spring Animations"
+
+### MOT-6 Two clocks: about 700ms ease-out for a discrete choice
+
+Two clocks: about 700ms ease-out for a discrete choice; a spring only for a continuous, moving target. Nothing linear without a reason.
+
+_Source:_ NOTES (Hairline rule 8); ANTI §5
+
+### MOT-7 Animate only transform and opacity
+
+Animate only `transform` and `opacity`; never width, height, top, left, padding, margin; never `transition: all`.
+
+_Source:_ EMIL "Performance Rules"; ANTI §4
+
+### MOT-8 Use CSS transitions (not keyframes) for interruptible, rapidly triggered UI
+
+Use CSS transitions (not keyframes) for interruptible, rapidly triggered UI; CSS animations beat JS under load; WAAPI for programmatic CSS animation.
+
+_Source:_ EMIL "Use CSS transitions over keyframes", "CSS animations beat JS under load"
+
+### MOT-9 At most one entrance per screen: short fade-and-rise (opacity 0 to 1, translateY…
+
+At most one entrance per screen: short fade-and-rise (opacity 0 to 1, translateY 8px to 0, 300ms ease-out) with stagger 30-80ms, non-uniform (0/50/90/120/150). Never block interaction during stagger.
+
+_Source:_ EMIL "Stagger Animations"; ANTI §4
+
+### MOT-10 Stagger by distance from the point of contact, not by list index
+
+Stagger by distance from the point of contact, not by list index.
+
+_Source:_ NOTES (Hairline rule 2)
+
+### MOT-11 Loops sleep when settled, offscreen, or while the person types
+
+Loops sleep when settled, offscreen, or while the person types; no private `requestAnimationFrame` loop that never stops.
+
+_Source:_ ANTI §4; NOTES (Hairline rule 7)
+
+### MOT-12 Decorative springy or mouse-tracking motion is acceptable only because it is…
+
+Decorative springy or mouse-tracking motion is acceptable only because it is decorative; never on functional data (a bank graph).
+
+_Source:_ EMIL "Spring-based mouse interactions"
+
+### MOT-13 Asymmetric timing: slow where the user is deciding (hold-to-delete 2s linear),…
+
+Asymmetric timing: slow where the user is deciding (hold-to-delete 2s linear), fast where the system responds (200ms ease-out release).
+
+_Source:_ EMIL "Asymmetric enter/exit timing"
+
+### MOT-14 clip-path: inset() is an animation tool: reveals, hold-to-delete, tab colour…
+
+`clip-path: inset()` is an animation tool: reveals, hold-to-delete, tab colour transitions, comparison sliders.
+
+_Source:_ EMIL "clip-path for Animation"
+
+### MOT-15 Match motion to the product's personality: playful can bounce
+
+Match motion to the product's personality: playful can bounce; a professional dashboard is crisp.
+
+_Source:_ EMIL "Cohesion matters"
+
+### MOT-16 One authored motion moment beats repeated section reveals
+
+One authored motion moment beats repeated section reveals; scrolling should move nothing except a deliberately dealt moment; each motion is named with a purpose in the plan and cut if it has none. Content must read whole at rest.
+
+_Source:_ IMP animate.md "Visitor mode"; TASTE "The rule: every page moves, in three places" (adapted: for a mobile app keep only the idea of purpose + one moment)
+
+### MOT-17 Debug in slow motion (2-5x) and frame by frame
+
+Debug in slow motion (2-5x) and frame by frame; test touch interactions on real devices.
+
+_Source:_ EMIL "Debugging Animations"
+
+### MOT-18 Keep pointer-following isometric figures (Hairline) off a mobile product UI
+
+Keep pointer-following isometric figures (Hairline) off a mobile product UI; clamp reach, one highlight at a time, designed rest state.
+
+_Source:_ ANTI §5; NOTES (Hairline rules 3-5)
+
+### MOT-19 Touch devices: gate hover motion behind @media (hover: hover) and (pointer: fine)
+
+Touch devices: gate hover motion behind `@media (hover: hover) and (pointer: fine)`.
+
+_Source:_ EMIL "Touch device hover states"
+
+### MOT-20 Background ornament (notebook ruling, watermark pattern, hand-drawn circle) must…
+
+Background ornament (notebook ruling, watermark pattern, hand-drawn circle) must come from her world, stay under about 6% behind fields, pause while typing, and never change text contrast.
+
+_Source:_ [auth review](../projects/lucracalda/auth-v4-review.md) (visual layer); [skills/rian-dutra-design/SKILL.md](../skills/rian-dutra-design/SKILL.md) 9

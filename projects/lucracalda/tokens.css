@@ -1,0 +1,104 @@
+/* LucraCalda v4 design tokens (from OpenPaper file 'Precifica Doces — Redesign mobile', page p-4-0).
+   Source of truth: the --v3-* set. v4 JSX references ONLY these (plus hard-coded hexes listed at the bottom).
+   The file-wide token list also contains legacy --color-*, --text-*, --spacing-*, --radius-* and --v5-* tokens;
+   they are NOT used by the v4 artboards and are kept at the end, commented out, for reference only. */
+:root {
+  --v3-canvas: #FAF7F2;
+  --v3-surface: #FFFFFF;
+  --v3-surface-subtle: #F3EDE4;
+  --v3-border: #E6DDD1;
+  --v3-border-subtle: #EFE8DE;
+  --v3-espresso: #1C120E;
+  --v3-espresso-soft: #2C1E18;
+  --v3-ink-muted: #6E5D53;
+  --v3-carmim: #C42B56;
+  --v3-carmim-soft: #FCEBF0;
+  --v3-emerald: #157347;
+  --v3-emerald-soft: #E4F4EC;
+  --v3-emerald-vivid: #34D399;
+  --v3-copper: #B86B23;
+  --v3-copper-soft: #FBF0E1;
+  --v3-font-display: 'Fraunces', Georgia, serif;
+  --v3-font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  /* Recommended addition for small copper text on light backgrounds (contrast fix): */
+  --v5-copper-ink: #8F4F14;
+  /* Not a token in the file: pressed state for carmim buttons (from v5 work, optional) */
+  --v5-carmim-pressed: #A3224A;
+}
+
+/* Fonts: Fraunces 600/700 (display, opsz axis) + Plus Jakarta Sans 500/600/700/800 (UI). */
+/* Keyframes used by v4 (ported from the JSX export header): enter-up, pop-in, blur-swap, v4-bar-grow, v4-rise, v4-pop, v4-pulse, v4-float, v4-reveal, v4-shimmer, v4-nudge. Respect prefers-reduced-motion. */
+
+/* ---- NOT USED BY V4 (reference only) ----
+   --color-background: #FFF8F1;
+   --color-surface: #FFFFFF;
+   --color-surface-muted: #FBEEE1;
+   --color-border: #F0DFCE;
+   --color-text: #3B2418;
+   --color-text-muted: #7A5A48;
+   --color-primary: #E8577A;
+   --color-primary-strong: #C9405F;
+   --color-primary-soft: #FDE6EC;
+   --color-on-primary: #FFFFFF;
+   --color-success: #7BB37A;
+   --color-success-strong: #3F7A3E;
+   --color-success-soft: #E8F3E5;
+   --color-warning: #E9A23B;
+   --color-warning-soft: #FCEFD6;
+   --color-whatsapp: #25D366;
+   --color-whatsapp-ink: #0B3D20;
+   --v5-disabled-bg: #EDE6DC;
+   --v5-disabled-ink: #6E5D53;
+   --font-display: 'Baloo 2', system-ui, sans-serif;
+   --font-sans: Inter, system-ui, sans-serif;
+   --text-xs: 13px;
+   --text-sm: 14px;
+   --text-base: 16px;
+   --text-lg: 18px;
+   --text-xl: 22px;
+   --text-2xl: 28px;
+   --text-3xl: 34px;
+   --font-weight-regular: 400;
+   --font-weight-medium: 500;
+   --font-weight-semibold: 600;
+   --font-weight-bold: 700;
+   --font-weight-extrabold: 800;
+   --tracking-tight: -0.01em;
+   --tracking-normal: 0em;
+   --tracking-wide: 0.06em;
+   --leading-xs: 16px;
+   --leading-sm: 20px;
+   --leading-base: 24px;
+   --leading-lg: 26px;
+   --leading-xl: 28px;
+   --leading-2xl: 32px;
+   --leading-3xl: 38px;
+   --opacity-muted: 60%;
+   --opacity-disabled: 40%;
+   --breakpoint-sm: 360px;
+   --breakpoint-md: 768px;
+   --container-mobile: 360px;
+   --container-sm: 480px;
+   --spacing-1: 4px;
+   --spacing-2: 8px;
+   --spacing-3: 12px;
+   --spacing-4: 16px;
+   --spacing-5: 20px;
+   --spacing-6: 24px;
+   --spacing-8: 32px;
+   --spacing-touch: 48px;
+   --spacing-touch-lg: 56px;
+   --v5-page-x: 20px;
+   --v5-touch: 44px;
+   --v5-btn-h: 48px;
+   --radius-sm: 10px;
+   --radius-md: 16px;
+   --radius-lg: 24px;
+   --radius-full: 999px;
+   --v5-radius-tile: 12px;
+   --v5-radius-card: 20px;
+*/
+
+/* ---- Hard-coded hexes in v4 JSX that are NOT tokens (consider tokenizing) ----
+   #4A2A1C (espresso lifted border/track, x23), #E59A46 (copper-on-dark, x16), #B9A89D (muted on dark, x13),
+   #E06D85 / #E26A8A (carmim-on-dark bar), #D9CFC3, #EFE0CB, #F3E6DA, #CFC0B5, #F2C14E (trufa yellow), #3E6FA3 (laticinios dot) */

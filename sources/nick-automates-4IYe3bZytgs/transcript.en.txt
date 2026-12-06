@@ -1,0 +1,24 @@
+Claude can now design websites like a
+pro and all it takes are five free
+plugins. The first is Asterix. It's the
+design system that Meta built for over
+13,000 of its own apps, so Claude
+designs with the same components and
+systems that Meta's engineers use. The
+second is Hallmark with over 40,000
+stars on GitHub, which gives us Claude
+50 premium design themes to build from,
+so nothing it makes will ever look vibe
+coded again. The third is 21st Dev MCP,
+which gives Claude access to over 10,000
+premium UI components and templates for
+apps and websites. The fourth is
+Hairline, which teaches Claude the 10
+design rules behind those clean line
+animations that react to your cursor.
+And finally, there's Unslop, which goes
+through your finished project, catches
+every telltale sign of AI design, and
+rebuilds each screen in nine steps just
+like a real designer. Everything is down
+below. Just check the pinned comment.
