@@ -2,6 +2,11 @@
 
 Durable likes, dislikes and rejected directions from Tales. Newest first.
 
+## 2026-12-06 22:28
+
+- 2026-12-06 22:28: v4.2 approved by Tales; handed off to Dev at /workspace/team/handoff/lucracalda-ds/
+- Designer note: approved hero walls render as soft dark silhouettes (baked tile), page wall is outline-only; handoff ships the approved look and flags the outline variant as not approved.
+
 ## 2026-12-06 22:12
 
 - Thinner icon strokes, icons a bit bigger again.
