@@ -2,6 +2,14 @@
 
 Durable likes, dislikes and rejected directions from Tales. Newest first.
 
+## 2026-12-06 23:26
+
+- Money Maker answered the desktop questions: remove the R$ 19,00 / taxa-de-um-pedido line (use "R$ 19,90/mês. Cancele quando quiser."); Conta & Pro is one page with no top bar; keep the phone mock until the web app ships; 1024 breakpoint confirmed (mobile v4.2 below); one quiet sidebar "Passe para o Pro" card, free plan only.
+
+## 2026-12-06 23:21
+
+- 2026-12-06 23:21: desktop direction approved; drawing remaining desktop screens.
+
 ## 2026-12-06 23:10
 
 - Tales wants a web/desktop version; direction pass on landing, login, preço da receita (2026-12-06 23:10: Tales wants a web/desktop version; direction pass on landing, login, preço da receita). Notes: projects/lucracalda/web-v4.2.md.

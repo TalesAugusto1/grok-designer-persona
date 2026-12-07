@@ -44,9 +44,54 @@ ANT-15 (cream + serif rebound): kept as deliberate brand choices (ANT-9 / ANT-15
 - OpenPaper ignores `position: relative`; absolute children resolve against the artboard. Two floating cards on the landing therefore use artboard coordinates (left 640 / 652). Donut centre text is SVG text, notch is in flow.
 - Wall tiles are the baked frosted tiles used in v4.2 mobile (hero) and the live paper tile with veil (paper sections).
 
-## Open questions (for Money Maker, product/scope)
+## Decided (Money Maker, 2026-12-06 23:26)
+1. Landing: the "taxa de um pedido" / R$ 19,00 fee strip is removed from 01-landing (and from every new frame). The honest line under the plans heading is "R$ 19,90/mês. Cancele quando quiser."
+2. Conta & Pro is one page. No top bar: the sidebar footer (avatar + plano) holds the account.
+3. Landing hero keeps the phone mock for now. TODO: replace it with a real screenshot of the web app once the web app ships.
+4. Breakpoint 1024 confirmed. Below 1024, use the mobile v4.2 layouts.
+5. Upsell: one quiet "Passe para o Pro" card in the sidebar, free plan only, hidden for Pro (19-pro-ativado shows a green "LucraCalda Pro" card instead). The paywall stays the main upsell.
+
+## Round 2 · remaining desktop screens (2026-12-06 23:21, after Tales's "ok")
+Positions on page p-b-0: auth row y=3300, onboarding + app row y=4500, assinatura + legal row y=6000 (1600 px apart). Rebuild any screen with `python3 /workspace/scripts/web_build.py <key>`, then export with `web_export.py [keys]`, which also refreshes the overview.
+| PNG | Screen | Layout |
+|---|---|---|
+| 04-login-erro | Login · erro | split, espresso |
+| 05-login-carregando | Login · carregando | split, espresso |
+| 06-cadastro | Cadastro | split, emerald (white wall) |
+| 07-cadastro-erro | Cadastro · erro | split, emerald |
+| 08-recuperar-senha | Recuperar senha | split, copper-ink 8F4F14; "Como funciona" steps card sits where Login has the recipe card |
+| 09-enviamos-link | Enviamos um link | split, copper-ink |
+| 10-nova-senha | Nova senha | split, copper-ink |
+| 11-link-expirado | Link expirado | split, copper-ink |
+| 12-onboarding | Onboarding (step 2 of 3) | split: brand panel with steps + live "Seu 1º doce" card, sliders on the right |
+| 13-receitas | Receitas | shell: 4 KPI cards, 3-up recipe grid, dashed "Quarta receita" limit card |
+| 14-ingredientes | Ingredientes | shell: 8-col table + 4-col espresso Modo Mercado panel |
+| 15-tabela-zap | Tabela & Zap | shell: 8-col poster preview + 4-col settings and send-to lists |
+| 16-conta-pro | Conta & Pro | shell: kitchen + account cards, espresso Pro card on the right |
+| 17-paywall | Paywall | 600 modal over Receitas, 55% espresso dim |
+| 18-assinatura-gratis-vs-pro | Grátis vs Pro | shell: espresso band, comparison table + checkout card |
+| 19-pro-ativado | Pro ativado | shell: emerald status band, summary (Pix) + first alert |
+| 20-pendente | Pendente | shell: copper status band, timeline + summary |
+| 21-falha | Falha | shell: carmim-pressed A3224A status band, summary (Mastercard •••• 1234) + Pix CTA |
+| 22-termos / 23-privacidade | Legal drafts | site nav, sticky 3-col index + 8-col white reading sheet (18/30, 640 measure), "Rascunho — revisão pendente" badge, site footer |
+
+Round 2 decisions:
+1. One template per family. Auth and onboarding use the Login split (panel 708 + form card 5 col). The panel colour follows the mobile v4.2 heroes: espresso for login, emerald for cadastro, copper-ink for recovery. App pages use the 248 sidebar with 8 + 4 columns, and the right 4 columns always hold the one rich espresso panel (ticket, Modo Mercado, poster, Pro card).
+2. Assinatura states live inside the app shell (Conta & Pro active), with a coloured, frosted status band as the one colour moment and a 6 + 6 summary/next-step row. Payment rules: Pix kept everywhere ("Pague com Pix, cartão ou saldo Mercado Pago"); the stored method is shown (Pix / Mastercard •••• 1234); no 4821.
+3. The paywall is a centred modal over Receitas, not a full page. The free limit also shows as a dashed "Quarta receita" card in the grid, so the limit is visible before the modal.
+
+Sample data added for desktop (not in mobile): Morango, Polpa de maracujá and Pote 250 ml in Ingredientes; Trufa formats (Caixa 6 R$ 25,00, Kit 50 R$ 175,00, iFood R$ 4,38); and KPI values (35% average margin, computed from the 3 recipes).
+
+## Open questions (round 1, all answered on 23:26, see Decided)
 1. Is the desktop landing allowed to claim "A taxa de um pedido já paga cerca de um mês de Pro"? (R$ 19,00 vs R$ 19,90; sentence is new copy, mobile only showed the numbers.)
 2. Sidebar item "Conta & Pro": one page with both, or separate? And does the web app need a top bar (shop name, avatar) or is the sidebar footer enough?
 3. Is a real browser screenshot of the app preferred over the phone mock in the hero once Dev ships the web app?
 4. Breakpoint policy: confirm 1024 as the tablet/desktop switch (the 1024–1279 behaviour above is rules only, not drawn).
 5. Free-plan nudge in the sidebar ("Passe para o Pro…"): keep, or leave upsell to the Pro paywall only?
+
+
+## Pending (round 2, for Money Maker)
+1. Should the onboarding be drawn as all 3 desktop steps? Only step 2 is drawn.
+2. Should the KPI row on Receitas (margem média, sua hora, lucro por lote, plano) ship in v1, or is it scope creep?
+3. In Tabela & Zap, "Mandar para" lists (Meu status, Clientes, Família): is this real WhatsApp list support, or just a share sheet?
+4. Should Assinatura states stay in the shell, or be standalone pages (e.g. the Mercado Pago return URL)?
