@@ -1,4 +1,6 @@
-# LucraCalda v4.2 · Web (desktop) · direction pass
+# LucraCalda v4.2 · Web (desktop)
+
+**Approved by Tales, 2026-12-07 01:12 (America/Sao_Paulo).** His message: "perefect, aproved" — after the split-panel outline wall and the seam-fade fix (fade centered on the coloured panel's real right edge). The 1440 set (frames 00–23 plus `later-13-receitas-kpi`) is approved. No polish pass requested. Dev handoff addendum: `/workspace/team/handoff/lucracalda-ds/DESKTOP.md`.
 
 2026-12-06 23:10 BRT. OpenPaper file 01M94PM2NGRPY9PHMACCYYTAK9, page "Redesign v4.2 · Web" (p-b-0). Direction only: no polish round until Tales says go.
 Trigger (Tales, authorization pt52u): "we have only mobile design, we should also have the web version."
@@ -64,9 +66,9 @@ Positions on page p-b-0: auth row y=3300, onboarding + app row y=4500, assinatur
 | 10-nova-senha | Nova senha | split, copper-ink |
 | 11-link-expirado | Link expirado | split, copper-ink |
 | 12-onboarding | Onboarding (step 2 of 3) | split: brand panel with steps + live "Seu 1º doce" card, sliders on the right |
-| 13-receitas | Receitas | shell: 4 KPI cards, 3-up recipe grid, dashed "Quarta receita" limit card |
+| 13-receitas | Receitas | shell: 3-up recipe grid (no KPI row; old version in later-13-receitas-kpi), dashed "Quarta receita" limit card |
 | 14-ingredientes | Ingredientes | shell: 8-col table + 4-col espresso Modo Mercado panel |
-| 15-tabela-zap | Tabela & Zap | shell: 8-col poster preview + 4-col settings and send-to lists |
+| 15-tabela-zap | Tabela & Zap | shell: 8-col poster preview + 4-col settings and one "Mandar no WhatsApp" button |
 | 16-conta-pro | Conta & Pro | shell: kitchen + account cards, espresso Pro card on the right |
 | 17-paywall | Paywall | 600 modal over Receitas, 55% espresso dim |
 | 18-assinatura-gratis-vs-pro | Grátis vs Pro | shell: espresso band, comparison table + checkout card |
@@ -96,7 +98,7 @@ Sample data added for desktop (not in mobile): Morango, Polpa de maracujá and P
 3. **15-tabela-zap**: the "Mandar para" chips (Meu status / Clientes / Família) are gone, and so is the duplicate header button "Enviar no Zap". One primary button, "Mandar no WhatsApp", sits in the settings column under "COMPARTILHAR". For Dev: open a `wa.me` link with the table text (URL-encoded), and call `navigator.share` on mobile when available. "Copiar texto" stays as the ghost button in the header.
 4. **18-21 Assinatura**: stays inside the app shell. 19, 20 and 21 (Mercado Pago return states) carry the annotation "Rota /assinatura/retorno" and their artboard names end in "/assinatura/retorno".
 
-## Round 3: icon wall fix on the split-panel template (Tales, 23:40 on 2026-12-06)
+## Round 3: icon wall fix on the split-panel template (Tales, about 23:40 on 2026-12-06)
 Applies to 02, 04, 05, 06, 07, 08, 09, 10, 11, 12 (all use the split panel). 03 is not a split panel (the price screen), so it is unchanged. 01, 22 and 23 keep the old wall on purpose (not a split panel).
 - Both sides use one stroke-only wall (`src/wwall.py`): 5 Lucide icons (lucide-static 1.88, ISC): `cake-slice`, `cookie`, `tag`, `receipt-text`, `percent`. fill none, stroke-width 1.5 in the 24 grid, round caps and joins, icon size 40 px (about 2.5 px rendered), seeded rotations of -14 to 14 degrees. The tag's filled dot became a stroke dot.
 - Colour: white on the coloured panel, espresso on the paper side, both at 0.12 opacity (set once per layer, so crossing strokes never double up).

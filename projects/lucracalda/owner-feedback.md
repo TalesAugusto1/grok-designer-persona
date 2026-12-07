@@ -2,6 +2,11 @@
 
 Durable likes, dislikes and rejected directions from Tales. Newest first.
 
+## 2026-12-07 01:12 (desktop v4.2 approved)
+
+- **Desktop v4.2 approved by Tales, 2026-12-07 01:12** (America/Sao_Paulo). His message: "perefect, aproved", after reviewing the cadastro split panel with the outline wall and the seam fade centered on the green edge. The full 1440 set is approved (frames 00–23, including the archived `later-13-receitas-kpi` frame, which stays out of v1). No polish pass requested.
+- Handoff addendum for Dev: `/workspace/team/handoff/lucracalda-ds/DESKTOP.md` and `screens/desktop/`.
+
 ## 2026-12-07 (Money Maker)
 
 - Pix dropped: MP subscription checkout has no Pix (Money Maker, 2026-12-07). Paywall and Grátis vs Pro line is now "Pague com cartão ou saldo Mercado Pago". Applied on desktop 01-landing, 16-conta-pro, 17-paywall and 18-assinatura-gratis-vs-pro, and on mobile 11-paywall-limite-gratis and 12-assinatura-gratis-vs-pro.
