@@ -2,6 +2,10 @@
 
 Durable likes, dislikes and rejected directions from Tales. Newest first.
 
+## 2026-12-07 (Money Maker)
+
+- Pix dropped: MP subscription checkout has no Pix (Money Maker, 2026-12-07). Paywall and Grátis vs Pro line is now "Pague com cartão ou saldo Mercado Pago". Applied on desktop 01-landing, 16-conta-pro, 17-paywall and 18-assinatura-gratis-vs-pro, and on mobile 11-paywall-limite-gratis and 12-assinatura-gratis-vs-pro.
+
 ## 2026-12-07 00:20 (desktop, 06-cadastro seam)
 
 - **Disliked:** after the outline-wall pass, the fade at the split-panel seam was not on the coloured panel's right edge. It sat too far left. Icons sat on the edge; a cookie and a tag were cut by the 56 px rounded corners, and paper-side icons hugged the line.

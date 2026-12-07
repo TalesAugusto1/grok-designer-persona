@@ -35,7 +35,7 @@ ANT-15 (cream + serif rebound): kept as deliberate brand choices (ANT-9 / ANT-15
 
 ## Decisions
 1. Hero is a real two-column composition (6+6) with a phone mock of the actual Preço da receita screen, not a stretched phone layout. Hero + nav fit 1440x900 (ANT-10 company-site guidance). Two floating proof cards (+R$ 43,50 na panela, leite condensado subiu 6,7%), both product facts already in the mobile copy.
-2. Grátis vs Pro sit side by side with the same six rows in the same order, so the difference is read across, not scrolled. Free shows the three locked rows as muted dashes (no strikethrough). Pix line sits under the Pro CTA exactly: "Pague com Pix, cartão ou saldo Mercado Pago". No Juliana quote, no Google anywhere.
+2. Grátis vs Pro sit side by side with the same six rows in the same order, so the difference is read across, not scrolled. Free shows the three locked rows as muted dashes (no strikethrough). Payment line sits under the Pro CTA exactly: "Pague com cartão ou saldo Mercado Pago". No Juliana quote, no Google anywhere.
 3. Headings sit straight on the veiled wall (no plates as on mobile): at 44 px and 70% veil the contrast is far above AA. Small text still sits on cards.
 4. Preço da receita keeps mobile v4 order and numbers (R$ 3,80, +R$ 1,45, R$ 43,50 na panela, 38% lucro, 4 ingredientes) but splits it: left = Simular margem, Formatos de venda (table with Lucro and Preço columns), Ingredientes (share bars); right = sticky espresso summary (channel switch, price, lucro limpo, Raio-X donut, custo/lote, WhatsApp CTA) plus the insumo alert card. The WhatsApp CTA moves into the panel so it is always visible on desktop.
 5. App shell: white sidebar 248, four items as asked (Receitas, Ingredientes, Tabela & Zap, Conta & Pro), active = surface-subtle with carmim icon; free-plan meter (3 de 3) and shop block at the bottom. No wall in the app.
@@ -77,7 +77,7 @@ Positions on page p-b-0: auth row y=3300, onboarding + app row y=4500, assinatur
 
 Round 2 decisions:
 1. One template per family. Auth and onboarding use the Login split (panel 708 + form card 5 col). The panel colour follows the mobile v4.2 heroes: espresso for login, emerald for cadastro, copper-ink for recovery. App pages use the 248 sidebar with 8 + 4 columns, and the right 4 columns always hold the one rich espresso panel (ticket, Modo Mercado, poster, Pro card).
-2. Assinatura states live inside the app shell (Conta & Pro active), with a coloured, frosted status band as the one colour moment and a 6 + 6 summary/next-step row. Payment rules: Pix kept everywhere ("Pague com Pix, cartão ou saldo Mercado Pago"); the stored method is shown (Pix / Mastercard •••• 1234); no 4821.
+2. Assinatura states live inside the app shell (Conta & Pro active), with a coloured, frosted status band as the one colour moment and a 6 + 6 summary/next-step row. Payment rules: paywall/planos line is "Pague com cartão ou saldo Mercado Pago" (Pix dropped: MP subscription checkout has no Pix, Money Maker 2026-12-07); the stored method is shown (Pix / Mastercard •••• 1234); no 4821.
 3. The paywall is a centred modal over Receitas, not a full page. The free limit also shows as a dashed "Quarta receita" card in the grid, so the limit is visible before the modal.
 
 Sample data added for desktop (not in mobile): Morango, Polpa de maracujá and Pote 250 ml in Ingredientes; Trufa formats (Caixa 6 R$ 25,00, Kit 50 R$ 175,00, iFood R$ 4,38); and KPI values (35% average margin, computed from the 3 recipes).

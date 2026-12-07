@@ -89,11 +89,11 @@ Behaviour: CTAs "Começar grátis" and "Assinar o Pro" -> `/signup` (Pro purchas
 
 ### 6.5 Paywall — limite do plano grátis (screen 11)
 Purpose: stop politely at the 4th recipe and sell Pro without losing the 3 existing ones. A bottom sheet over the **Balcão** (v4 screen 2) with a 55% espresso scrim (the screen behind is the real v4 Balcão in the app, not the mock: the wall is not part of that background).
-Content: header **LUCRACALDA** / **Doces da Ana** + chip **3 de 3 grátis**, **Balcão**, **+ Nova receita** (existing v4); sheet head (espresso + wall): badge **LUCRACALDA PRO**, meter + **3 de 3**, title **Você usou as 3 receitas grátis**, sub **Para criar a 4ª receita, assine o Pro. As 3 que você já tem continuam salvas.**; benefits **Receitas ilimitadas** · **Preço do iFood e do 99 já com a taxa** · **Alerta quando um insumo sobe** · **Histórico de preço dos ingredientes**; price **R$ 19,90 /mês** + **Sem fidelidade. / Cancele quando quiser.**; primary **Assinar Pro →**; **Pague com Pix, cartão ou saldo Mercado Pago**; **Agora não**.
+Content: header **LUCRACALDA** / **Doces da Ana** + chip **3 de 3 grátis**, **Balcão**, **+ Nova receita** (existing v4); sheet head (espresso + wall): badge **LUCRACALDA PRO**, meter + **3 de 3**, title **Você usou as 3 receitas grátis**, sub **Para criar a 4ª receita, assine o Pro. As 3 que você já tem continuam salvas.**; benefits **Receitas ilimitadas** · **Preço do iFood e do 99 já com a taxa** · **Alerta quando um insumo sobe** · **Histórico de preço dos ingredientes**; price **R$ 19,90 /mês** + **Sem fidelidade. / Cancele quando quiser.**; primary **Assinar Pro →**; **Pague com cartão ou saldo Mercado Pago**; **Agora não**.
 Behaviour: shown when a free user (3 recipes) taps "+ Nova receita" (and via the "3 de 3 grátis" chip, inferred). "Assinar Pro" -> existing `POST /api/subscription/checkout` -> redirect to `init_point`. "Agora não" closes. Dialog semantics + focus trap (COMPONENTS 11). Copy uses the limit constant (3) and count.
 
 ### 6.6 Assinatura — Grátis vs Pro (screen 12) — new route `/dashboard/planos` (proposed)
-Purpose: the "decide" page reached from Conta ("Assinar Pro") and paywall links. Hero espresso: badge **LUCRACALDA PRO**, close, title **Comece grátis. Cresça com o Pro.**, sub **Os 3 primeiros doces são por nossa conta. Quando o balcão crescer, o Pro acompanha.**, chips **Ilimitadas** / **iFood e 99** / **Alertas**. Comparison card (Grátis | Pro): Receitas 3 / Ilimitadas · Preço, lucro e margem ✓✓ · Cardápio para o Zap ✓✓ · Preço do iFood e do 99 com a taxa –✓ · Alerta quando um insumo sobe –✓ · Histórico de preço dos ingredientes –✓. iFood card: **1 pedido iFood · R$ 95** / **–R$ 19,00 de taxa** / **A taxa de 1 pedido ≈ 1 mês de Pro**. Footer: **R$ 19,90 /mês**, **Sem fidelidade. / Cancele quando quiser.**, **Assinar Pro →**, **Pague com Pix, cartão ou saldo Mercado Pago**.
+Purpose: the "decide" page reached from Conta ("Assinar Pro") and paywall links. Hero espresso: badge **LUCRACALDA PRO**, close, title **Comece grátis. Cresça com o Pro.**, sub **Os 3 primeiros doces são por nossa conta. Quando o balcão crescer, o Pro acompanha.**, chips **Ilimitadas** / **iFood e 99** / **Alertas**. Comparison card (Grátis | Pro): Receitas 3 / Ilimitadas · Preço, lucro e margem ✓✓ · Cardápio para o Zap ✓✓ · Preço do iFood e do 99 com a taxa –✓ · Alerta quando um insumo sobe –✓ · Histórico de preço dos ingredientes –✓. iFood card: **1 pedido iFood · R$ 95** / **–R$ 19,00 de taxa** / **A taxa de 1 pedido ≈ 1 mês de Pro**. Footer: **R$ 19,90 /mês**, **Sem fidelidade. / Cancele quando quiser.**, **Assinar Pro →**, **Pague com cartão ou saldo Mercado Pago**.
 Behaviour: same checkout call. Close -> `/dashboard/settings`.
 
 ### 6.7 Assinatura — resultado (screens 13, 14, 15)
@@ -133,7 +133,7 @@ Do not invent the remaining items. If a flow forces one, use the existing v4/leg
 
 ## 11. Acceptance checklist
 - [ ] Each of the 15 states matches its PNG at 390 px (Playwright screenshot vs `screens/*`), also checked at 360 and 320 (no horizontal scroll, no 3-line price wraps, no text under 12 px).
-- [ ] Copy matches this file character by character (pt-BR, accents, "R$ 19,90", "–R$ 19,00" with en dash, "≈", "…" in "Entrando…", "Pague com Pix, cartão ou saldo Mercado Pago").
+- [ ] Copy matches this file character by character (pt-BR, accents, "R$ 19,90", "–R$ 19,00" with en dash, "≈", "…" in "Entrando…", "Pague com cartão ou saldo Mercado Pago").
 - [ ] No "Continuar com Google" and no "ou use seu e-mail" divider on Login or Cadastro.
 - [ ] No Juliana Souza (or any placeholder) testimonial on the landing; `FEATURE_TESTIMONIAL` off.
 - [ ] Payment row follows the method rules (brand + last 4, or Pix / saldo Mercado Pago, or "Pagamento via Mercado Pago"); no hardcoded "4821".
@@ -160,7 +160,7 @@ Tales delegated these product decisions to Money Maker (team administrator). The
 1. **Juliana quote.** Hidden behind a feature flag (`FEATURE_TESTIMONIAL`), **off by default**, until a real customer quote exists. **No placeholder ships.** The approved landing artboard no longer includes the depoimento block. Keep the component in the codebase, gated, so a real quote can be dropped in later.
 
 2. **Payments: keep Pix.** The Mercado Pago hosted subscription checkout supports Pix, card, saldo and boleto. **QA confirms Pix in sandbox.**
-   - Paywall and Grátis vs Pro line: **Pague com Pix, cartão ou saldo Mercado Pago**.
+   - Paywall and Grátis vs Pro line: **Pague com cartão ou saldo Mercado Pago**.
    - Assinatura screens show the **stored** payment method: card brand and last 4 only when it is a card (artboard sample: "Mastercard •••• 1234"); otherwise the method name (**Pix** / **saldo Mercado Pago**). The Pro ativado artboard samples "Pix". The Pendente artboard is the Pix-pending state (keep "Copiar código Pix de novo" only when the method is Pix).
    - Fallback when nothing is stored: **Pagamento via Mercado Pago**.
    - Never hardcode "4821". Falha subtitle is **O Mercado Pago recusou o cartão. Fique tranquila: nenhum valor foi cobrado.**
