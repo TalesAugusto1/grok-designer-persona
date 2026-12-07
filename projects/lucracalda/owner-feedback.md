@@ -2,6 +2,10 @@
 
 Durable likes, dislikes and rejected directions from Tales. Newest first.
 
+## 2026-12-06 21:21
+
+- Wants a translucent frosted layer between the icon wall and content so the background is less visible.
+
 ## 2026-12-06 21:03 (OpenPaper review)
 
 - **Loved:** page "Redesign v4 · Visual copy". It is the style reference for new screens.
