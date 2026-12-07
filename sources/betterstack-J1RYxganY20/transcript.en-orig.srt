@@ -1,0 +1,445 @@
+1
+00:00:00,000 --> 00:00:02,110
+
+This free tool makes Claude and Cursor
+
+2
+00:00:02,110 --> 00:00:02,120
+This free tool makes Claude and Cursor
+ 
+
+3
+00:00:02,120 --> 00:00:04,470
+This free tool makes Claude and Cursor
+much better at design. Let me explain.
+
+4
+00:00:04,470 --> 00:00:04,480
+much better at design. Let me explain.
+ 
+
+5
+00:00:04,480 --> 00:00:06,550
+much better at design. Let me explain.
+If you ask an AI agent for a front end,
+
+6
+00:00:06,550 --> 00:00:06,560
+If you ask an AI agent for a front end,
+ 
+
+7
+00:00:06,560 --> 00:00:08,270
+If you ask an AI agent for a front end,
+it reaches for the same thing every
+
+8
+00:00:08,270 --> 00:00:08,280
+it reaches for the same thing every
+ 
+
+9
+00:00:08,280 --> 00:00:10,070
+it reaches for the same thing every
+single time. You get the enter font for
+
+10
+00:00:10,070 --> 00:00:10,080
+single time. You get the enter font for
+ 
+
+11
+00:00:10,080 --> 00:00:11,390
+single time. You get the enter font for
+everything, come purple to blue
+
+12
+00:00:11,390 --> 00:00:11,400
+everything, come purple to blue
+ 
+
+13
+00:00:11,400 --> 00:00:13,230
+everything, come purple to blue
+gradients, and cards nested inside
+
+14
+00:00:13,230 --> 00:00:13,240
+gradients, and cards nested inside
+ 
+
+15
+00:00:13,240 --> 00:00:15,030
+gradients, and cards nested inside
+cards. That's because every model was
+
+16
+00:00:15,030 --> 00:00:15,040
+cards. That's because every model was
+ 
+
+17
+00:00:15,040 --> 00:00:17,310
+cards. That's because every model was
+trained on the exact same SAS templates.
+
+18
+00:00:17,310 --> 00:00:17,320
+trained on the exact same SAS templates.
+ 
+
+19
+00:00:17,320 --> 00:00:19,230
+trained on the exact same SAS templates.
+But, you can steer models away from all
+
+20
+00:00:19,230 --> 00:00:19,240
+But, you can steer models away from all
+ 
+
+21
+00:00:19,240 --> 00:00:21,270
+But, you can steer models away from all
+of this with a tool called Impeccable.
+
+22
+00:00:21,270 --> 00:00:21,280
+of this with a tool called Impeccable.
+ 
+
+23
+00:00:21,280 --> 00:00:23,310
+of this with a tool called Impeccable.
+Before every UI edit, your agent reads a
+
+24
+00:00:23,310 --> 00:00:23,320
+Before every UI edit, your agent reads a
+ 
+
+25
+00:00:23,320 --> 00:00:25,390
+Before every UI edit, your agent reads a
+list of patterns to avoid. Then, a
+
+26
+00:00:25,390 --> 00:00:25,400
+list of patterns to avoid. Then, a
+ 
+
+27
+00:00:25,400 --> 00:00:27,510
+list of patterns to avoid. Then, a
+detector checks the result against 61
+
+28
+00:00:27,510 --> 00:00:27,520
+detector checks the result against 61
+ 
+
+29
+00:00:27,520 --> 00:00:29,190
+detector checks the result against 61
+deterministic rules and sends the
+
+30
+00:00:29,190 --> 00:00:29,200
+deterministic rules and sends the
+ 
+
+31
+00:00:29,200 --> 00:00:31,110
+deterministic rules and sends the
+problems back to your agents. The
+
+32
+00:00:31,110 --> 00:00:31,120
+problems back to your agents. The
+ 
+
+33
+00:00:31,120 --> 00:00:33,030
+problems back to your agents. The
+creator of jQuery UI actually made
+
+34
+00:00:33,030 --> 00:00:33,040
+creator of jQuery UI actually made
+ 
+
+35
+00:00:33,040 --> 00:00:34,830
+creator of jQuery UI actually made
+Impeccable, and it's built directly into
+
+36
+00:00:34,830 --> 00:00:34,840
+Impeccable, and it's built directly into
+ 
+
+37
+00:00:34,840 --> 00:00:36,830
+Impeccable, and it's built directly into
+the GitHub Copilot app, as well. So,
+
+38
+00:00:36,830 --> 00:00:36,840
+the GitHub Copilot app, as well. So,
+ 
+
+39
+00:00:36,840 --> 00:00:39,150
+the GitHub Copilot app, as well. So,
+let's go through some examples. Audit
+
+40
+00:00:39,150 --> 00:00:39,160
+let's go through some examples. Audit
+ 
+
+41
+00:00:39,160 --> 00:00:40,710
+let's go through some examples. Audit
+checks your page's accessibility,
+
+42
+00:00:40,710 --> 00:00:40,720
+checks your page's accessibility,
+ 
+
+43
+00:00:40,720 --> 00:00:42,790
+checks your page's accessibility,
+performance, and responsive layouts.
+
+44
+00:00:42,790 --> 00:00:42,800
+performance, and responsive layouts.
+ 
+
+45
+00:00:42,800 --> 00:00:44,710
+performance, and responsive layouts.
+Boulder makes a boring design louder,
+
+46
+00:00:44,710 --> 00:00:44,720
+Boulder makes a boring design louder,
+ 
+
+47
+00:00:44,720 --> 00:00:46,630
+Boulder makes a boring design louder,
+and Quieter turns it down. Or, you can
+
+48
+00:00:46,630 --> 00:00:46,640
+and Quieter turns it down. Or, you can
+ 
+
+49
+00:00:46,640 --> 00:00:48,910
+and Quieter turns it down. Or, you can
+also point the detector at any website
+
+50
+00:00:48,910 --> 00:00:48,920
+also point the detector at any website
+ 
+
+51
+00:00:48,920 --> 00:00:51,390
+also point the detector at any website
+to list the obvious AI slop. But, fixing
+
+52
+00:00:51,390 --> 00:00:51,400
+to list the obvious AI slop. But, fixing
+ 
+
+53
+00:00:51,400 --> 00:00:53,590
+to list the obvious AI slop. But, fixing
+one AI look could just create another.
+
+54
+00:00:53,590 --> 00:00:53,600
+one AI look could just create another.
+ 
+
+55
+00:00:53,600 --> 00:00:55,310
+one AI look could just create another.
+One Hacker News commenter said, "Its
+
+56
+00:00:55,310 --> 00:00:55,320
+One Hacker News commenter said, "Its
+ 
+
+57
+00:00:55,320 --> 00:00:57,270
+One Hacker News commenter said, "Its
+example design swapped the towel and
+
+58
+00:00:57,270 --> 00:00:57,280
+example design swapped the towel and
+ 
+
+59
+00:00:57,280 --> 00:00:59,390
+example design swapped the towel and
+startup look for the serif fonts on
+
+60
+00:00:59,390 --> 00:00:59,400
+startup look for the serif fonts on
+ 
+
+61
+00:00:59,400 --> 00:01:01,230
+startup look for the serif fonts on
+parchment look." So, now the new
+
+62
+00:01:01,230 --> 00:01:01,240
+parchment look." So, now the new
+ 
+
+63
+00:01:01,240 --> 00:01:03,270
+parchment look." So, now the new
+detector flags cream backgrounds and big
+
+64
+00:01:03,270 --> 00:01:03,280
+detector flags cream backgrounds and big
+ 
+
+65
+00:01:03,280 --> 00:01:05,229
+detector flags cream backgrounds and big
+italic serif headlines, as well.
+
+66
+00:01:05,229 --> 00:01:05,239
+italic serif headlines, as well.
+ 
+
+67
+00:01:05,239 --> 00:01:07,070
+italic serif headlines, as well.
+Impeccable has really focused on
+
+68
+00:01:07,070 --> 00:01:07,080
+Impeccable has really focused on
+ 
+
+69
+00:01:07,080 --> 00:01:08,750
+Impeccable has really focused on
+exploring different art styles, which
+
+70
+00:01:08,750 --> 00:01:08,760
+exploring different art styles, which
+ 
+
+71
+00:01:08,760 --> 00:01:10,470
+exploring different art styles, which
+really help with moving away from all
+
+72
+00:01:10,470 --> 00:01:10,480
+really help with moving away from all
+ 
+
+73
+00:01:10,480 --> 00:01:12,390
+really help with moving away from all
+that AI slop you usually get when
+
+74
+00:01:12,390 --> 00:01:12,400
+that AI slop you usually get when
+ 
+
+75
+00:01:12,400 --> 00:01:14,710
+that AI slop you usually get when
+one-shotting Claude or Codex. Of course,
+
+76
+00:01:14,710 --> 00:01:14,720
+one-shotting Claude or Codex. Of course,
+ 
+
+77
+00:01:14,720 --> 00:01:16,070
+one-shotting Claude or Codex. Of course,
+it's still not perfect, and you need
+
+78
+00:01:16,070 --> 00:01:16,080
+it's still not perfect, and you need
+ 
+
+79
+00:01:16,080 --> 00:01:18,190
+it's still not perfect, and you need
+multiple rounds of iteration before the
+
+80
+00:01:18,190 --> 00:01:18,200
+multiple rounds of iteration before the
+ 
+
+81
+00:01:18,200 --> 00:01:20,350
+multiple rounds of iteration before the
+improvement from the base models is
+
+82
+00:01:20,350 --> 00:01:20,360
+improvement from the base models is
+ 
+
+83
+00:01:20,360 --> 00:01:22,710
+improvement from the base models is
+obvious. It's free and installs with one
+
+84
+00:01:22,710 --> 00:01:22,720
+obvious. It's free and installs with one
+ 
+
+85
+00:01:22,720 --> 00:01:24,430
+obvious. It's free and installs with one
+NPX command. And if you want to stay up
+
+86
+00:01:24,430 --> 00:01:24,440
+NPX command. And if you want to stay up
+ 
+
+87
+00:01:24,440 --> 00:01:26,510
+NPX command. And if you want to stay up
+to date with AI tools like this, then
+
+88
+00:01:26,510 --> 00:01:26,520
+to date with AI tools like this, then
+ 
+
+89
+00:01:26,520 --> 00:01:29,880
+to date with AI tools like this, then
+subscribe to Better Stack.
+

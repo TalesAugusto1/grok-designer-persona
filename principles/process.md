@@ -111,3 +111,9 @@ _Source:_ ANTI intro; [videos/](../videos/README.md) verdicts
 Review animations the next day with fresh eyes; slow them 2-5x to debug.
 
 _Source:_ [skills/emil-design-eng/SKILL.md](../skills/emil-design-eng/SKILL.md) "Review your work the next day", "Debugging Animations"
+
+### PRO-19 Several iteration rounds: one detector pass or one fix is not a finished design
+
+Several iteration rounds: one detector pass or one fix is not a finished design. Anti-slop tools still need more than one cycle before the improvement over the base model is obvious, and a first fix can introduce the rebound in ANT-15. One-shotting remains weak.
+
+_Source:_ [videos/betterstack-J1RYxganY20.md](../videos/betterstack-J1RYxganY20.md); extends [ANT-12](anti-slop-audit.md)

@@ -141,3 +141,9 @@ _Source:_ IMP polish.md §1
 Choose the review mode by surface: operate/read surfaces get precision and restraint; persuade/experience surfaces get bold distinct work. A pricing app's core screens are "operate".
 
 _Source:_ IMP [mode-operate.md](../sources/new-short-insiderforce/impeccable/reference/mode-operate.md), [mode-persuade.md](../sources/new-short-insiderforce/impeccable/reference/mode-persuade.md)
+
+### UI-24 Steer volume on the one rich moment: bolder when a screen feels empty, quieter when…
+
+Steer volume on the one rich moment: bolder when a screen feels empty (more density, color or texture in the authored layer); quieter when it feels loud (reduce chrome and competing accents first). Do not restyle the whole product to make a single screen louder or softer. On LucraCalda, landing and paywall may carry more color; login, cadastro and recovery keep quiet fields, with the icon wall and veil as their one moment.
+
+_Source:_ IMP bolder.md / quieter.md; [videos/betterstack-J1RYxganY20.md](../videos/betterstack-J1RYxganY20.md); extends [UI-2](ui-craft.md), [UI-23](ui-craft.md)

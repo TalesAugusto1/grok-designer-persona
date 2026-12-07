@@ -1,0 +1,45 @@
+This free tool makes Claude and Cursor
+much better at design. Let me explain.
+If you ask an AI agent for a front end,
+it reaches for the same thing every
+single time. You get the enter font for
+everything, come purple to blue
+gradients, and cards nested inside
+cards. That's because every model was
+trained on the exact same SAS templates.
+But, you can steer models away from all
+of this with a tool called Impeccable.
+Before every UI edit, your agent reads a
+list of patterns to avoid. Then, a
+detector checks the result against 61
+deterministic rules and sends the
+problems back to your agents. The
+creator of jQuery UI actually made
+Impeccable, and it's built directly into
+the GitHub Copilot app, as well. So,
+let's go through some examples. Audit
+checks your page's accessibility,
+performance, and responsive layouts.
+Boulder makes a boring design louder,
+and Quieter turns it down. Or, you can
+also point the detector at any website
+to list the obvious AI slop. But, fixing
+one AI look could just create another.
+One Hacker News commenter said, "Its
+example design swapped the towel and
+startup look for the serif fonts on
+parchment look." So, now the new
+detector flags cream backgrounds and big
+italic serif headlines, as well.
+Impeccable has really focused on
+exploring different art styles, which
+really help with moving away from all
+that AI slop you usually get when
+one-shotting Claude or Codex. Of course,
+it's still not perfect, and you need
+multiple rounds of iteration before the
+improvement from the base models is
+obvious. It's free and installs with one
+NPX command. And if you want to stay up
+to date with AI tools like this, then
+subscribe to Better Stack.

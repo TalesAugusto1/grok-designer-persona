@@ -54,7 +54,7 @@ _Source:_ ANTI §3; HALL gates (no invented metrics)
 
 ### ANT-9 Adapt, don't obey: a warm tinted canvas (#FAF7F2) is brand, not slop
 
-Adapt, don't obey: a warm tinted canvas (#FAF7F2) is brand, not slop; a login greeting is the job of that screen; Fraunces headings may be heavier than the 400-500 weights Unslop prefers. Check each tool rule against the product's chosen world first.
+Adapt, don't obey: a warm tinted canvas (#FAF7F2) is brand, not slop; a login greeting is the job of that screen; Fraunces headings may be heavier than the 400-500 weights Unslop prefers. Check each tool rule against the product's chosen world first. See also ANT-15 for detector flags that name this look.
 
 _Source:_ [design-tools NOTES](../sources/design-tools/NOTES.md) §5 conflicts
 
@@ -72,9 +72,9 @@ _Source:_ [design-tools NOTES](../sources/design-tools/NOTES.md) §5; UNSLOP SKI
 
 ### ANT-12 Verify by looking at the rendered result at the sizes it ships
 
-Verify by looking at the rendered result at the sizes it ships; a detector or checker result is defect evidence, not proof of quality.
+Verify by looking at the rendered result at the sizes it ships; a detector or checker result is defect evidence, not proof of quality. A clean first pass, or one fix, is also not finished work — see PRO-19.
 
-_Source:_ IMP polish.md §2; TASTE "gate" ([gate.md](../sources/new-short-insiderforce/taste-skill/references/gate.md))
+_Source:_ IMP polish.md §2; TASTE "gate" ([gate.md](../sources/new-short-insiderforce/taste-skill/references/gate.md)); [videos/betterstack-J1RYxganY20.md](../videos/betterstack-J1RYxganY20.md)
 
 ### ANT-13 A generic stock-style decoration with no job (for example three cake tiles on…
 
@@ -87,3 +87,9 @@ _Source:_ [auth review](../projects/lucracalda/auth-v4-review.md); NOTES (Hairli
 Give the tool an aesthetic opinion: choose type, palette and one signature from the product's world rather than the model's default (the "Taste" idea).
 
 _Source:_ TASTE intro; [videos/insiderforce-0JZtdAtJiyk.md](../videos/insiderforce-0JZtdAtJiyk.md)
+
+### ANT-15 Anti-slop rebound: cream/parchment plus large italic serif is a new default, not a…
+
+Anti-slop rebound: fixing Inter, purple-to-blue gradients and card-in-card can land on a new default — a cream or parchment canvas with large italic serif headlines. Impeccable now flags that look (`cream-palette`, `italic-serif-display`; the latter names Fraunces among others). Those flags describe the rebound; they are not a verdict on a chosen brand. Do not abandon LucraCalda's `#FAF7F2` paper or roman Fraunces headings to satisfy a detector. Flag only an unchosen all-italic display title, a decorated title word, or generic parchment cliché.
+
+_Source:_ [videos/betterstack-J1RYxganY20.md](../videos/betterstack-J1RYxganY20.md); IMP README "tasteful default"; [CLI 2.2.0](https://github.com/pbakaus/impeccable/releases/tag/cli-v2.2.0) `cream-palette`; [PR #129](https://github.com/pbakaus/impeccable/pull/129) `italic-serif-display`

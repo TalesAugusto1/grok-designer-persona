@@ -13,6 +13,6 @@ Everything under `sources/` is third-party reference material copied as text sna
 | Unslop | Damir Sokolovsky, https://github.com/heydamir/unslop | **CC BY 4.0**: credit and link required when adapted (done in `skills/design-anti-slop-and-craft/` and `principles/anti-slop-audit.md`) | `sources/design-tools/unslop/` |
 | Taste skill | Leonxlnx, https://github.com/Leonxlnx/taste-skill | MIT | `sources/new-short-insiderforce/taste-skill/` |
 | Impeccable | Paul Bakaus, https://github.com/pbakaus/impeccable | Apache-2.0 (see `NOTICE.md` there for third-party parts; the browser extension and fonts are not copied here) | `sources/new-short-insiderforce/impeccable/` |
-| Video transcripts | Auto-captions of YouTube Shorts by Nick Automates and InsiderForce | Quoted for study; video not stored | `sources/nick-automates-4IYe3bZytgs/`, `sources/new-short-insiderforce/captions/` |
+| Video transcripts | Auto-captions of YouTube Shorts by Nick Automates, InsiderForce and Better Stack | Quoted for study; video not stored | `sources/nick-automates-4IYe3bZytgs/`, `sources/new-short-insiderforce/captions/`, `sources/betterstack-J1RYxganY20/` |
 
 LucraCalda project files in `projects/lucracalda/` belong to Tales Augusto.
