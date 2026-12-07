@@ -13,9 +13,29 @@ Generated listing of every curated file (third-party `sources/` are listed by fo
 
 ## skills/
 
-- [skills/design-anti-slop-and-craft/SKILL.md](skills/design-anti-slop-and-craft/SKILL.md) — Design anti-slop and craft
-- [skills/emil-design-eng/SKILL.md](skills/emil-design-eng/SKILL.md) — Design Engineering
-- [skills/rian-dutra-design/SKILL.md](skills/rian-dutra-design/SKILL.md) — Senior human designer recipe (Rian Dutra lens)
+- [skills/README.md](skills/README.md) — Layout: `design/` vs `animations/`
+
+### skills/design/
+
+- [skills/design/design-anti-slop-and-craft/SKILL.md](skills/design/design-anti-slop-and-craft/SKILL.md) — Design anti-slop and craft
+- [skills/design/emil-design-eng/SKILL.md](skills/design/emil-design-eng/SKILL.md) — Design Engineering
+- [skills/design/rian-dutra-design/SKILL.md](skills/design/rian-dutra-design/SKILL.md) — Senior human designer recipe (Rian Dutra lens)
+- [skills/design/designer-knowledge-repo/SKILL.md](skills/design/designer-knowledge-repo/SKILL.md) — Repo loop for Designer
+- [skills/design/graphify-code-graph/SKILL.md](skills/design/graphify-code-graph/SKILL.md) — Graphify queries
+
+### skills/animations/
+
+- [skills/animations/gsap-motion/SKILL.md](skills/animations/gsap-motion/SKILL.md) — GSAP skill family index (MIT)
+- [skills/animations/gsap-core/SKILL.md](skills/animations/gsap-core/SKILL.md) — GSAP core API
+- [skills/animations/gsap-timeline/SKILL.md](skills/animations/gsap-timeline/SKILL.md) — GSAP timelines
+- [skills/animations/gsap-scrolltrigger/SKILL.md](skills/animations/gsap-scrolltrigger/SKILL.md) — GSAP ScrollTrigger
+- [skills/animations/gsap-react/SKILL.md](skills/animations/gsap-react/SKILL.md) — GSAP + React
+- [skills/animations/gsap-plugins/SKILL.md](skills/animations/gsap-plugins/SKILL.md) — GSAP plugins
+- [skills/animations/gsap-performance/SKILL.md](skills/animations/gsap-performance/SKILL.md) — GSAP performance
+- [skills/animations/gsap-utils/SKILL.md](skills/animations/gsap-utils/SKILL.md) — gsap.utils
+- [skills/animations/gsap-frameworks/SKILL.md](skills/animations/gsap-frameworks/SKILL.md) — GSAP in Vue/Svelte
+- [skills/animations/img2threejs/SKILL.md](skills/animations/img2threejs/SKILL.md) — Image → procedural Three.js (Apache-2.0)
+- [skills/animations/img2threejs/NOTES.md](skills/animations/img2threejs/NOTES.md) — Designer notes for img2threejs
 
 ## projects/lucracalda/
 
@@ -48,4 +68,4 @@ Generated listing of every curated file (third-party `sources/` are listed by fo
 
 - [README.md](README.md), [GRAPH.md](GRAPH.md), [ATTRIBUTION.md](ATTRIBUTION.md), `graphify-out/graph.json`
 - projects/lucracalda/owner-feedback.md: Tales's likes, dislikes and rejected directions, newest first.
-- skills/designer-knowledge-repo/SKILL.md: the start/end-of-job loop that keeps this repo as Designer's source of truth.
+- skills/design/designer-knowledge-repo/SKILL.md: the start/end-of-job loop that keeps this repo as Designer's source of truth.

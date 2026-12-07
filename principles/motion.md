@@ -2,7 +2,7 @@
 
 Related: [ui-craft.md](ui-craft.md), [accessibility.md](accessibility.md), [anti-slop-audit.md](anti-slop-audit.md). Applied: [auth background layer and animation spec](../projects/lucracalda/auth-v4-review.md), [keyframes](../projects/lucracalda/keyframes.css).
 
-Source keys: **EMIL** = [skills/emil-design-eng/SKILL.md](../skills/emil-design-eng/SKILL.md); **EMIL-PERF** = [sources/emil-kowalski-skills/performance-cheatsheet.md](../sources/emil-kowalski-skills/performance-cheatsheet.md); **ANTI** = [skills/design-anti-slop-and-craft/SKILL.md](../skills/design-anti-slop-and-craft/SKILL.md); **NOTES** = [sources/design-tools/NOTES.md](../sources/design-tools/NOTES.md) (Hairline's ten rules, MIT); **TASTE** = [taste-skill motion.md](../sources/new-short-insiderforce/taste-skill/references/motion.md); **IMP** = [Impeccable animate.md](../sources/new-short-insiderforce/impeccable/reference/animate.md).
+Source keys: **EMIL** = [skills/emil-design-eng/SKILL.md](../skills/design/emil-design-eng/SKILL.md); **EMIL-PERF** = [sources/emil-kowalski-skills/performance-cheatsheet.md](../sources/emil-kowalski-skills/performance-cheatsheet.md); **ANTI** = [skills/design-anti-slop-and-craft/SKILL.md](../skills/design/design-anti-slop-and-craft/SKILL.md); **NOTES** = [sources/design-tools/NOTES.md](../sources/design-tools/NOTES.md) (Hairline's ten rules, MIT); **TASTE** = [taste-skill motion.md](../sources/new-short-insiderforce/taste-skill/references/motion.md); **IMP** = [Impeccable animate.md](../sources/new-short-insiderforce/impeccable/reference/animate.md); **GSAP** = [skills/gsap-motion/SKILL.md](../skills/animations/gsap-motion/SKILL.md) (marketing / sequenced JS motion, MIT); **IMG2THREE** = [skills/img2threejs/NOTES.md](../skills/animations/img2threejs/NOTES.md) (reference image → procedural Three.js, Apache-2.0); **REFS** = [sources/design-tools/reference-sites.md](../sources/design-tools/reference-sites.md).
 
 ### MOT-1 Ask first: should it animate at all? By frequency: 100+/day none, tens/day remove…
 
@@ -122,4 +122,4 @@ _Source:_ EMIL "Touch device hover states"
 
 Background ornament (notebook ruling, watermark pattern, hand-drawn circle) must come from her world, stay under about 6% behind fields, pause while typing, and never change text contrast.
 
-_Source:_ [auth review](../projects/lucracalda/auth-v4-review.md) (visual layer); [skills/rian-dutra-design/SKILL.md](../skills/rian-dutra-design/SKILL.md) 9
+_Source:_ [auth review](../projects/lucracalda/auth-v4-review.md) (visual layer); [skills/rian-dutra-design/SKILL.md](../skills/design/rian-dutra-design/SKILL.md) 9

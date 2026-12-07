@@ -2,7 +2,7 @@
 
 Related: [motion.md](motion.md), [accessibility.md](accessibility.md), [anti-slop-audit.md](anti-slop-audit.md), [process.md](process.md). Applied: [auth review](../projects/lucracalda/auth-v4-review.md), [v4 handoff](../projects/lucracalda/HANDOFF.md).
 
-Source keys: **EMIL** = [skills/emil-design-eng/SKILL.md](../skills/emil-design-eng/SKILL.md); **EMIL-UI** = [sources/emil-kowalski-skills/ui-cheatsheet.md](../sources/emil-kowalski-skills/ui-cheatsheet.md); **ANTI** = [skills/design-anti-slop-and-craft/SKILL.md](../skills/design-anti-slop-and-craft/SKILL.md); **RIAN** = [skills/rian-dutra-design/SKILL.md](../skills/rian-dutra-design/SKILL.md); **IMP** = [Impeccable references](../sources/new-short-insiderforce/impeccable/reference/).
+Source keys: **EMIL** = [skills/emil-design-eng/SKILL.md](../skills/design/emil-design-eng/SKILL.md); **EMIL-UI** = [sources/emil-kowalski-skills/ui-cheatsheet.md](../sources/emil-kowalski-skills/ui-cheatsheet.md); **ANTI** = [skills/design-anti-slop-and-craft/SKILL.md](../skills/design/design-anti-slop-and-craft/SKILL.md); **RIAN** = [skills/rian-dutra-design/SKILL.md](../skills/design/rian-dutra-design/SKILL.md); **IMP** = [Impeccable references](../sources/new-short-insiderforce/impeccable/reference/).
 
 ### UI-1 Taste is trained: study why the best interfaces feel good
 

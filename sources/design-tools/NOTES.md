@@ -165,6 +165,14 @@ Hairline's ten rules, paraphrased (Lucas Marques, MIT) for when we specify a fig
 
 ---
 
+## Reference browsing (components, sections, themes)
+
+For the curated bookmark list (Aceternity UI, Stitch, 21st.dev, Framer Marketplace, Uiverse, Awwwards, Mobbin, Pinterest, Dribbble, Subframe), see [reference-sites.md](reference-sites.md). Use for inspiration only; stack and anti-slop rules above still apply.
+
+For motion implementation beyond CSS: **GSAP** under `skills/animations/gsap-*` (index `skills/animations/gsap-motion/SKILL.md`). For reference-image → procedural Three.js: `skills/animations/img2threejs/`. Craft skills live under `skills/design/`.
+
+---
+
 ## Provenance of saved files
 
 Local copies live under `/home/box/agent-data/reference/design-tools/<slug>/`, fetched from GitHub raw `main` on 6 Dec 2026. They are snapshots; upstream may change. Licenses are stored next to the files. For Unslop (CC BY 4.0), credit Damir Sokolovsky and https://github.com/heydamir/unslop in any adapted checklist.

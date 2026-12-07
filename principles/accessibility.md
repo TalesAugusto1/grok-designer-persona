@@ -2,7 +2,7 @@
 
 Related: [ui-craft.md](ui-craft.md), [motion.md](motion.md), [brand-logo.md](brand-logo.md).
 
-Source keys: **EMIL** = [skills/emil-design-eng/SKILL.md](../skills/emil-design-eng/SKILL.md); **ANTI** = [skills/design-anti-slop-and-craft/SKILL.md](../skills/design-anti-slop-and-craft/SKILL.md); **HANDOFF** = [projects/lucracalda/HANDOFF.md](../projects/lucracalda/HANDOFF.md) §8; **NOTES** = [sources/design-tools/NOTES.md](../sources/design-tools/NOTES.md).
+Source keys: **EMIL** = [skills/emil-design-eng/SKILL.md](../skills/design/emil-design-eng/SKILL.md); **ANTI** = [skills/design-anti-slop-and-craft/SKILL.md](../skills/design/design-anti-slop-and-craft/SKILL.md); **HANDOFF** = [projects/lucracalda/HANDOFF.md](../projects/lucracalda/HANDOFF.md) §8; **NOTES** = [sources/design-tools/NOTES.md](../sources/design-tools/NOTES.md).
 
 ### A11Y-1 Text contrast at least 4.5:1 (3:1 only for 18.66px bold or larger)
 
