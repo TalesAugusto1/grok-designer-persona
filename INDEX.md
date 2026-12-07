@@ -45,3 +45,5 @@ Generated listing of every curated file (third-party `sources/` are listed by fo
 ## Root
 
 - [README.md](README.md), [GRAPH.md](GRAPH.md), [ATTRIBUTION.md](ATTRIBUTION.md), `graphify-out/graph.json`
+- projects/lucracalda/owner-feedback.md: Tales's likes, dislikes and rejected directions, newest first.
+- skills/designer-knowledge-repo/SKILL.md: the start/end-of-job loop that keeps this repo as Designer's source of truth.

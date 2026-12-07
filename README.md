@@ -4,7 +4,7 @@ Everything the **Designer** agent knows about design, written down for humans an
 
 Owner: Tales Augusto (`TalesAugusto1`). Product the rules are applied to: **LucraCalda** (formerly Precifica Doces), a pt-BR mobile pricing app for confeiteiras (Solid + Tailwind 3.4 + Supabase; warm, handmade, confident; canvas `#FAF7F2`, espresso `#1C120E`, carmim `#C42B56`, emerald `#157347`, Fraunces + Plus Jakarta Sans).
 
-Standing rules this repo follows: nothing is paid for; nothing is installed from the reference tools into LucraCalda; direction first, no polish pass until Tales says go; design specs, logo and Instagram/ad assets are Designer's lane, OpenPaper app screens are Tales's and Cursor's.
+Standing rules this repo follows: nothing is paid for; nothing is installed from the reference tools into LucraCalda; direction first, no polish pass until Tales says go; design specs, logo, Instagram/ad assets and app screens are Designer's lane (Designer runs OpenPaper and Cursor on its own computer and hands Tales finished screens).
 
 ## Start here
 
@@ -17,7 +17,7 @@ Standing rules this repo follows: nothing is paid for; nothing is installed from
 | Folder | What | Edit? |
 |---|---|---|
 | `principles/` | Distilled, deduplicated rules: [process](principles/process.md), [brand-logo](principles/brand-logo.md), [ui-craft](principles/ui-craft.md), [motion](principles/motion.md), [anti-slop-audit](principles/anti-slop-audit.md), [accessibility](principles/accessibility.md) | Yes, this is the living part |
-| `skills/` | Copies of Designer's agent skills (`rian-dutra-design`, `emil-design-eng`, `design-anti-slop-and-craft`) | Copies; originals live in the agent's workflows folder |
+| `skills/` | Copies of Designer's agent skills (`rian-dutra-design`, `emil-design-eng`, `design-anti-slop-and-craft`, `designer-knowledge-repo`, `graphify-code-graph`) | Copies, re-synced whenever a skill changes; originals live in the agent's workflows folder |
 | `sources/` | Reference material as received, with licenses: Rian Dutra playbook, Emil Kowalski skills, design tools (Astryx, Hallmark, 21st.dev, Hairline, Unslop), and the InsiderForce short's tools (Taste skill, Impeccable) | No: snapshots, re-fetch to update |
 | `projects/lucracalda/` | LucraCalda text artifacts: auth review, v4 handoff and tokens, logo v3 notes, Instagram identity, critique | Yes |
 | `videos/` | One note per absorbed video: script, claims checked, takeaways, verdicts | Add one per new video |
@@ -26,6 +26,9 @@ Standing rules this repo follows: nothing is paid for; nothing is installed from
 Binary assets (screens, logo PNG/SVG) are **not** stored here. Paths on the original box are named in the project notes.
 
 ## How agents should use it
+
+Designer runs this loop on every design job (skill `designer-knowledge-repo`): query the graph before drawing, then commit decisions, owner feedback and skill changes back here.
+
 
 1. `graphify query "contrast" --budget 800` (run from the repo root) to find the relevant headings.
 2. `graphify section "A11Y-2"` (or a heading text) to read just that section.

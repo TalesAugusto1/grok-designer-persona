@@ -1,0 +1,13 @@
+# LucraCalda: owner feedback log
+
+Durable likes, dislikes and rejected directions from Tales. Newest first.
+
+## 2026-12-06 21:03 (OpenPaper review)
+
+- **Loved:** page "Redesign v4 · Visual copy". It is the style reference for new screens.
+- **Disliked:** Auth v4.1 background watermark. Icons need thicker strokes, tighter spacing and much more variety, like a dense "walking wall" pattern, not sparse scattered marks.
+- **Rejected:** the hand-drawn circle around a title word. Don't use it again.
+- **Too empty:** screens need more color and fuller composition. Use carmim, emerald and copper and their tints more boldly on the #FAF7F2 paper base.
+- **Rejected:** Redesign v5 · Refinado (page deleted).
+- **Redo requested (Telas faltantes):** Login, Cadastro, Recuperar senha, Landing, Assinatura (Pro plan).
+- The login title stays "Que bom te ver de novo".
