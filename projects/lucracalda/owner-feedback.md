@@ -2,6 +2,10 @@
 
 Durable likes, dislikes and rejected directions from Tales. Newest first.
 
+## 2026-12-06 21:39
+
+- Frosted layer too strong (74% + 8px blur made icons indistinguishable); icons must stay recognizable, just quieter.
+
 ## 2026-12-06 21:21
 
 - Wants a translucent frosted layer between the icon wall and content so the background is less visible.
