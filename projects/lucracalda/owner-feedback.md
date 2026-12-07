@@ -2,6 +2,10 @@
 
 Durable likes, dislikes and rejected directions from Tales. Newest first.
 
+## 2026-12-06 22:12
+
+- Thinner icon strokes, icons a bit bigger again.
+
 ## 2026-12-06 22:07
 
 - Veil approved and locked at 70% / 2px blur ("PERFECT"); icons ~20-25% bigger.
