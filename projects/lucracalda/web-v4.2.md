@@ -90,8 +90,19 @@ Sample data added for desktop (not in mobile): Morango, Polpa de maracujá and P
 5. Free-plan nudge in the sidebar ("Passe para o Pro…"): keep, or leave upsell to the Pro paywall only?
 
 
-## Pending (round 2, for Money Maker)
-1. Should the onboarding be drawn as all 3 desktop steps? Only step 2 is drawn.
-2. Should the KPI row on Receitas (margem média, sua hora, lucro por lote, plano) ship in v1, or is it scope creep?
-3. In Tabela & Zap, "Mandar para" lists (Meu status, Clientes, Família): is this real WhatsApp list support, or just a share sheet?
-4. Should Assinatura states stay in the shell, or be standalone pages (e.g. the Mercado Pago return URL)?
+## Decided (round 2, Money Maker, 23:35 on 2026-12-06)
+1. **12-onboarding**: only step 2 is drawn. The frame carries a dashed annotation, "Template: Dev applies the same layout to steps 1 and 3 with the mobile copy".
+2. **13-receitas**: KPI row removed, layout reflowed (cards row stretches to equal height, then the dashed "Quarta receita" card). The old version with KPIs is kept as a separate frame "LATER (fora da v1)" on page p-b-0 at top 7500, exported as `later-13-receitas-kpi.png` (+@2x). It is not in the overview.
+3. **15-tabela-zap**: the "Mandar para" chips (Meu status / Clientes / Família) are gone, and so is the duplicate header button "Enviar no Zap". One primary button, "Mandar no WhatsApp", sits in the settings column under "COMPARTILHAR". For Dev: open a `wa.me` link with the table text (URL-encoded), and call `navigator.share` on mobile when available. "Copiar texto" stays as the ghost button in the header.
+4. **18-21 Assinatura**: stays inside the app shell. 19, 20 and 21 (Mercado Pago return states) carry the annotation "Rota /assinatura/retorno" and their artboard names end in "/assinatura/retorno".
+
+## Round 3: icon wall fix on the split-panel template (Tales, 23:40 on 2026-12-06)
+Applies to 02, 04, 05, 06, 07, 08, 09, 10, 11, 12 (all use the split panel). 03 is not a split panel (the price screen), so it is unchanged. 01, 22 and 23 keep the old wall on purpose (not a split panel).
+- Both sides use one stroke-only wall (`src/wwall.py`): 5 Lucide icons (lucide-static 1.88, ISC): `cake-slice`, `cookie`, `tag`, `receipt-text`, `percent`. fill none, stroke-width 1.5 in the 24 grid, round caps and joins, icon size 40 px (about 2.5 px rendered), seeded rotations of -14 to 14 degrees. The tag's filled dot became a stroke dot.
+- Colour: white on the coloured panel, espresso on the paper side, both at 0.12 opacity (set once per layer, so crossing strokes never double up).
+- Tile: 440 x 880 px, pitch 88 px (was 61, so +44%), staggered rows, seamless.
+- Mask on each wall layer: `radial-gradient(ellipse at 50% 50%, transparent 30%, #000 100%)`. The icons show at the panel edges and fade out behind the headline and the form card.
+- The old veil and 2 px blur are gone on these frames (they made the icons muddy). The artboards no longer use the paper wall (`wall=False`).
+- The wall is a separate layer ("Parede de ícones") behind the content in each panel.
+- The brigadeiro avatar in the "Brigadeiro Belga 54%" card is a new vector, `SW_BRIG_LINE` in kit.py: a 32 px stroke drawing on the 24 grid, 1.8 stroke. Ball in espresso, sprinkles in copper, liner in carmim. It replaces the filled sticker in the card on 02, 04-07. Other screens keep the sticker.
+- Not changed, flagged: the frosted hero bands and the poster on 15-21 still use the old filled wall.

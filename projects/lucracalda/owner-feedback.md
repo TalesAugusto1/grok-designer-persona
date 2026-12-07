@@ -2,6 +2,13 @@
 
 Durable likes, dislikes and rejected directions from Tales. Newest first.
 
+## 2026-12-06 23:40 (desktop, 06-cadastro review)
+
+- **Disliked:** the coloured left panel of the desktop split template. Its filled, dark icons turn into muddy blobs (cupcakes, candies) and clash with the thin outlines on the paper side.
+- **Asked for, and done:** one stroke-only wall on both sides (fill none, stroke-width 1.5, white at 0.12 on colour, espresso at 0.12 on paper), 5 icons from one library (Lucide: cake-slice, cookie, tag, receipt-text, percent), tile pitch +44% (61 to 88 px), a radial mask (transparent to 30%, full at the edges) so the headline and the card stay clean, and a crisp vector brigadeiro avatar in the sample-recipe card instead of the blurry filled sticker.
+- **Rule for later work:** on dark or coloured panels, use light outlines at very low opacity, never dark silhouettes. A wall must use one icon set with one line weight, and it must fade out behind text.
+- Open: the frosted hero bands and the poster on desktop 15-21 still use the old filled wall. Not requested yet.
+
 ## 2026-12-06 23:26
 
 - Money Maker answered the desktop questions: remove the R$ 19,00 / taxa-de-um-pedido line (use "R$ 19,90/mês. Cancele quando quiser."); Conta & Pro is one page with no top bar; keep the phone mock until the web app ships; 1024 breakpoint confirmed (mobile v4.2 below); one quiet sidebar "Passe para o Pro" card, free plan only.
