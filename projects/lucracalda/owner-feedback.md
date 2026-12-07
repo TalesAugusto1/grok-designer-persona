@@ -2,6 +2,12 @@
 
 Durable likes, dislikes and rejected directions from Tales. Newest first.
 
+## 2026-12-07 00:20 (desktop, 06-cadastro seam)
+
+- **Disliked:** after the outline-wall pass, the fade at the split-panel seam was not on the coloured panel's right edge. It sat too far left. Icons sat on the edge; a cookie and a tag were cut by the 56 px rounded corners, and paper-side icons hugged the line.
+- **Asked for, and done:** a symmetric fade, 80 px on each side, centered on the panel's real right edge (`col(6)+120` = 708 px). Coloured-side icons go to 0 opacity at the edge (the fade follows the corner arcs). Paper-side icons start from 0 at that same edge and reach full at 80 px. Combined with the radial text fade. No icon is clipped by the edge or the corners.
+- **Rule for later work:** on a split panel, the wall fade must be centered on the actual panel edge, including rounded corners, not on the panel's mid-point. In OpenPaper, paint the wall as a background on the panel and the form; a `position:absolute` child was placed at the artboard origin, so the paper wall overlapped the colour panel.
+
 ## 2026-12-06 23:40 (desktop, 06-cadastro review)
 
 - **Disliked:** the coloured left panel of the desktop split template. Its filled, dark icons turn into muddy blobs (cupcakes, candies) and clash with the thin outlines on the paper side.

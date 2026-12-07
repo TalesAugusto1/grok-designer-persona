@@ -106,3 +106,16 @@ Applies to 02, 04, 05, 06, 07, 08, 09, 10, 11, 12 (all use the split panel). 03 
 - The wall is a separate layer ("Parede de ícones") behind the content in each panel.
 - The brigadeiro avatar in the "Brigadeiro Belga 54%" card is a new vector, `SW_BRIG_LINE` in kit.py: a 32 px stroke drawing on the 24 grid, 1.8 stroke. Ball in espresso, sprinkles in copper, liner in carmim. It replaces the filled sticker in the card on 02, 04-07. Other screens keep the sticker.
 - Not changed, flagged: the frosted hero bands and the poster on 15-21 still use the old filled wall.
+
+## Round 4: seam fade on the split-panel wall (Tales, 2026-12-07 00:20)
+Tales looked at a crop of the 06-cadastro seam (the green panel's rounded right edge against the paper side). The icons were sitting on the edge: a cookie and a tag were cut by the curve, and paper-side icons hugged the line. The previous radial text fade made icons *stronger* at the panel edges, so the fade sat too far left, not on the green line.
+
+Fix, applied to 02 and 04–12:
+- The seam fade is centered on the panel's real right edge, `col(6)+120` = 708 px (6×78 + 5×24 + 120). The form is `1440-708` = 732 px. This is computed from the grid on each frame, not a hardcoded center.
+- 80 px of fade on each side (inside the 60–90 range). On the coloured panel, opacity goes to 0 at the edge and follows the 56 px corner arcs (signed distance). On the paper side, opacity is 0 at the form's left edge (the same x) and full at 80 px.
+- An icon whose 20 px body would cross the edge or the curve is not drawn, so nothing is clipped by the panel or the rounded corners.
+- Combined with the existing radial text fade (`ellipse at 50% 50%`, transparent to 30%, full at the farthest corner), as a product of the two factors. Headlines and form cards stay clean.
+- Layer opacity stays 0.12, baked into a 2× PNG (Chrome raster of the SVG). OpenPaper's SVG fill renderer ignored `opacity` / `stroke-opacity` on groups, so a live SVG could not fade.
+- The wall is a `background-image` on the panel and on the form, not a `position:absolute` child. OpenPaper was resolving that child's `worldX` against the artboard origin, so the paper wall overlapped the colour panel and full-strength icons sat on the seam and were cut by the curve.
+
+No other screens were changed.
