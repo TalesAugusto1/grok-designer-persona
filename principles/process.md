@@ -2,7 +2,7 @@
 
 Rules for the order of work, briefing, direction, critique and delivery. Related: [brand-logo.md](brand-logo.md), [anti-slop-audit.md](anti-slop-audit.md), [ui-craft.md](ui-craft.md).
 
-Source keys: **RIAN** = [skills/rian-dutra-design/SKILL.md](../skills/rian-dutra-design/SKILL.md) and [sources/rian-dutra/PLAYBOOK.md](../sources/rian-dutra/PLAYBOOK.md); **ANTI** = [skills/design-anti-slop-and-craft/SKILL.md](../skills/design-anti-slop-and-craft/SKILL.md); **UNSLOP** = [sources/design-tools/unslop/skills/unslop/SKILL.md](../sources/design-tools/unslop/skills/unslop/SKILL.md); **IMP** = [Impeccable polish](../sources/new-short-insiderforce/impeccable/reference/polish.md).
+Source keys: **RIAN** = [skills/rian-dutra-design/SKILL.md](../skills/design/rian-dutra-design/SKILL.md) and [sources/rian-dutra/PLAYBOOK.md](../sources/rian-dutra/PLAYBOOK.md); **ANTI** = [skills/design-anti-slop-and-craft/SKILL.md](../skills/design/design-anti-slop-and-craft/SKILL.md); **UNSLOP** = [sources/design-tools/unslop/skills/unslop/SKILL.md](../sources/design-tools/unslop/skills/unslop/SKILL.md); **IMP** = [Impeccable polish](../sources/new-short-insiderforce/impeccable/reference/polish.md).
 
 ### PRO-1 State the problem and the audience in two sentences before opening any tool
 
@@ -110,7 +110,7 @@ _Source:_ ANTI intro; [videos/](../videos/README.md) verdicts
 
 Review animations the next day with fresh eyes; slow them 2-5x to debug.
 
-_Source:_ [skills/emil-design-eng/SKILL.md](../skills/emil-design-eng/SKILL.md) "Review your work the next day", "Debugging Animations"
+_Source:_ [skills/emil-design-eng/SKILL.md](../skills/design/emil-design-eng/SKILL.md) "Review your work the next day", "Debugging Animations"
 
 ### PRO-19 Several iteration rounds: one detector pass or one fix is not a finished design
 

@@ -34,7 +34,7 @@ graphify query "motion" --budget 800 --depth 2   # nodes around a topic
 graphify query "contrast" --budget 800
 graphify query "logo" --budget 800
 graphify explain "MOT-7 Animate only transform and opacity"   # one node and its neighbours
-graphify path "principles/motion.md" "skills/emil-design-eng/SKILL.md"   # shortest path between two nodes
+graphify path "principles/motion.md" "skills/design/emil-design-eng/SKILL.md"   # shortest path between two nodes
 graphify section "MOT-7"          # print the text of a Markdown section (use after a query)
 ```
 

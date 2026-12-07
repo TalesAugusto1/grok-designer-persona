@@ -2,7 +2,7 @@
 
 Related: [process.md](process.md), [anti-slop-audit.md](anti-slop-audit.md), [accessibility.md](accessibility.md). Project application: [LucraCalda logo v3 notes](../projects/lucracalda/logo-v3-NOTES.md), [Instagram identity](../projects/lucracalda/instagram-identity.md).
 
-Source keys: **RIAN** = [skills/rian-dutra-design/SKILL.md](../skills/rian-dutra-design/SKILL.md); **PLAYBOOK** = [sources/rian-dutra/PLAYBOOK.md](../sources/rian-dutra/PLAYBOOK.md).
+Source keys: **RIAN** = [skills/rian-dutra-design/SKILL.md](../skills/design/rian-dutra-design/SKILL.md); **PLAYBOOK** = [sources/rian-dutra/PLAYBOOK.md](../sources/rian-dutra/PLAYBOOK.md).
 
 ### BRA-1 Logo is not the brand
 
@@ -80,7 +80,7 @@ _Source:_ RIAN checklist; PLAYBOOK §7
 
 One distinctive signature detail that only this product would have (LucraCalda: the hand-drawn carmim circle, "Preço circulado").
 
-_Source:_ [skills/design-anti-slop-and-craft/SKILL.md](../skills/design-anti-slop-and-craft/SKILL.md) §2; [logo notes](../projects/lucracalda/logo-v3-NOTES.md)
+_Source:_ [skills/design-anti-slop-and-craft/SKILL.md](../skills/design/design-anti-slop-and-craft/SKILL.md) §2; [logo notes](../projects/lucracalda/logo-v3-NOTES.md)
 
 ### BRA-14 Existing owner-approved brand choices win over generic conventions (canvas…
 

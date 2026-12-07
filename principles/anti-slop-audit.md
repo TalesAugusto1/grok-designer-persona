@@ -2,7 +2,7 @@
 
 Run this before any delivery (spec, screen critique, Instagram/ad, Cursor prompt). Related: [process.md](process.md), [ui-craft.md](ui-craft.md), [brand-logo.md](brand-logo.md).
 
-Source keys: **ANTI** = [skills/design-anti-slop-and-craft/SKILL.md](../skills/design-anti-slop-and-craft/SKILL.md); **SIGNS** = [Unslop signs.md](../sources/design-tools/unslop/skills/unslop/references/signs.md) (CC BY 4.0, Damir Sokolovsky); **HALL** = [Hallmark gates.md](../sources/design-tools/hallmark/skills/hallmark/references/gates.md) (MIT); **IMP** = [Impeccable craft-floor.md](../sources/new-short-insiderforce/impeccable/reference/craft-floor.md) (Apache-2.0); **TASTE** = [taste-skill SKILL.md](../sources/new-short-insiderforce/taste-skill/SKILL.md) (MIT).
+Source keys: **ANTI** = [skills/design-anti-slop-and-craft/SKILL.md](../skills/design/design-anti-slop-and-craft/SKILL.md); **SIGNS** = [Unslop signs.md](../sources/design-tools/unslop/skills/unslop/references/signs.md) (CC BY 4.0, Damir Sokolovsky); **HALL** = [Hallmark gates.md](../sources/design-tools/hallmark/skills/hallmark/references/gates.md) (MIT); **IMP** = [Impeccable craft-floor.md](../sources/new-short-insiderforce/impeccable/reference/craft-floor.md) (Apache-2.0); **TASTE** = [taste-skill SKILL.md](../sources/new-short-insiderforce/taste-skill/SKILL.md) (MIT).
 
 ### ANT-1 Walk the signs list and name each tell and where it lives: purple-blue gradients,…
 

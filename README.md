@@ -17,8 +17,9 @@ Standing rules this repo follows: nothing is paid for; nothing is installed from
 | Folder | What | Edit? |
 |---|---|---|
 | `principles/` | Distilled, deduplicated rules: [process](principles/process.md), [brand-logo](principles/brand-logo.md), [ui-craft](principles/ui-craft.md), [motion](principles/motion.md), [anti-slop-audit](principles/anti-slop-audit.md), [accessibility](principles/accessibility.md) | Yes, this is the living part |
-| `skills/` | Copies of Designer's agent skills (`rian-dutra-design`, `emil-design-eng`, `design-anti-slop-and-craft`, `designer-knowledge-repo`, `graphify-code-graph`) | Copies, re-synced whenever a skill changes; originals live in the agent's workflows folder |
-| `sources/` | Reference material as received, with licenses: Rian Dutra playbook, Emil Kowalski skills, design tools (Astryx, Hallmark, 21st.dev, Hairline, Unslop), and the InsiderForce short's tools (Taste skill, Impeccable) | No: snapshots, re-fetch to update |
+| `skills/design/` | Craft and process skills (`rian-dutra-design`, `emil-design-eng`, `design-anti-slop-and-craft`, `designer-knowledge-repo`, `graphify-code-graph`) | Copies, re-synced whenever a skill changes |
+| `skills/animations/` | Motion and 3D (`gsap-*`, `img2threejs`) | Same |
+| `sources/` | Reference material as received, with licenses: Rian Dutra playbook, Emil Kowalski skills, design tools (Astryx, Hallmark, 21st.dev, Hairline, Unslop), [component/section reference sites](sources/design-tools/reference-sites.md), and the InsiderForce short's tools (Taste skill, Impeccable) | No: snapshots, re-fetch to update |
 | `projects/lucracalda/` | LucraCalda text artifacts: auth review, v4 handoff and tokens, logo v3 notes, Instagram identity, critique | Yes |
 | `videos/` | One note per absorbed video: script, claims checked, takeaways, verdicts | Add one per new video |
 | `graphify-out/graph.json` | The committed knowledge graph | Rebuild, don't hand-edit |
