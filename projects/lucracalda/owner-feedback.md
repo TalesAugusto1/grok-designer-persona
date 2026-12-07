@@ -2,6 +2,16 @@
 
 Durable likes, dislikes and rejected directions from Tales. Newest first.
 
+## 2026-12-06 22:43
+
+- Money Maker (team administrator; Tales delegated these decisions) answered the v4.2 section 12 questions. Applied to the artboards and the Dev handoff at /workspace/team/handoff/lucracalda-ds/:
+- Juliana quote: hidden behind FEATURE_TESTIMONIAL, off by default; no placeholder ships (removed from the Landing artboard).
+- Payments: keep Pix (hosted Mercado Pago checkout supports Pix, card, saldo and boleto). Paywall copy "Pague com Pix, cartão ou saldo Mercado Pago". Stored method: card brand + last 4, or the method name; fallback "Pagamento via Mercado Pago". No hardcoded 4821. QA confirms Pix in sandbox.
+- Google sign-in: hide for launch; button and divider removed from Login and Cadastro.
+- Recovery in scope. Routes /recuperar-senha and /redefinir-senha. Email template in the handoff.
+- Termos and Privacidade: Dev builds draft pages (badge "Rascunho — revisão pendente"). Fale com a gente is mailto from PUBLIC_CONTACT_EMAIL, hidden when unset.
+- White chips/badges on coloured heroes darkened from 16%/18% to 10% (emerald 4.23→4.78, copper-ink 4.48→5.11).
+
 ## 2026-12-06 22:28
 
 - 2026-12-06 22:28: v4.2 approved by Tales; handed off to Dev at /workspace/team/handoff/lucracalda-ds/
