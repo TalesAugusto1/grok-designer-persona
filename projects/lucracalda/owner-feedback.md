@@ -2,6 +2,10 @@
 
 Durable likes, dislikes and rejected directions from Tales. Newest first.
 
+## 2026-12-06 21:43
+
+- Veil final ~64%, no blur (58% slightly too faint).
+
 ## 2026-12-06 21:39
 
 - Frosted layer too strong (74% + 8px blur made icons indistinguishable); icons must stay recognizable, just quieter.
