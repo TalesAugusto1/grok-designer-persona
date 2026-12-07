@@ -2,6 +2,10 @@
 
 Durable likes, dislikes and rejected directions from Tales. Newest first.
 
+## 2026-12-06 21:46
+
+- 64%/0px still too see-through; wants light blur (~15% of 8px) and less visible wall.
+
 ## 2026-12-06 21:43
 
 - Veil final ~64%, no blur (58% slightly too faint).
