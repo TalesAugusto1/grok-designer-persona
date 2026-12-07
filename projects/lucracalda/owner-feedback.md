@@ -2,6 +2,10 @@
 
 Durable likes, dislikes and rejected directions from Tales. Newest first.
 
+## 2026-12-06 23:10
+
+- Tales wants a web/desktop version; direction pass on landing, login, preço da receita (2026-12-06 23:10: Tales wants a web/desktop version; direction pass on landing, login, preço da receita). Notes: projects/lucracalda/web-v4.2.md.
+
 ## 2026-12-06 22:43
 
 - Money Maker (team administrator; Tales delegated these decisions) answered the v4.2 section 12 questions. Applied to the artboards and the Dev handoff at /workspace/team/handoff/lucracalda-ds/:
