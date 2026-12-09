@@ -8,7 +8,7 @@ The graph is built with the open-source `graphify` CLI (v0.9.127 at build time),
 |---|---|
 | Markdown (about 235 files) | `graphify update .` indexes `.md` **structurally and locally**: each file is a `page` node, each heading a `heading` node, linked by `contains` edges. Relative Markdown links between files become `references` edges, so the cross-links in `principles/` and `videos/` are real graph edges. |
 | Code (3 small `.js`/`.cjs` helper scripts inside the Emil sources) | AST extraction: functions, imports, calls. |
-| Not indexed | Prose meaning (no semantic or concept edges between ideas that never link to each other): that needs an LLM key, which we do not use. `.json`/`.css`/`LICENSE` files are skipped (`tokens.json` is flagged "potentially sensitive" by graphify and skipped; it only holds design tokens). |
+| Not indexed | Prose meaning (no semantic or concept edges between ideas that never link to each other): that needs an LLM key, which we do not use. `.json`/`.css`/`LICENSE` files are skipped (`tokens.json` is flagged "potentially sensitive" by graphify and skipped; it only holds design tokens). Deep third-party trees listed in [`.graphifyignore`](.graphifyignore) (Astryx, Hallmark, Hairline, Unslop, 21st MCP, Emil skill dumps, Impeccable, Taste) stay on disk for citation but are excluded from the graph so queries hit `principles/` and `projects/` first. |
 
 Why `update` instead of Flameo's `extract . --code-only`: `--code-only` skips every doc, so on a Markdown repo it yields only a handful of code nodes. `graphify extract .` without it needs an LLM API key. `graphify update .` is the no-cost path that still reads Markdown structure.
 
@@ -19,7 +19,20 @@ Every rule in `principles/` is its own `###` heading with an ID, for example `MO
 ```bash
 graphify update .
 graphify cluster-only . --no-label     # group nodes into communities, skip LLM naming
+# After changing .graphifyignore or deleting many files:
+graphify update . --force
+graphify cluster-only . --no-label
 ```
+
+If headings look stale after editing Markdown (old rule titles still queryable, new IDs missing), clear the local extract cache and force again:
+
+```bash
+# PowerShell
+Remove-Item -Recurse -Force graphify-out\cache, graphify-out\manifest.json, graphify-out\.graphify_build.json, graphify-out\.graphify_build_state.json -ErrorAction SilentlyContinue
+graphify update . --force
+graphify cluster-only . --no-label
+```
+
 
 `graphify-out/` is git-ignored except `graph.json` (about 2 MB), which is committed so the graph travels with the repo. `graph.html`, `GRAPH_REPORT.md`, and the cache are rebuilt locally and are not committed. Do not run `graphify hook install` or `graphify cursor install`.
 

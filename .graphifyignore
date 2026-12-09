@@ -1,0 +1,14 @@
+# Keep principles/, projects/, skills/, videos/, and thin source indexes.
+# Exclude deep third-party trees that drown keyword queries; humans still
+# open them via paths cited in principles/. After changing this file, run:
+#   graphify update . --force
+#   graphify cluster-only . --no-label
+
+sources/design-tools/astryx/
+sources/design-tools/hallmark/
+sources/design-tools/hairline/
+sources/design-tools/unslop/
+sources/design-tools/21st-dev-mcp/
+sources/emil-kowalski-skills/skills/
+sources/new-short-insiderforce/impeccable/
+sources/new-short-insiderforce/taste-skill/

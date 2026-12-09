@@ -39,14 +39,19 @@ Generated listing of every curated file (third-party `sources/` are listed by fo
 
 ## projects/lucracalda/
 
+- [projects/lucracalda/README.md](projects/lucracalda/README.md) — LucraCalda project notes
+- [projects/lucracalda/owner-feedback.md](projects/lucracalda/owner-feedback.md) — Owner likes, dislikes and rejected directions (newest first)
 - [projects/lucracalda/HANDOFF.md](projects/lucracalda/HANDOFF.md) — LucraCalda v4 — developer handoff (for the Dev agent)
-- [projects/lucracalda/auth-v4-review.md](projects/lucracalda/auth-v4-review.md) — LucraCalda · Login / Cadastro / Recuperar (v4) - review and direction
-- [projects/lucracalda/instagram-identity.md](projects/lucracalda/instagram-identity.md) — LucraCalda — Instagram visual identity v2 (draft, not for posting)
-- [projects/lucracalda/keyframes.css](projects/lucracalda/keyframes.css)
-- [projects/lucracalda/logo-v3-NOTES.md](projects/lucracalda/logo-v3-NOTES.md) — LucraCalda logo v3: 3 rough directions (DRAFT, nothing published)
-- [projects/lucracalda/lucracalda-critique.md](projects/lucracalda/lucracalda-critique.md) — LucraCalda logo v2: candid critique (Rian Dutra lens)
-- [projects/lucracalda/tokens.css](projects/lucracalda/tokens.css)
-- [projects/lucracalda/tokens.json](projects/lucracalda/tokens.json)
+- [projects/lucracalda/handoff-v4.2.md](projects/lucracalda/handoff-v4.2.md) — LucraCalda v4.2 handoff notes
+- [projects/lucracalda/web-v4.2.md](projects/lucracalda/web-v4.2.md) — Desktop / web v4.2 direction
+- [projects/lucracalda/auth-v4-review.md](projects/lucracalda/auth-v4-review.md) — Login / Cadastro / Recuperar (v4) review and direction
+- [projects/lucracalda/instagram-identity.md](projects/lucracalda/instagram-identity.md) — Instagram visual identity v2 (draft, not for posting)
+- [projects/lucracalda/logo-v3-NOTES.md](projects/lucracalda/logo-v3-NOTES.md) — Logo v3: 3 rough directions (DRAFT)
+- [projects/lucracalda/lucracalda-critique.md](projects/lucracalda/lucracalda-critique.md) — Logo v2 candid critique (Rian Dutra lens)
+- [projects/lucracalda/tokens.css](projects/lucracalda/tokens.css) — Design tokens (CSS)
+- [projects/lucracalda/tokens.json](projects/lucracalda/tokens.json) — Design tokens (JSON)
+- [projects/lucracalda/keyframes.css](projects/lucracalda/keyframes.css) — Motion keyframes
+- [projects/lucracalda/forms-v4.2/NOTES.md](projects/lucracalda/forms-v4.2/NOTES.md) — Empty states + recipe/ingredient forms direction (frames 24–26)
 
 ## videos/
 
@@ -57,15 +62,16 @@ Generated listing of every curated file (third-party `sources/` are listed by fo
 
 ## sources/ (third-party snapshots, see [ATTRIBUTION.md](ATTRIBUTION.md))
 
-- `sources/betterstack-J1RYxganY20` (4 files)
-- `sources/design-tools` (160 files)
-- `sources/emil-kowalski-skills` (36 files)
-- `sources/new-short-insiderforce` (30 files)
-- `sources/nick-automates-4IYe3bZytgs` (2 files)
-- `sources/rian-dutra` (3 files)
+Deep trees are on disk but excluded from the graph via [`.graphifyignore`](.graphifyignore).
+
+- `sources/betterstack-J1RYxganY20`
+- `sources/design-tools` (NOTES + tool snapshots; Astryx/Hallmark/Hairline/Unslop/21st ignored by graph)
+- `sources/emil-kowalski-skills` (cheatsheets indexed; `skills/` ignored by graph)
+- `sources/new-short-insiderforce` (READMEs; Impeccable/Taste ignored by graph)
+- `sources/nick-automates-4IYe3bZytgs`
+- `sources/rian-dutra`
 
 ## Root
 
-- [README.md](README.md), [GRAPH.md](GRAPH.md), [ATTRIBUTION.md](ATTRIBUTION.md), `graphify-out/graph.json`
-- projects/lucracalda/owner-feedback.md: Tales's likes, dislikes and rejected directions, newest first.
-- skills/design/designer-knowledge-repo/SKILL.md: the start/end-of-job loop that keeps this repo as Designer's source of truth.
+- [README.md](README.md), [GRAPH.md](GRAPH.md), [ATTRIBUTION.md](ATTRIBUTION.md), `.graphifyignore`, `graphify-out/graph.json`
+- [skills/design/designer-knowledge-repo/SKILL.md](skills/design/designer-knowledge-repo/SKILL.md): start/end-of-job loop for this repo as Designer's source of truth.
