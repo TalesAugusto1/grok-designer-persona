@@ -4,6 +4,10 @@ Durable likes, dislikes and rejected directions from Tales. Newest first.
 
 Craft rules promoted into principles (keep dating new feedback here; extend the IDs when a rule generalizes): [UI-18](../../principles/ui-craft.md), [UI-25](../../principles/ui-craft.md)–[UI-31](../../principles/ui-craft.md), [PRO-20](../../principles/process.md)–[PRO-22](../../principles/process.md). Product facts (Pix, pricing, flags) stay in this log per [PRO-21](../../principles/process.md).
 
+## 2026-12-09 15:50
+
+- Money Maker (via Tales's "make it work", 2026-12-09): design empty states and recipe/ingredient forms in v4.2. Direction drawn (frames 24-26, projects/lucracalda/forms-v4.2/NOTES.md): one white card + Lucide outline + one carmim action; dark panel shows the ghost of the result; save button lives in the sticky dark ticket; ingredient unit as chips on mobile; "Lucro sobre o custo" wording. Awaiting go-ahead before polish. Open questions for Money Maker listed in NOTES.md.
+
 ## 2026-12-07 01:12 (desktop v4.2 approved)
 
 - **Desktop v4.2 approved by Tales, 2026-12-07 01:12** (America/Sao_Paulo). His message: "perefect, aproved", after reviewing the cadastro split panel with the outline wall and the seam fade centered on the green edge. The full 1440 set is approved (frames 00–23, including the archived `later-13-receitas-kpi` frame, which stays out of v1). No polish pass requested.

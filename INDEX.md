@@ -51,6 +51,7 @@ Generated listing of every curated file (third-party `sources/` are listed by fo
 - [projects/lucracalda/tokens.css](projects/lucracalda/tokens.css) — Design tokens (CSS)
 - [projects/lucracalda/tokens.json](projects/lucracalda/tokens.json) — Design tokens (JSON)
 - [projects/lucracalda/keyframes.css](projects/lucracalda/keyframes.css) — Motion keyframes
+- [projects/lucracalda/forms-v4.2/NOTES.md](projects/lucracalda/forms-v4.2/NOTES.md) — Empty states + recipe/ingredient forms direction (frames 24–26)
 
 ## videos/
 
