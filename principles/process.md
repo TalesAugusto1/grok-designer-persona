@@ -117,3 +117,21 @@ _Source:_ [skills/emil-design-eng/SKILL.md](../skills/design/emil-design-eng/SKI
 Several iteration rounds: one detector pass or one fix is not a finished design. Anti-slop tools still need more than one cycle before the improvement over the base model is obvious, and a first fix can introduce the rebound in ANT-15. One-shotting remains weak.
 
 _Source:_ [videos/betterstack-J1RYxganY20.md](../videos/betterstack-J1RYxganY20.md); extends [ANT-12](anti-slop-audit.md)
+
+### PRO-20 Promote reusable owner feedback into principles in the same session
+
+When owner or Money Maker feedback states a rule for later work (layout, craft, rejected motifs), add or extend a principle with a new ID in the same session, and leave the dated entry in `projects/<project>/owner-feedback.md`. Do not leave durable craft rules only in the log.
+
+_Source:_ [designer-knowledge-repo](../skills/design/designer-knowledge-repo/SKILL.md); [owner-feedback](../projects/lucracalda/owner-feedback.md)
+
+### PRO-21 Product facts live in project notes; do not invent pricing, payments or flags
+
+Pricing lines, payment methods, feature flags, launch-hidden controls and copy locked by Money Maker live in `projects/<project>/` (owner feedback and handoff). Query those before drawing paywalls or auth. Principles hold craft; project notes hold product facts.
+
+_Source:_ [owner-feedback](../projects/lucracalda/owner-feedback.md) 2026-12-06–07; extends [PRO-17](process.md)
+
+### PRO-22 Use the approved style reference page before inventing a new look
+
+For LucraCalda, the OpenPaper page "Redesign v4 · Visual copy" is the style reference for new screens. Do not reopen rejected directions (for example Redesign v5 · Refinado, hand-drawn title circles). Login title stays "Que bom te ver de novo".
+
+_Source:_ [owner-feedback](../projects/lucracalda/owner-feedback.md) 2026-12-06 21:03; extends [PRO-8](process.md), [PRO-10](process.md)
