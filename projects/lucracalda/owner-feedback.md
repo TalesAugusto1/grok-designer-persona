@@ -95,3 +95,10 @@ Craft rules promoted into principles (keep dating new feedback here; extend the 
 
 - Tales approved the empty-states / forms direction (frames 24-26) on 2026-12-09 15:56, via Money Maker. Money Maker's answers: (1) no per-recipe margin in v1, show it read-only with "Mudar em Conta ›", nullable `recipes.profit_margin` is a later Pro idea; (2) labels "62% sobre o custo" and "38% do preço é lucro"; (3) Custos fixos row in the ticket only when above 0; (4) "Criar receita" with no ingredients goes to the Ingredientes empty state first; (5) deleting an ingredient used by recipes opens a confirm listing them, delete still allowed, espresso confirm button, modal on desktop and bottom sheet on mobile.
 - Full set (frames 24-43) drawn and handed off 2026-12-09: `/workspace/team/handoff/lucracalda-ds/FORMS.md`, `screens/forms/`, HANDOFF.md section 15, rebuilt lucracalda-ds.zip. Reusable rules promoted: UI-32 to UI-35, PRO-23. Product facts stay here and in `forms-v4.2/`.
+
+## 2026-12-09 (Tales via Bots Manager): test Instagram ad v2
+
+- **Disliked (v1):** a generic food scene, SDXL ignoring the phone, boxes and brigadeiros, no text space, and a layout that was only a photo plus a cream text band.
+- **Asked for:** real layouts with the real app UI on a phone as the hero, local generation on gnome-castle, brand system v4.2, test only. Done in [ads-v2-test](ads-v2-test/NOTES.md); rule promoted as [BRA-15](../../principles/brand-logo.md).
+- Waiting: Tales's pick among A/B/C.
+

@@ -87,3 +87,10 @@ _Source:_ [skills/design-anti-slop-and-craft/SKILL.md](../skills/design/design-a
 Existing owner-approved brand choices win over generic conventions (canvas #FAF7F2, login title "Que bom te ver de novo").
 
 _Source:_ ANTI §3; [auth review](../projects/lucracalda/auth-v4-review.md)
+
+### BRA-15 Ads: compose the layout yourself; generative AI only supplies isolated props
+
+For ads and social posts, never ask an image model to compose the scene (phone, product, text space). Draw the layout (type, phone frame with the real product UI, callouts) in code, and generate only single, isolated subjects on a seamless backdrop in the brand's canvas colour, several seeds each. Cut them out, check the edges and any stated count (a "box of 6" must show 6), and ground them with a contact shadow. Keep the composites swappable, so real photos can replace the AI props later without re-layout.
+
+_Source:_ [LucraCalda ads v2 test](../projects/lucracalda/ads-v2-test/NOTES.md) (2026-12-09; v1 SDXL scene ignored the phone and boxes and left no text space). Extends BRA-10 and BRA-11.
+
