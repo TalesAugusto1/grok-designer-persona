@@ -84,3 +84,7 @@ Durable likes, dislikes and rejected directions from Tales. Newest first.
 - **Rejected:** Redesign v5 · Refinado (page deleted).
 - **Redo requested (Telas faltantes):** Login, Cadastro, Recuperar senha, Landing, Assinatura (Pro plan).
 - The login title stays "Que bom te ver de novo".
+
+## 2026-12-09 15:50
+
+- Money Maker (via Tales's "make it work", 2026-12-09): design empty states and recipe/ingredient forms in v4.2. Direction drawn (frames 24-26, projects/lucracalda/forms-v4.2/NOTES.md): one white card + Lucide outline + one carmim action; dark panel shows the ghost of the result; save button lives in the sticky dark ticket; ingredient unit as chips on mobile; "Lucro sobre o custo" wording. Awaiting go-ahead before polish. Open questions for Money Maker listed in NOTES.md.
