@@ -189,3 +189,27 @@ _Source:_ OWNER 2026-12-06 21:03; extends [UI-24](ui-craft.md), [UI-26](ui-craft
 White chips and badges on coloured heroes need opacity low enough that text still clears ~4.5:1 (LucraCalda: ~10%, not 16–18%). Measure after any hero tint change; see [A11Y-1](accessibility.md) and [A11Y-2](accessibility.md).
 
 _Source:_ OWNER 2026-12-06 22:43; extends [A11Y-1](accessibility.md)
+
+### UI-32 Empty states: one card, one action, the dark panel shows the ghost of the result
+
+A first-use empty state is one white card (outline icon in a tinted tile, serif headline, one sentence, one primary action, at most one quiet link). On desktop the one dark panel stays and shows the ghost of what the screen will produce ("R$ –,––", dimmed rows), so the empty state also says what the user gets. No illustration. "No results" is a different state: no ghost panel, no new primary action, only "Limpar busca". "Missing data" (settings not set) points to the screen that fixes it.
+
+_Source:_ OWNER 2026-12-09 (Money Maker approved direction frames 24-26); extends [UI-24](ui-craft.md); see `projects/lucracalda/forms-v4.2/`
+
+### UI-33 Forms: the save action lives in the live result; inherited values are read-only with a link
+
+When a form feeds a computed result (price ticket, cost per kg), put the primary save button inside that sticky result (desktop) or a sticky bottom bar with a "Ver detalhes" sheet (mobile), so the screen keeps one primary action. Values inherited from another screen (margin from Conta) show read-only with a "Mudar em {{tela}} ›" link instead of a disabled field. Optional cost rows (fixed costs) appear only when above zero.
+
+_Source:_ OWNER 2026-12-09 (Money Maker answers 1-3); extends [UI-17](ui-craft.md)
+
+### UI-34 Validation: inline first, summary only for two or more, never block the layout
+
+Validate on blur and on submit. Inline error under the field (border + soft ring + icon + a message that says what to do). Show a summary banner only when two or more fields fail, with links that focus each field; focus the first invalid field. The result panel shows its incomplete state, the save button stays enabled, and while saving it keeps its width, disables fields and shows a spinner.
+
+_Source:_ OWNER 2026-12-09; extends [UI-19](ui-craft.md), [UI-20](ui-craft.md)
+
+### UI-35 Destructive confirms name the impact, use the dark neutral button, never the brand action colour
+
+A delete confirm lists what depends on the item (recipes that use the ingredient) and states the real consequence as the data model implements it. The confirm button is the espresso (dark neutral) button; the brand action colour (carmim) stays reserved for the primary create/save action. Modal on desktop, bottom sheet on mobile, focus trap, Esc/scrim cancels.
+
+_Source:_ OWNER 2026-12-09 (Money Maker answer 5); extends [UI-20](ui-craft.md)

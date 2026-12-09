@@ -90,3 +90,8 @@ Craft rules promoted into principles (keep dating new feedback here; extend the 
 - **Rejected:** Redesign v5 · Refinado (page deleted).
 - **Redo requested (Telas faltantes):** Login, Cadastro, Recuperar senha, Landing, Assinatura (Pro plan).
 - The login title stays "Que bom te ver de novo".
+
+## 2026-12-09 15:56
+
+- Tales approved the empty-states / forms direction (frames 24-26) on 2026-12-09 15:56, via Money Maker. Money Maker's answers: (1) no per-recipe margin in v1, show it read-only with "Mudar em Conta ›", nullable `recipes.profit_margin` is a later Pro idea; (2) labels "62% sobre o custo" and "38% do preço é lucro"; (3) Custos fixos row in the ticket only when above 0; (4) "Criar receita" with no ingredients goes to the Ingredientes empty state first; (5) deleting an ingredient used by recipes opens a confirm listing them, delete still allowed, espresso confirm button, modal on desktop and bottom sheet on mobile.
+- Full set (frames 24-43) drawn and handed off 2026-12-09: `/workspace/team/handoff/lucracalda-ds/FORMS.md`, `screens/forms/`, HANDOFF.md section 15, rebuilt lucracalda-ds.zip. Reusable rules promoted: UI-32 to UI-35, PRO-23. Product facts stay here and in `forms-v4.2/`.

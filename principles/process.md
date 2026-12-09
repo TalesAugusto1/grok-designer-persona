@@ -135,3 +135,9 @@ _Source:_ [owner-feedback](../projects/lucracalda/owner-feedback.md) 2026-12-06�
 For LucraCalda, the OpenPaper page "Redesign v4 · Visual copy" is the style reference for new screens. Do not reopen rejected directions (for example Redesign v5 · Refinado, hand-drawn title circles). Login title stays "Que bom te ver de novo".
 
 _Source:_ [owner-feedback](../projects/lucracalda/owner-feedback.md) 2026-12-06 21:03; extends [PRO-8](process.md), [PRO-10](process.md)
+
+### PRO-23 Check the data model before drawing consequences or controls
+
+Before drawing a destructive confirm, a margin or limit control, or copy that promises a result, read the repo schema and queries (columns, foreign keys with `ON DELETE`, settings tables). Draw only controls the model supports in v1 (no per-recipe margin when only a global default exists), and write the real consequence (cascade removes the ingredient from recipes). Park missing columns as "later" notes in `projects/<project>/`.
+
+_Source:_ OWNER 2026-12-09 (Money Maker answers 1 and 5); `precifica-doces` schema `recipe_ingredients ... on delete cascade`; extends [PRO-21](process.md)

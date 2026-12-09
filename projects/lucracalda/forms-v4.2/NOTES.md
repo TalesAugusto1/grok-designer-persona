@@ -1,41 +1,54 @@
-# LucraCalda v4.2 · Vazios e formulários (direção, sem polimento)
+# LucraCalda v4.2 · Vazios e formulários (NOTES)
 
-OpenPaper file `01M94PM2NGRPY9PHMACCYYTAK9`, page **"v4.2 · Vazios e formulários"** (`p-c-0`). Generator: `src/forms.py` (do not ship). Rebuild: `cd src && python3 forms.py a b c`.
-Status: direction only. No polish pass until Tales or Money Maker says go.
+OpenPaper file `01M94PM2NGRPY9PHMACCYYTAK9`, page **"v4.2 · Vazios e formulários"** (`p-c-0`). Generator `src/forms_all.py` (do not ship). Rebuild: `cd src && python3 forms_all.py [frame numbers]`. Handoff for Dev: `/workspace/team/handoff/lucracalda-ds/FORMS.md` and `screens/forms/`.
+
+History: direction frames 24-26 approved by Tales on 2026-12-09 15:56 via Money Maker; full set (frames 24-43) drawn 2026-12-09 afternoon applying Money Maker's five answers. No polish pass.
 
 ## Frames
-| PNG (1× and @2x) | Screen | Size |
-|---|---|---|
-| `24-receitas-vazio.png` | Receitas · vazio (primeiro uso, 0 de 3), app shell | 1440 |
-| `25-nova-receita.png` | Nova receita: nome, rende, tempo, ingredientes, custos extras, lucro, preço sugerido | 1440 |
-| `26-novo-ingrediente-mobile.png` | Novo ingrediente: nome, tamanho + unidade, preço → custo por kg | 390 |
+| # | PNG (1× e @2x) | Tela | Largura | Rota / gatilho |
+|---|---|---|---|---|
+| 24 | `24-receitas-vazio.png` | Receitas · vazio | 1440 | `/dashboard/recipes` (0 receitas) |
+| 25 | `25-nova-receita.png` | Nova receita | 1440 | `/dashboard/recipes/new` |
+| 26 | `26-novo-ingrediente-mobile.png` | Novo ingrediente | 390 | `/dashboard/ingredients/new` |
+| 27 | `27-receitas-vazio-mobile.png` | Receitas · vazio | 390 | `/dashboard/recipes` (0 receitas) |
+| 28 | `28-ingredientes-vazio.png` | Ingredientes · vazio | 1440 | `/dashboard/ingredients` (0 ingredientes) |
+| 29 | `29-ingredientes-vazio-mobile.png` | Ingredientes · vazio | 390 | `/dashboard/ingredients` (0 ingredientes) |
+| 30 | `30-ingredientes-sem-resultado.png` | Ingredientes · busca sem resultado | 1440 | `/dashboard/ingredients` (busca ou filtro sem item) |
+| 31 | `31-ingredientes-sem-resultado-mobile.png` | Ingredientes · busca sem resultado | 390 | idem |
+| 32 | `32-tabela-vazio-sem-receitas.png` | Tabela & Zap · sem receitas | 1440 | `/dashboard/tabela` (0 receitas) |
+| 33 | `33-tabela-vazio-sem-conta.png` | Tabela & Zap · sem dados da Conta | 1440 | `/dashboard/tabela` (settings não carregou) |
+| 34 | `34-nova-receita-mobile.png` | Nova receita · barra de preço fixa | 390 | `/dashboard/recipes/new` |
+| 35 | `35-nova-receita-mobile-resumo.png` | Nova receita · folha com o resumo do preço | 390 | `/dashboard/recipes/new` ("Ver detalhes") |
+| 36 | `36-novo-ingrediente-desktop.png` | Novo ingrediente | 1440 | `/dashboard/ingredients/new` |
+| 37 | `37-editar-receita.png` | Editar receita (com Custos fixos) | 1440 | `/dashboard/recipes/[id]/edit` |
+| 38 | `38-editar-ingrediente-mobile.png` | Editar ingrediente | 390 | `/dashboard/ingredients/[id]/edit` |
+| 39 | `39-erro-um-campo-mobile.png` | Erro de validação · um campo | 390 | `/dashboard/ingredients/new` |
+| 40 | `40-erro-varios-campos.png` | Erro de validação · vários campos (resumo) | 1440 | `/dashboard/recipes/new` |
+| 41 | `41-salvando-mobile.png` | Salvando | 390 | `/dashboard/ingredients/new` |
+| 42 | `42-excluir-ingrediente-modal.png` | Excluir ingrediente · modal | 1440 | `/dashboard/ingredients` (ação Excluir) |
+| 43 | `43-excluir-ingrediente-folha-mobile.png` | Excluir ingrediente · folha | 390 | `/dashboard/ingredients` (ação Excluir) |
 
-## Problem and audience (assumed, nobody answered)
-A confeiteira abre o app sem nenhuma receita, ou precisa cadastrar o brigadeiro dela às 22h com a panela ainda no fogo. Ela tem de entender em 2 segundos o que fazer e o que ganha. Assumptions: celular na cozinha para ingredientes, notebook para montar receita.
+Overview: `00-overview-forms.png`.
 
-## Audit (anti-slop)
-No gradient, glow, emoji, cartoon or invented metric. The only icons are Lucide outlines at stroke 1.5, same as the wall. Carmim stays on one button per screen. Chrome is quiet; the one rich moment is the dark price panel. Rules applied: DS-system (HANDOFF/DESKTOP), design-anti-slop §3 (quiet chrome, tokens only, 4px grid), emil-design-eng (press scale 0.97 on buttons at build time), graph hit "Empty State Design" (what will be here / how to start / visual interest).
+## Direction (approved, 5 lines)
+1. **Pattern.** Every empty state is one white card: Lucide outline in a copper tile, Fraunces headline, one sentence, one carmim action, a quiet text link. The dark right panel shows the ghost of what the screen will produce ("R$ –,––"). No illustration, no wall inside the app.
+2. **Ingredientes and Tabela.** Ingredientes vazio: `tag` icon, "Adicionar ingrediente". No results: no ghost panel, only "Limpar busca". Tabela & Zap: `receipt-text` ("Cadastrar receita") or `percent` ("Ir para Conta") when Conta data is missing.
+3. **Edit and delete.** Edit reuses the form. Delete is a quiet text action; the confirm names the recipes that use the ingredient and uses an espresso button (modal on desktop, bottom sheet on mobile).
+4. **Validation.** Inline under the field (carmim border + ring, #A3224A text), summary banner only for 2+ errors, focus on the first invalid field, save button keeps its width while saving.
+5. **Other breakpoint.** Below 1024 the ticket becomes a sticky price bar plus a sheet, ingredient rows stack, the ghost block goes under the card.
 
-## Direction (5 lines)
-1. **Pattern.** Every empty state is one white card: Lucide outline in a copper tile, a Fraunces headline, one sentence, one carmim action, and a quiet text link. The dark right panel shows the *ghost* of what the screen will produce ("R$ –,––"), so the empty state also says what she gets. No illustration, no wall inside the app.
-2. **Ingredientes and Tabela.** Ingredientes vazio: same card, `tag` icon, "Cadastre o primeiro ingrediente", action "Adicionar ingrediente" (opens the form in frame 26 style; desktop shows it as a centered 8-col card with the "Você paga" panel on the right). Search with no results: no CTA, only "Limpar busca". Tabela & Zap vazio: `receipt-text` icon, "A tabela nasce das suas receitas", action "Cadastrar receita"; without Conta data, the action is "Ir para Conta".
-3. **Edit and delete.** Edit reuses the same form with the title "Editar …" and the same save button. Delete is a quiet text action in the row, never carmim; it opens a confirm (modal on desktop, bottom sheet on mobile) that names where the item is used ("Usado em 2 receitas") and confirms with an espresso button.
-4. **Validation.** Inline under the field on blur and on submit: carmim 1.5px border + soft ring (same as Login · erro), alert icon, #A3224A 13/600 text. A summary banner only when 2+ fields fail; focus moves to the first invalid field. The save button keeps its width while loading. Messages say what to do: "Dê um nome ao ingrediente", "Informe o tamanho da embalagem", "O preço precisa ser maior que zero", "Escolha pelo menos um ingrediente".
-5. **Other breakpoint.** Below 1024 the recipe form is one column, the ingredient row becomes a stacked card (select full width, quantity + unit below), and the price ticket collapses into a sticky bottom bar ("R$ 3,80 por unidade · Ver detalhes" opens a sheet; Salvar lives there). Empty-state card goes full width and the ghost panel drops under it. The ingredient form on mobile is frame 26. 1024–1279: rail 72, panel 320.
+## Money Maker's answers applied (2026-12-09)
+1. No per-recipe margin in v1: the recipe form shows it read-only with "Mudar em Conta ›". **Later Pro idea:** nullable `recipes.profit_margin` column to override the Conta margin per recipe.
+2. Labels: "62% sobre o custo" for the field; "38% do preço é lucro" under the donut.
+3. Custos fixos row in the ticket only when above 0; frame 37 is the variant with a value (R$ 0,20/un).
+4. "Criar do zero" / "Cadastrar receita" with 0 ingredients goes to the Ingredientes empty state first.
+5. Deleting an ingredient used by recipes: confirm that lists them, delete still allowed, espresso confirm button. Repo fact: `recipe_ingredients.ingredient_id` is `ON DELETE CASCADE`, so the ingredient leaves those recipes; the copy says so.
 
-## Decisions drawn
-- **Receitas vazio.** Primary "Começar em 2 minutos" keeps the real route `/dashboard/onboarding` (brigadeiro gourmet example). "Criar do zero" → `/dashboard/recipes/new`. Sidebar plan card at 0 de 3 reads "3 receitas grátis para começar." and hides the Pro link (nothing to upsell yet).
-- **Nova receita.** Fields match the repo (`recipes/new.tsx`): name, yield quantity + unit (unidades/fatias/porções/dz), preparation time (min), ingredient rows (ingredient select, quantity, unit; cost is computed from the Ingredientes price), packaging cost per unit, energy cost (whole batch). Ingredient rows show the stored price per kg under the name so it reads as "pulled from Ingredientes". The Save button sits in the sticky dark panel (same ticket as frame 03), so there is still one carmim action. The empty 5th row shows the focus state.
-- **Lucro.** Written "Lucro sobre o custo" because the calculator uses price = custo × (1 + lucro), as frame 03 does ("+62% sobre custo").
-- **Novo ingrediente (mobile).** Unit as six chips (g, kg, ml, L, un, dz) instead of a `<select>`: all options visible, 44px targets. Live "Você paga R$ 20,23 / kg" preview and "100 g na receita" cost. Save button is a sticky bar. Desktop would use a select for the unit.
-- Copy went through the humanizer rules (PT-BR, no em dashes, no triads as slogans, no filler).
+## Copy
+Written in PT-BR and run through the humanizer rules: no em dashes, no filler transitions, no slogan triads, no "not X but Y". Full copy catalogue in FORMS.md section 5.
+
+## Not drawn (rules in FORMS.md)
+Tabela & Zap empties on mobile, edit ingredient on desktop, the "unused ingredient" delete variant, tablet 1024-1279.
 
 ## EXAMPLE DATA (not real customer data)
-All numbers and names in these frames are **example data**, the same sample as frame 03 so the screens agree: shop "Doces da Ana", recipe "Brigadeiro Belga 54%" (30 un, 45 min, R$ 24/h), ingredients and prices (leite condensado 790 g R$ 15,98; chocolate belga 200 g R$ 14,90; granulado 80 g R$ 4,73; creme de leite 200 g R$ 3,99; embalagem R$ 0,35/un; gás e luz R$ 2,40 no lote), lucro 62%, preço R$ 3,80, lote R$ 70,50. Ingredient form example: leite condensado 395 g por R$ 7,99 = R$ 20,23/kg. Do not ship these as defaults except where the onboarding example already does.
-
-## Open product questions (for Money Maker)
-1. **Margin per recipe?** The repo has only `settings.default_profit_margin`. Frame 25 lets her change it per recipe, which needs a nullable `recipes.profit_margin`. If not in v1, render the slider read-only with "Mudar em Conta ›".
-2. **Naming.** "Lucro sobre o custo 62%" (what she types) vs "38% lucro" (share of price in the donut). OK to show both as drawn?
-3. **Custos fixos.** The calculator adds `monthly_fixed_costs / expected_monthly_units` per unit. The sample has R$ 0, so the ticket has no row. When it is above 0, add a fifth legend row "Custos fixos"? Proposal: yes, only when above 0.
-4. **Criar do zero with no ingredients.** `recipes/new` stops with "Cadastrar primeiro ingrediente". Proposal: when she has 0 ingredients, "Criar do zero" goes to Ingredientes vazio first.
-5. **Delete ingredient used in recipes.** The repo uses `window.confirm` with no usage check. Block, or warn and keep the recipes with a gap? Proposal: warn with the recipe names, delete allowed, recipes show "ingrediente removido" until fixed.
+Same sample as frame 03 so screens agree: shop "Doces da Ana"; recipe "Brigadeiro Belga 54%" (30 un, 45 min, R$ 24/h); lines leite condensado 790 g R$ 15,98, chocolate belga 200 g R$ 14,90, granulado 80 g R$ 4,73, creme de leite 200 g R$ 3,99 (lote R$ 39,60); embalagem R$ 0,35/un; gás e luz R$ 2,40; lucro 62%; price R$ 3,80 (rounded sample), lucro R$ 1,45, R$ 43,50 no lote, custo R$ 2,35, lote R$ 70,50, iFood 20% R$ 4,75. Ingredient sample: leite condensado 395 g R$ 7,99 = R$ 20,23/kg; edit example R$ 8,49 = R$ 21,49/kg (+6,3%). Custos fixos variant: R$ 400/mês ÷ 2.000 un = R$ 0,20/un; custo R$ 2,55, price R$ 4,13, lucro R$ 1,58, R$ 47,43 no lote, lote R$ 76,50, iFood R$ 5,16. Search term "granulado de cor". Do not ship these as defaults.
