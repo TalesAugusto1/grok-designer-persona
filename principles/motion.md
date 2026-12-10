@@ -129,3 +129,9 @@ _Source:_ [auth review](../projects/lucracalda/auth-v4-review.md) (visual layer)
 Spec landing motion as a table (element, trigger, property, duration, easing, stagger, reduced-motion fallback). UI feedback stays ≤300 ms ease-out with no bounce: press scale .97 at about 160 ms, hover 150–220 ms, reveals 12–16 px at 240–280 ms fired once. Shadows animate a pseudo-element's opacity. Only the authored moment (e.g. a count-up of the hero value with tabular figures, about 700 ms) may run longer. Reduced motion shows the final state, keeps opacity-only feedback and turns press scale into a colour change. Gate hover with MOT-19 and run GSAP inside `gsap.matchMedia()`.
 
 _Source:_ [landing-pricing-v3](../projects/lucracalda/landing-pricing-v3.md); extends [MOT-16](motion.md), [MOT-10](motion.md), [MOT-19](motion.md)
+
+### MOT-22 "Melt" illustration: animate the shape's length, melt first, idle only after
+
+For a sauce/calda drip or any liquid-like illustration, animate each drip's length instead of scaling it (scaling stretches the round tip and the stroke). Split the compound path into a field fill, edge strokes that skip each drip mouth, and one fill + outline stroke per drip, so every drip can grow independently without breaking the ink line; rebuild the round tip from a length proxy each frame. Sequence: drips start short and melt to full length slowly (2.5–4 s per drip, sine.inOut, staggered with a little seeded random variance for an organic feel), triggered once by ScrollTrigger when about 30% in view (`top 70%`). The subtle ooze loop (100% ↔ 105–108%, 4–6 s yoyo) starts only on each drip's melt completion. Reduced motion: full length, static. Chain narrative moments that share a viewport (the arrow waits for the receipt to finish) instead of letting them fire together.
+
+_Source:_ [landing-pricing-v4-gumroad](../projects/lucracalda/landing-pricing-v4-gumroad.md); extends [MOT-21](motion.md)
