@@ -34,3 +34,11 @@ Approved by Tales on 2026-12-10 ("perfect!"), then rebuilt in OpenPaper.
 - Build detail: split the single field path into a fill (wavy top, straight bottom), a top-wave stroke, bottom-edge stroke segments that skip each drip mouth, and one fill + open U stroke per drip, so each drip's length can animate without breaking the 3px ink line; the round tip is rebuilt every frame from the length proxy.
 - OpenPaper: note frame "Motion · v4 gumroad" (9JO-0) on 01 · Landing to the right of 8ZU-0 (x 7600). Backup `C:\Users\tales\.openpaper\backups\20261210-181615-designer\`.
 - Hero FloatingAlert ("Leite condensado subiu 6,7%") left out (unbuilt feature); hero background solid espresso instead of the icon wall.
+
+### Idle loops (owner 2026-12-10: "the animations are perfect! i just feel we are missing idle animations, while the screen has no interaction, something small yet significative so we dont have whole static content")
+- Added to `animated/index.html`; spec section "Idle" in `animated/motion-spec.md`.
+- Chosen: hero phone/recipe card float (6s) · doodle brigadeiros + piping bag breathe ±1–1.5° and scale 1→1.015 (4.6–7.4s, seeded) · sparkles twinkle scale 1→1.14 / opacity 1→.7 (3.2–4.4s) · whisk sway ±1.6° from the handle (6.8s) · receipt paper flutter ±0.45°, y −1.5px (7.6s) · Zap bubble soft highlight glides to the next row every 4s · price tag pendulum ±1.8° from its hole (5.2s) · six brigadeiros bob −4px one at a time, 0.9s apart, 2.4s rest (≈7.8s) · button arrows nudge → 3px every 5s · calda ooze and wavy top as before.
+- Skipped: steam (no steam doodle) and typing dots (would add UI not in the design).
+- Rule: each loop is created paused and armed only after its element's entrance; one manager plays it only while armed + on screen + tab visible. Transform/opacity only. Reduced motion: none.
+- Recordings re-cut with ~4.3s untouched idle on the hero and ~4.5s on pricing: `animated/recording/desktop.mp4` (37.7s), `mobile.mp4` (31.6s); previous cuts kept as `desktop-v1.mp4`, `mobile-v1.mp4`.
+- OpenPaper: "Idle · enquanto ninguém mexe" section appended to note frame 9JO-0 (frame height 1300 → 1900 so it fits). Backup `C:\Users\tales\.openpaper\backups\20261210-185415-designer\`.
