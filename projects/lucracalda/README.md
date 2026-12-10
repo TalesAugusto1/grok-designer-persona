@@ -13,3 +13,4 @@ Files here: [auth review and Cursor prompts](auth-v4-review.md), [v4 handoff](HA
 Status (2026-12-06): v4 approved and handed to Dev; logo direction B "Preço circulado" recommended, not yet chosen; auth login title decided "Que bom te ver de novo"; auth visual layer decided "Caderno + marca d'água Ateliê" (prompt written, Cursor is applying).
 
 - [landing-pricing-v2.md](landing-pricing-v2.md): 2026-12-10 landing benefícios + planos v2 proposal (em-breve handling, aligned plan rows).
+- [landing-pricing-v3.md](landing-pricing-v3.md): 2026-12-10 v3 premium recomposition: one moment per section, R$ 3,80 thread, Pro dominant, motion spec.

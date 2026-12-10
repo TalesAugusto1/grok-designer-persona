@@ -123,3 +123,9 @@ _Source:_ EMIL "Touch device hover states"
 Background ornament (notebook ruling, watermark pattern, hand-drawn circle) must come from her world, stay under about 6% behind fields, pause while typing, and never change text contrast.
 
 _Source:_ [auth review](../projects/lucracalda/auth-v4-review.md) (visual layer); [skills/rian-dutra-design/SKILL.md](../skills/design/rian-dutra-design/SKILL.md) 9
+
+### MOT-21 Landing micro-motion spec: a table per element, one exception for the authored moment
+
+Spec landing motion as a table (element, trigger, property, duration, easing, stagger, reduced-motion fallback). UI feedback stays ≤300 ms ease-out with no bounce: press scale .97 at about 160 ms, hover 150–220 ms, reveals 12–16 px at 240–280 ms fired once. Shadows animate a pseudo-element's opacity. Only the authored moment (e.g. a count-up of the hero value with tabular figures, about 700 ms) may run longer. Reduced motion shows the final state, keeps opacity-only feedback and turns press scale into a colour change. Gate hover with MOT-19 and run GSAP inside `gsap.matchMedia()`.
+
+_Source:_ [landing-pricing-v3](../projects/lucracalda/landing-pricing-v3.md); extends [MOT-16](motion.md), [MOT-10](motion.md), [MOT-19](motion.md)

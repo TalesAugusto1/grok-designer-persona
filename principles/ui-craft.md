@@ -213,3 +213,15 @@ _Source:_ OWNER 2026-12-09; extends [UI-19](ui-craft.md), [UI-20](ui-craft.md)
 A delete confirm lists what depends on the item (recipes that use the ingredient) and states the real consequence as the data model implements it. The confirm button is the espresso (dark neutral) button; the brand action colour (carmim) stays reserved for the primary create/save action. Modal on desktop, bottom sheet on mobile, focus trap, Esc/scrim cancels.
 
 _Source:_ OWNER 2026-12-09 (Money Maker answer 5); extends [UI-20](ui-craft.md)
+
+### UI-36 One dominant moment per section, tied together by one shared thread
+
+When the components are fine but the page "doesn't work", fix the composition, not the parts. Give each section one dominant object (a panel with a real product artefact, a single dark plan card) instead of several equal tinted blocks. Run one concrete value through the sections (LucraCalda: the R$ 3,80 brigadeiro from the ticket, to the Zap message, to the Pro price comparison) so the page reads as one argument. Repeat the same intro structure (editorial split H2/lead) across sections and give the gaps between sections a clear rhythm (96 px desktop, 64 px mobile).
+
+_Source:_ OWNER 2026-12-10 ("components good, composition doesn't work"); [landing-pricing-v3](../projects/lucracalda/landing-pricing-v3.md); extends [UI-24](ui-craft.md), [ANT-3](anti-slop-audit.md)
+
+### UI-37 Two-plan pricing: the recommended plan dominates, the alternative is quiet, and rows still align
+
+Give the recommended plan more width (7/12 vs 5/12), the dark surface, the larger price, the shadow and the filled CTA. The alternative gets the canvas, a border, no shadow and an outline button. Fix the head height and the price box height (bottom-aligned) on both cards so the feature rows line up across them. Any value comparison next to the price must use honest arithmetic on a sample the page already showed.
+
+_Source:_ [landing-pricing-v3](../projects/lucracalda/landing-pricing-v3.md); extends [ANT-8](anti-slop-audit.md)
