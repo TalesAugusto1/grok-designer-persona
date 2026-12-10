@@ -102,3 +102,10 @@ Craft rules promoted into principles (keep dating new feedback here; extend the 
 - **Asked for:** real layouts with the real app UI on a phone as the hero, local generation on gnome-castle, brand system v4.2, test only. Done in [ads-v2-test](ads-v2-test/NOTES.md); rule promoted as [BRA-15](../../principles/brand-logo.md).
 - Waiting: Tales's pick among A/B/C.
 
+
+## 2026-12-10 (Tales, direct): landing benefícios + planos
+
+- v3 premium: "currently this whole composition looks generic and ai made".
+- Grid references (Hedgerow, Furrow, Atelier, Ribbon, Studio, Dose, Hairline): **rejected** — "all them are too much grid/squared, we need something more organic and human like".
+- Organic references: **picked Gumroad pricing only** ("the only acceptable one"). Direction drawn and **approved** ("perfect!"), rebuilt in OpenPaper as `· v4 gumroad`. Notes: projects/lucracalda/landing-pricing-v4-gumroad.md.
+- Circle scribble around the price skipped on purpose (2026-12-06 rejection still stands).

@@ -225,3 +225,9 @@ _Source:_ OWNER 2026-12-10 ("components good, composition doesn't work"); [landi
 Give the recommended plan more width (7/12 vs 5/12), the dark surface, the larger price, the shadow and the filled CTA. The alternative gets the canvas, a border, no shadow and an outline button. Fix the head height and the price box height (bottom-aligned) on both cards so the feature rows line up across them. Any value comparison next to the price must use honest arithmetic on a sample the page already showed.
 
 _Source:_ [landing-pricing-v3](../projects/lucracalda/landing-pricing-v3.md); extends [ANT-8](anti-slop-audit.md)
+
+### UI-38 Consumer marketing: organic and human over grids of boxes
+
+For consumer and brand-led marketing sections (LucraCalda landing), avoid layouts that read as a grid of squared boxes: editorial splits, tier cards, icon tiles, card walls. Prefer one huge statement or number as the hero of the section, sentences instead of feature grids, and hand-drawn objects from the audience's world (receipt, Zap bubble, brigadeiros, whisk, piping bag) placed loosely and slightly tilted, with one consistent stroke and flat brand fills. Pricing can drop tier cards entirely: one big price, the free plan as a single sentence with its own small CTA. Never redraw a mark the owner already rejected (the circle scribble around a word). For LucraCalda this supersedes the card layout in [UI-37](ui-craft.md) on the landing; UI-37 still applies to in-app plan screens.
+
+_Source:_ OWNER 2026-12-10 ("too much grid/squared, we need something more organic and human like"; picked Gumroad pricing; approved v4 "perfect!"); [landing-pricing-v4-gumroad](../projects/lucracalda/landing-pricing-v4-gumroad.md); extends [UI-36](ui-craft.md), [ANT-3](anti-slop-audit.md)
