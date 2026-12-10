@@ -116,3 +116,4 @@ Craft rules promoted into principles (keep dating new feedback here; extend the 
 - Wallpaper: "background icons should still be here, don't undo them". **Tales wants the background icon wallpaper kept on LucraCalda landing; never remove it.**
 - Soft clearings behind the main copy on the paper sections, like the cleared space behind the hero headline.
 - Calda top: "this creamy line can move, like slow repeating waves".
+- 2026-12-10 CTA: "same green color, but enhance this section now" (closing emerald card under the calda drips). Kept emerald #157347 exactly; card now hand-cut, bigger headline, receipt sticker, chunky paper button, "3 receitas grátis, sem cartão." See landing-pricing-v4-gumroad.md.
