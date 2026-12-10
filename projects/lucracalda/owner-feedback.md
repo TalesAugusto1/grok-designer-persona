@@ -109,3 +109,10 @@ Craft rules promoted into principles (keep dating new feedback here; extend the 
 - Grid references (Hedgerow, Furrow, Atelier, Ribbon, Studio, Dose, Hairline): **rejected** — "all them are too much grid/squared, we need something more organic and human like".
 - Organic references: **picked Gumroad pricing only** ("the only acceptable one"). Direction drawn and **approved** ("perfect!"), rebuilt in OpenPaper as `· v4 gumroad`. Notes: projects/lucracalda/landing-pricing-v4-gumroad.md.
 - Circle scribble around the price skipped on purpose (2026-12-06 rejection still stands).
+
+## 2026-12-10 (Tales, via parent): landing v4 gumroad follow-ups
+- Idle: "i just feel we are missing idle animations, while the screen has no interaction, something small yet significative".
+- Lonely icons: "i also would like a up/down slow animation for the lonely icons and so, slow".
+- Wallpaper: "background icons should still be here, don't undo them". **Tales wants the background icon wallpaper kept on LucraCalda landing; never remove it.**
+- Soft clearings behind the main copy on the paper sections, like the cleared space behind the hero headline.
+- Calda top: "this creamy line can move, like slow repeating waves".

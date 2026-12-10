@@ -42,3 +42,26 @@ Approved by Tales on 2026-12-10 ("perfect!"), then rebuilt in OpenPaper.
 - Rule: each loop is created paused and armed only after its element's entrance; one manager plays it only while armed + on screen + tab visible. Transform/opacity only. Reduced motion: none.
 - Recordings re-cut with ~4.3s untouched idle on the hero and ~4.5s on pricing: `animated/recording/desktop.mp4` (37.7s), `mobile.mp4` (31.6s); previous cuts kept as `desktop-v1.mp4`, `mobile-v1.mp4`.
 - OpenPaper: "Idle · enquanto ninguém mexe" section appended to note frame 9JO-0 (frame height 1300 → 1900 so it fits). Backup `C:\Users\tales\.openpaper\backups\20261210-185415-designer\`.
+
+### Lonely icons float (owner 2026-12-10: "i also would like a up/down slow animation for the lonely icons and so, slow")
+- Every standalone doodle or small icon that isn't attached to a card sits in a wrapper `.floaty` that carries the absolute position and a slow vertical float (y, sine.inOut, yoyo). The doodle inside keeps its own breathe/sway/twinkle, so the transforms never fight.
+- Big doodles (brigadeiros, whisks, piping bag): 6–10px full travel. Small icons (sparkles, nav/footer logo whisk, CTA stickers): 3–5px. Period 5–9s, seeded random period and phase per element.
+- Not floated: button arrows, the ✓, the brigadeiro in the mobile recipe card, the six-brigadeiro note, the price tag, the dotted connector arrows.
+- Same manager: after the entrance, paused offscreen and on a hidden tab, none under reduced motion. Measured over 10s: desktop big doodles 6.6–9.5px, small 3–5px.
+
+### Icon wallpaper restored (owner 2026-12-10: "background icons should still be here, don't undo them")
+- **Owner feedback: Tales wants the background icon wallpaper kept on LucraCalda landing; never remove it.**
+- Prototype: the paper sections use the approved v4.2 icon wall `animated/icon-wall/paper.svg` (549×366 tile, same file as the code's `public/icon-wall/paper.svg`) under a paper veil (#FAF7F2 70%, blur 2px). The hero uses the landing outline wall `icon-wall/tile-white.svg` (440×880, opacity .55, left-fade mask as in `src/styles/icon-wall.css`). Static; it scrolls with the page.
+- OpenPaper: page-level wall + veil on both v4 artboards (desktop 8ZW-0/8ZX-0, mobile 978-0/979-0) unhidden at their original opacity; hero outline walls 8ZZ-0/97B-0 were already visible. Their original height (2150/3199) is shorter than the v4 artboards (4180/4488). Backup `C:\Users\tales\.openpaper\backups\20261210-190609-designer\`.
+
+### Soft clearings behind the main copy (owner screenshot 2026-12-10)
+- Like the cleared space behind the hero headline, the wallpaper fades out behind the main copy: "Feito para quem vive de doce"; "Você conta o que gastou. A gente mostra quanto cobrar." + subline; "E o cardápio sai pronto para o Zap…"; pricing headings + price block.
+- Each clearing is a soft ellipse (radial paper gradient centre → transparent, blur 10px) behind the text and above the wall. The pattern stays at the edges and in the gaps; no hard rectangles. `placeClears()` in the prototype measures each block and places the ellipse; on resize it re-places.
+- OpenPaper: ellipses 9MQ-0/9MR-0/9MS-0 (desktop benefits) and 9MU-0/9MV-0/9MW-0 (mobile benefits) at index 0 of the section; pricing 9MT-0 (desktop) and 9MX-0 (mobile) placed after the calda SVG and coloured paper 90% so they read as a soft lighter glow on the peach. Exports `op/op-desktop-clear3.png`, `op/op-mobile-clear3.png`. Backup `C:\Users\tales\.openpaper\backups\20261210-191632-designer\`.
+
+### Calda creamy top edge · travelling wave (owner 2026-12-10: "this creamy line can move, like slow repeating waves")
+- The old 14s undulation was too subtle. Replaced by a slow, clearly visible travelling wave: the ink stroke (`.f-top`) and the fill (`.f-fill`) are in one `<g class="wave">`, so they move together.
+- Tileable path y = A·sin(2πx/λ) + 0.28·A·sin(4πx/λ + 1.3), drawn from −λ to W + 2λ. The group translates x 0 → −λ, linear, repeat −1, 12s per loop. One wavelength per loop means no seam (frames one λ apart are pixel-identical on desktop; on mobile the only diff is the floating brigadeiro doodle).
+- Desktop λ 520px, A 13px (≈43px/s). Mobile λ 300px, A 8px (≈25px/s). Same idle manager: paused offscreen and on a hidden tab; no tween under reduced motion.
+- Recordings: new hold on the top edge of the calda (`wave-pricing`, ≈5.6s) before the pricing idle hold. Current cuts `animated/recording/desktop.mp4` (51.8s) and `mobile.mp4` (45.8s) include float, wallpaper, clearings and wave; earlier cuts kept as `*-v1`, `*-v2` (idle) and `*-v3` (float + wallpaper, 19:11).
+- OpenPaper: rows "Ícones soltos · flutuar", "Papel de parede de ícones", "Clareiras suaves" and "Topo cremoso da calda · onda" appended to note frame 9JO-0 (height 1900 → 2240). Backup `C:\Users\tales\.openpaper\backups\20261210-192855-designer\`.
