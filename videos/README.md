@@ -10,3 +10,4 @@ One note per video: script, claims checked against official sources, takeaways, 
 | [kobi-explains-GYfdEJm8BWY.md](kobi-explains-GYfdEJm8BWY.md) | Kobi Explains: Small details that make an app feel expensive | 2026-12-10 |
 
 Owner rule (Tales, 2026-12-06): no paid usage of anything; 21st.dev is for browsing inspiration only; nothing is installed into LucraCalda or onto his machines without his OK.
+- [maxcarrau-tiktok-7717408281802837266](maxcarrau-tiktok-7717408281802837266.md): 20 simulated phones test idea, UI-41

@@ -243,3 +243,9 @@ _Source:_ [videos/kobi-explains-GYfdEJm8BWY.md](../videos/kobi-explains-GYfdEJm8
 For quick, low-risk, reversible changes (edit an ingredient price inline, toggle, rename, reorder), show the new state on the tap instead of waiting for the server. If the request fails, restore the previous state and say what happened next to the item, so the rollback is never silent. Don't use it for payments, deletes with consequences, or anything where a wrong "done" misleads; those wait for the server and follow [UI-6](ui-craft.md) / [UI-35](ui-craft.md). LucraCalda is on Solid 1.9, which has no built-in optimistic primitive, so this is a spec for Dev, not a one-line API.
 
 _Source:_ [videos/kobi-explains-GYfdEJm8BWY.md](../videos/kobi-explains-GYfdEJm8BWY.md) (tip 5); extends [UI-20](ui-craft.md)
+
+### UI-41 Review screens on a stress matrix, not one phone
+
+Visual review of a screen covers at least: the smallest common phone (320–375 px wide, iPhone SE class), system text at 200% (Android font scale / iOS largest Dynamic Type), and the longest realistic strings (long recipe and ingredient names, R$ 1.234,56 values). Check that nothing clips, overlaps, truncates money or pushes the primary action off screen; text should wrap or reflow, never shrink below the scale. Every screenshot set for a LucraCalda PR includes these three variants alongside the default 390 px frame.
+
+_Source:_ [videos/maxcarrau-tiktok-7717408281802837266.md](../videos/maxcarrau-tiktok-7717408281802837266.md); extends [UI-39](ui-craft.md)
