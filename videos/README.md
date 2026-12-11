@@ -11,3 +11,4 @@ One note per video: script, claims checked against official sources, takeaways, 
 
 Owner rule (Tales, 2026-12-06): no paid usage of anything; 21st.dev is for browsing inspiration only; nothing is installed into LucraCalda or onto his machines without his OK.
 - [maxcarrau-tiktok-7717408281802837266](maxcarrau-tiktok-7717408281802837266.md): 20 simulated phones test idea, UI-41
+- [videos/jake-austin-zkQnxQDga6U.md](jake-austin-zkQnxQDga6U.md): 6 "Claude animation codes" = explainer styles; BRA-16 numbered-beat explainer Reels

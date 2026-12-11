@@ -94,3 +94,9 @@ For ads and social posts, never ask an image model to compose the scene (phone, 
 
 _Source:_ [LucraCalda ads v2 test](../projects/lucracalda/ads-v2-test/NOTES.md) (2026-12-09; v1 SDXL scene ignored the phone and boxes and left no text space). Extends BRA-10 and BRA-11.
 
+
+### BRA-16 Explainer Reels/Stories: a question, then numbered beats, in the brand's own drawn style
+
+For a short explainer (Instagram Reel/Story, landing loop), open with the viewer's question as a small title ("Quanto cobrar por um brigadeiro?"), then tell it in 3–5 beats with one short numbered caption per beat ("1. Some os ingredientes"), changing the visual with each caption. Pick the format that fits the story: minimal motion graphics for "how it works", a hand-drawn explainer for the handmade brand feel, an exploded breakdown for "what makes up the price", or a chart that builds bar by bar and ends on one highlighted takeaway. Draw it in the brand's own objects, type and colours (LucraCalda: paper canvas, 3px ink stroke, confeitaria objects, Fraunces + Plus Jakarta Sans), never generic 3D, stick figures or stock motion-graphics looks. Prompt-shorthand "animation codes" for AI chat tools are only style labels: use them, if at all, to draft a storyboard, and compose the final frames yourself (BRA-15). Keep beat timing readable (caption on screen long enough to read), follow the motion rules for entrances and reduced motion, and use only real product facts and honest numbers.
+
+_Source:_ [videos/jake-austin-zkQnxQDga6U.md](../videos/jake-austin-zkQnxQDga6U.md) (2026-12-11); extends BRA-15, [MOT-21](motion.md)

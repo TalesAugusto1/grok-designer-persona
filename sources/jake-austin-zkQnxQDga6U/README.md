@@ -1,0 +1,8 @@
+# Source: Jake Austin | AI & ChatGPT, "Comment "EXPLAINER" and I'll send you the full list of Claude animation codes"
+
+- URL: https://youtube.com/shorts/zkQnxQDga6U
+- Channel: "Jake Austin | Al & ChatGPT" (as written on YouTube). Upload date: 2026-12-11 (YouTube metadata, UTC). Length: 48 s.
+- Captured 2026-12-11 with yt-dlp (TubeAlfred not used). Files: `description.txt` (empty on YouTube), `transcript.en.vtt` (auto-captions), `transcript.en.txt` (plain).
+- On-screen material checked from keyframes (not committed, video only): each "code" is typed into the Claude desktop app (Free plan, Sonnet 5.5 shown) as plain prompt text, and the result plays in an artifact window. Demos: `/ZachDFilms` "What if the Moon disappeared?" (3D Earth with debris, captions "1. Tides shrink", "2. Nights get darker", "3. Earth's tilt wobbles"); `/minimalgraphics` "How does Wi-Fi work?" (router, laptop, phone, radio-wave arcs, "1. The router sends radio waves"); `/stickfigure` "How does compound interest?" (hand-drawn stick figure with a jar of coins, "Year 20", "$6,727"); `/breakdown` AirPods Pro exploded view with part labels (Foam, Skin, Sensor Chip); `/maproute` New York to Boston (dark 3D map, animated route); `/graph` "Grocery spending, January to April" (bars grow one by one, "↓ $110 less a month"). Near the end a PDF "Claude Animation Codes" lists the same six with the same one-line descriptions. The "full list" is gated behind a comment.
+- Spelling: auto-captions say "/sackdfilms"; the on-screen prompt and PDF say "/ZachDFilms".
+- Analysis and verdict: [../../videos/jake-austin-zkQnxQDga6U.md](../../videos/jake-austin-zkQnxQDga6U.md).
