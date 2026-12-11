@@ -1,0 +1,9 @@
+Title: Small details that make an app feel expensive
+Channel: Kobi Explains
+Upload date: 20261211
+Duration: 66s
+
+How to make your app feel expensive with 5 small UI details.
+Small CSS and API patterns that turn AI prototypes into polished products.
+Which detail do you notice first? Tell me in the comments.
+#webdev #frontend #uidesign #codingtips

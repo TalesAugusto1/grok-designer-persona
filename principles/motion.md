@@ -141,3 +141,9 @@ _Source:_ [landing-pricing-v4-gumroad](../projects/lucracalda/landing-pricing-v4
 When a screen should not sit fully static, add a few ambient loops that belong to the object (a phone floating, a tag swinging from its string, paper fluttering, brigadeiros bobbing one at a time, a highlight stepping down a list). Keep them low amplitude (≤2° rotation, ≤8px travel) with periods of 3–8s, and give each element its own period and phase (seeded) so nothing pulses in sync. Start each loop only after that element's entrance finishes, and never let it fight the entrance on the same property. Put all loops under one manager that plays a loop only when it is armed, its element is in view, and the tab is visible. Use transform and opacity only. Reduced motion: no idle loops. Don't add new UI (e.g. typing dots) just to have something move.
 
 _Source:_ [landing-pricing-v4-gumroad](../projects/lucracalda/landing-pricing-v4-gumroad.md); extends [MOT-22](motion.md), [MOT-11](motion.md)
+
+### MOT-24 Shared-element view transitions between related screens
+
+When a person opens an item from a list (recipe row → recipe page, plan card → checkout), a short View Transition that morphs the shared element (title, price, thumbnail) keeps the place in context instead of a hard cut. Keep it short (≤300 ms, ease-out) and morph only the shared element, not the whole page. It is progressive enhancement: browsers without support just cut. Turn it off under `prefers-reduced-motion`. Don't add it to frequent navigation ([MOT-1](motion.md)).
+
+_Source:_ [videos/kobi-explains-GYfdEJm8BWY.md](../videos/kobi-explains-GYfdEJm8BWY.md) (tip 4); extends [MOT-2](motion.md), [MOT-21](motion.md)

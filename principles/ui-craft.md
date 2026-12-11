@@ -30,15 +30,15 @@ _Source:_ ANTI §3
 
 ### UI-5 At most two type families
 
-At most two type families; sentence case; no negative tracking on small text; numbers use `tabular-nums` and one format.
+At most two type families; sentence case; no negative tracking on small text; numbers use `tabular-nums` and one format. Apply tabular figures to every number that changes in place (counters, count-ups, live totals, timers), so digits keep their width and the layout doesn't jiggle.
 
-_Source:_ ANTI §3
+_Source:_ ANTI §3; [videos/kobi-explains-GYfdEJm8BWY.md](../videos/kobi-explains-GYfdEJm8BWY.md) (tip 3)
 
 ### UI-6 Every control has rest, hover, press, focus, disabled and loading states
 
-Every control has rest, hover, press, focus, disabled and loading states; loading never jumps layout (button keeps its width); `:focus-visible` is instant.
+Every control has rest, hover, press, focus, disabled and loading states; loading never jumps layout (button keeps its width); `:focus-visible` is instant. A money or irreversible action (Assinar Pro, save, send) locks on the first tap and ignores repeats until the request settles; the server must also treat a repeated request as the same one (idempotency key), because a disabled button alone doesn't stop a double charge.
 
-_Source:_ ANTI §3; EMIL "Buttons must feel responsive"
+_Source:_ ANTI §3; EMIL "Buttons must feel responsive"; [videos/kobi-explains-GYfdEJm8BWY.md](../videos/kobi-explains-GYfdEJm8BWY.md) (tip 1)
 
 ### UI-7 Buttons: transform: scale(0.97) on :active, about 160ms
 
@@ -231,3 +231,15 @@ _Source:_ [landing-pricing-v3](../projects/lucracalda/landing-pricing-v3.md); ex
 For consumer and brand-led marketing sections (LucraCalda landing), avoid layouts that read as a grid of squared boxes: editorial splits, tier cards, icon tiles, card walls. Prefer one huge statement or number as the hero of the section, sentences instead of feature grids, and hand-drawn objects from the audience's world (receipt, Zap bubble, brigadeiros, whisk, piping bag) placed loosely and slightly tilted, with one consistent stroke and flat brand fills. Pricing can drop tier cards entirely: one big price, the free plan as a single sentence with its own small CTA. Never redraw a mark the owner already rejected (the circle scribble around a word). For LucraCalda this supersedes the card layout in [UI-37](ui-craft.md) on the landing; UI-37 still applies to in-app plan screens.
 
 _Source:_ OWNER 2026-12-10 ("too much grid/squared, we need something more organic and human like"; picked Gumroad pricing; approved v4 "perfect!"); [landing-pricing-v4-gumroad](../projects/lucracalda/landing-pricing-v4-gumroad.md); extends [UI-36](ui-craft.md), [ANT-3](anti-slop-audit.md)
+
+### UI-39 Balanced headlines, pretty paragraphs: no orphan words
+
+Headlines and short display text (up to about 4 lines) get `text-wrap: balance` so lines come out even. Paragraphs, leads and card descriptions get `text-wrap: pretty` to avoid a single word on the last line. Don't balance long body text. `balance` is safe everywhere current; `pretty` is ignored by Firefox, so treat it as an enhancement and still check headlines at mobile widths, where Fraunces draws wider than in design tools.
+
+_Source:_ [videos/kobi-explains-GYfdEJm8BWY.md](../videos/kobi-explains-GYfdEJm8BWY.md) (tip 2)
+
+### UI-40 Optimistic updates only for low-risk, reversible actions, with a visible rollback
+
+For quick, low-risk, reversible changes (edit an ingredient price inline, toggle, rename, reorder), show the new state on the tap instead of waiting for the server. If the request fails, restore the previous state and say what happened next to the item, so the rollback is never silent. Don't use it for payments, deletes with consequences, or anything where a wrong "done" misleads; those wait for the server and follow [UI-6](ui-craft.md) / [UI-35](ui-craft.md). LucraCalda is on Solid 1.9, which has no built-in optimistic primitive, so this is a spec for Dev, not a one-line API.
+
+_Source:_ [videos/kobi-explains-GYfdEJm8BWY.md](../videos/kobi-explains-GYfdEJm8BWY.md) (tip 5); extends [UI-20](ui-craft.md)

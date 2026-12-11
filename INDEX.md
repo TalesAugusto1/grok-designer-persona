@@ -59,6 +59,7 @@ Generated listing of every curated file (third-party `sources/` are listed by fo
 - [videos/betterstack-J1RYxganY20.md](videos/betterstack-J1RYxganY20.md) — Better Stack: "Impeccable Kills AI Design Slop"
 - [videos/insiderforce-0JZtdAtJiyk.md](videos/insiderforce-0JZtdAtJiyk.md) — InsiderForce: "Top 3 Claude Code Skills for Non-Designers"
 - [videos/nick-automates-4IYe3bZytgs.md](videos/nick-automates-4IYe3bZytgs.md) — Nick Automates: "The 5 Best Free Claude Design Plugins for 10x Better AI Designs in Claude Code"
+- [videos/kobi-explains-GYfdEJm8BWY.md](videos/kobi-explains-GYfdEJm8BWY.md) — Kobi Explains: "Small details that make an app feel expensive"
 
 ## sources/ (third-party snapshots, see [ATTRIBUTION.md](ATTRIBUTION.md))
 
