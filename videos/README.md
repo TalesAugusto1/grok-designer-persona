@@ -12,3 +12,6 @@ One note per video: script, claims checked against official sources, takeaways, 
 Owner rule (Tales, 2026-12-06): no paid usage of anything; 21st.dev is for browsing inspiration only; nothing is installed into LucraCalda or onto his machines without his OK.
 - [maxcarrau-tiktok-7717408281802837266](maxcarrau-tiktok-7717408281802837266.md): 20 simulated phones test idea, UI-41
 - [videos/jake-austin-zkQnxQDga6U.md](jake-austin-zkQnxQDga6U.md): 6 "Claude animation codes" = explainer styles; BRA-16 numbered-beat explainer Reels
+- [charles-liu-_RPqazVE9H0.md](charles-liu-_RPqazVE9H0.md): 20 high-craft transitions AI won't do unless you ask; MOT-25
+- [charles-liu-M4wg2qUXmu8.md](charles-liu-M4wg2qUXmu8.md): 17 design polish tips; UI-42 pre-publish polish checklist
+- [charles-liu-ag5ziGt4NR8.md](charles-liu-ag5ziGt4NR8.md): 7 design resource sites; added to reference-sites

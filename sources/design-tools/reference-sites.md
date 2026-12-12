@@ -14,6 +14,13 @@ Curated bookmarks (7 Dec 2026, America/Sao_Paulo) for **inspiration and pattern 
 | **Pinterest** | https://www.pinterest.com/ | Mood boards, illustration, color and texture references. |
 | **Dribbble** | https://dribbble.com/ | UI shots, branding, component polish. |
 | **Subframe** | https://www.subframe.com/ | Design-to-code sections and themes (design + build in one tool). |
+| **Arcoty.pe** | https://arcoty.pe/ | Font inspiration by use case and vibe. Browsing only; LucraCalda type is locked. |
+| **ScreensDesign** | https://screensdesign.com/ | Mobile app screen inspiration, onboarding flows. |
+| **Iconly** | https://iconly.design/ | Icon sets for apps and games. Style reference only; check licence before downloading. |
+| **Bencho** | https://bencho.dev/ | Code for polished interactive UI components. Micro-interaction ideas; check stack fit (Solid). |
+| **Collect UI** | https://collectui.com/ | UI inspiration catalogue: footers, 404 pages, interactions. |
+| **MotionSites** | https://motionsites.ai/ | UI interactions; described as "premium", so browse only, nothing paid without Tales's OK. |
+| **Inspora** | https://inspora.design/ | Design inspiration from designers across social media. |
 
 ## How Designer should use this list
 
@@ -22,4 +29,4 @@ Curated bookmarks (7 Dec 2026, America/Sao_Paulo) for **inspiration and pattern 
 3. **Pair with motion skills:** DOM/SVG/marketing motion → [skills/animations/gsap-core/SKILL.md](../../skills/animations/gsap-core/SKILL.md) and siblings; 3D hero or product visualization from a reference image → [skills/animations/img2threejs/SKILL.md](../../skills/animations/img2threejs/SKILL.md).
 4. **Anti-slop:** After borrowing an idea, run the Unslop signs checklist in [NOTES.md](NOTES.md) before delivery.
 
-Provenance: bookmark list from Tales / Atriom Flameo (screenshot 7 Dec 2026). URLs verified reachable on this date; products may rename or move.
+Provenance: bookmark list from Tales / Atriom Flameo (screenshot 7 Dec 2026). Arcoty.pe, ScreensDesign, Iconly, Bencho, Collect UI, MotionSites and Inspora were added 12 Dec 2026 from the Charles Liu Short shared by Tales ([videos/charles-liu-ag5ziGt4NR8.md](../../videos/charles-liu-ag5ziGt4NR8.md)); all seven returned HTTP 200 that day, pricing and licences not checked. URLs verified reachable on this date; products may rename or move.

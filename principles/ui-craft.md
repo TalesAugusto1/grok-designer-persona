@@ -30,9 +30,9 @@ _Source:_ ANTI §3
 
 ### UI-5 At most two type families
 
-At most two type families; sentence case; no negative tracking on small text; numbers use `tabular-nums` and one format. Apply tabular figures to every number that changes in place (counters, count-ups, live totals, timers), so digits keep their width and the layout doesn't jiggle.
+At most two type families; sentence case; no negative tracking on small text; numbers use `tabular-nums` and one format. Apply tabular figures to every number that changes in place (counters, count-ups, live totals, timers), so digits keep their width and the layout doesn't jiggle. Small text is never set in a thin weight (300 or lighter): thin strokes vanish at small sizes.
 
-_Source:_ ANTI §3; [videos/kobi-explains-GYfdEJm8BWY.md](../videos/kobi-explains-GYfdEJm8BWY.md) (tip 3)
+_Source:_ ANTI §3; [videos/kobi-explains-GYfdEJm8BWY.md](../videos/kobi-explains-GYfdEJm8BWY.md) (tip 3); [videos/charles-liu-M4wg2qUXmu8.md](../videos/charles-liu-M4wg2qUXmu8.md) (tip 13)
 
 ### UI-6 Every control has rest, hover, press, focus, disabled and loading states
 
@@ -246,6 +246,21 @@ _Source:_ [videos/kobi-explains-GYfdEJm8BWY.md](../videos/kobi-explains-GYfdEJm8
 
 ### UI-41 Review screens on a stress matrix, not one phone
 
-Visual review of a screen covers at least: the smallest common phone (320–375 px wide, iPhone SE class), system text at 200% (Android font scale / iOS largest Dynamic Type), and the longest realistic strings (long recipe and ingredient names, R$ 1.234,56 values). Check that nothing clips, overlaps, truncates money or pushes the primary action off screen; text should wrap or reflow, never shrink below the scale. Every screenshot set for a LucraCalda PR includes these three variants alongside the default 390 px frame.
+Visual review of a screen covers at least: the smallest common phone (320–375 px wide, iPhone SE class), system text at 200% (Android font scale / iOS largest Dynamic Type), and the longest realistic strings (long recipe and ingredient names, R$ 1.234,56 values). Check that nothing clips, overlaps, truncates money or pushes the primary action off screen; text should wrap or reflow, never shrink below the scale. Every screenshot set for a LucraCalda PR includes these three variants alongside the default 390 px frame. Also check that the page never scrolls sideways (it otherwise wiggles on phones) and that button labels stay on one line at 320–360 px.
 
-_Source:_ [videos/maxcarrau-tiktok-7717408281802837266.md](../videos/maxcarrau-tiktok-7717408281802837266.md); extends [UI-39](ui-craft.md)
+_Source:_ [videos/maxcarrau-tiktok-7717408281802837266.md](../videos/maxcarrau-tiktok-7717408281802837266.md); extends [UI-39](ui-craft.md); [videos/charles-liu-M4wg2qUXmu8.md](../videos/charles-liu-M4wg2qUXmu8.md) (tips 5 and 12)
+
+### UI-42 Pre-publish polish checklist: alignment edges, hue, shadows, fades, svh, share preview
+
+Before a screen or page is called finished, run this last pass:
+- **Alignment edges:** line elements up on shared left edges; one stray edge is what looks off. Count the distinct edges in a column and merge them.
+- **One hue per ramp:** all shades of a neutral or tint share the same hue; mixed cool and warm grays are a common AI tell. LucraCalda's neutrals stay warm (espresso/paper family).
+- **Tint shadows on colour:** a shadow on a coloured surface takes a darker tint of that surface, not neutral gray, which looks dirty.
+- **Eased fades:** a fade or gradient mask to transparent uses eased stops; a straight linear fade leaves a visible hard line.
+- **Fade overlaps as a group:** overlapping elements (avatar stacks, stacked chips) fade as one group, otherwise fading each one reveals the overlaps.
+- **Highlights stick out:** an active-row highlight or marker extends slightly past the text instead of pushing the text sideways.
+- **Full-height sections in svh:** use `100svh` (small viewport height), not `100vh`, so mobile browser bars hiding and showing don't make the page jump.
+- **Share preview:** public pages get a title, description, meta tags and a preview image, because that is what Google and shared links (WhatsApp, group chats) show.
+- Also: button labels on one line and no sideways scroll ([UI-41](ui-craft.md)), no thin small text ([UI-5](ui-craft.md)), keep the focus ring ([A11Y-6](accessibility.md)), urgency in words not only red ([A11Y-9](accessibility.md)), tokens only ([UI-3](ui-craft.md)).
+
+_Source:_ [videos/charles-liu-M4wg2qUXmu8.md](../videos/charles-liu-M4wg2qUXmu8.md) (tips 1, 2, 4, 6, 8, 9, 15, 16)

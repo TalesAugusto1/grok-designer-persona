@@ -42,9 +42,9 @@ _Source:_ NOTES (Hairline rule 8); ANTI §5
 
 ### MOT-7 Animate only transform and opacity
 
-Animate only `transform` and `opacity`; never width, height, top, left, padding, margin; never `transition: all`.
+Animate only `transform` and `opacity`; never width, height, top, left, padding, margin; never `transition: all`. Keep motion smooth, 24 fps or better; below that it looks choppy, which is one more reason to stay on `transform`/`opacity` (compositor) and to check on a low-end phone.
 
-_Source:_ EMIL "Performance Rules"; ANTI §4
+_Source:_ EMIL "Performance Rules"; ANTI §4; [videos/charles-liu-M4wg2qUXmu8.md](../videos/charles-liu-M4wg2qUXmu8.md) (tip 3)
 
 ### MOT-8 Use CSS transitions (not keyframes) for interruptible, rapidly triggered UI
 
@@ -147,3 +147,9 @@ _Source:_ [landing-pricing-v4-gumroad](../projects/lucracalda/landing-pricing-v4
 When a person opens an item from a list (recipe row → recipe page, plan card → checkout), a short View Transition that morphs the shared element (title, price, thumbnail) keeps the place in context instead of a hard cut. Keep it short (≤300 ms, ease-out) and morph only the shared element, not the whole page. It is progressive enhancement: browsers without support just cut. Turn it off under `prefers-reduced-motion`. Don't add it to frequent navigation ([MOT-1](motion.md)).
 
 _Source:_ [videos/kobi-explains-GYfdEJm8BWY.md](../videos/kobi-explains-GYfdEJm8BWY.md) (tip 4); extends [MOT-2](motion.md), [MOT-21](motion.md)
+
+### MOT-25 Name the micro-transition; pick from a catalogue that fits the product
+
+AI tools and generic prompts rarely add crafted micro-transitions unless asked by name. When specifying motion, name the transition and the detail that makes it read well, for example: number pop-in with staggered digits; text state swap with a soft blur; icon swap with scale and blur; success check or checkbox check drawing itself; error shake with a smaller last shake; input clear with a dissolve; skeleton loader that reveals with a blurred cross-fade; dropdown that grows from its trigger; toast that leaves faster than it arrives. Choose only what fits the product: for LucraCalda, calm feedback on price, save, error and loading; skip gooey, decorative shimmer, confetti on frequent actions, and 3D tilt inside the app. Hover-only effects stay pointer-gated ([MOT-19](motion.md)), and frequency rules still apply ([MOT-1](motion.md)).
+
+_Source:_ [videos/charles-liu-_RPqazVE9H0.md](../videos/charles-liu-_RPqazVE9H0.md); extends [MOT-2](motion.md)
