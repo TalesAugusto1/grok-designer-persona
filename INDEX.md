@@ -64,6 +64,7 @@ Generated listing of every curated file (third-party `sources/` are listed by fo
 - [videos/charles-liu-_RPqazVE9H0.md](videos/charles-liu-_RPqazVE9H0.md) — Charles Liu: "20 high craft transitions AI won't do unless you ask"
 - [videos/charles-liu-M4wg2qUXmu8.md](videos/charles-liu-M4wg2qUXmu8.md) — Charles Liu: "How many of these does your site already do?" (17 design polish tips)
 - [videos/charles-liu-ag5ziGt4NR8.md](videos/charles-liu-ag5ziGt4NR8.md) — Charles Liu: "Designing with AI? Save this" (7 design resource sites)
+- [videos/griffin-wooldridge-PQucl9LBAQ8.md](videos/griffin-wooldridge-PQucl9LBAQ8.md) — Griffin Wooldridge: "9 UI animation libraries designers should know"
 
 ## sources/ (third-party snapshots, see [ATTRIBUTION.md](ATTRIBUTION.md))
 
@@ -76,6 +77,7 @@ Deep trees are on disk but excluded from the graph via [`.graphifyignore`](.grap
 - `sources/nick-automates-4IYe3bZytgs`
 - `sources/rian-dutra`
 - `sources/charles-liu-M4wg2qUXmu8`, `sources/charles-liu-_RPqazVE9H0`, `sources/charles-liu-ag5ziGt4NR8`
+- `sources/griffin-wooldridge-PQucl9LBAQ8`
 
 ## Root
 

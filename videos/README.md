@@ -15,3 +15,4 @@ Owner rule (Tales, 2026-12-06): no paid usage of anything; 21st.dev is for brows
 - [charles-liu-_RPqazVE9H0.md](charles-liu-_RPqazVE9H0.md): 20 high-craft transitions AI won't do unless you ask; MOT-25
 - [charles-liu-M4wg2qUXmu8.md](charles-liu-M4wg2qUXmu8.md): 17 design polish tips; UI-42 pre-publish polish checklist
 - [charles-liu-ag5ziGt4NR8.md](charles-liu-ag5ziGt4NR8.md): 7 design resource sites; added to reference-sites
+- [griffin-wooldridge-PQucl9LBAQ8.md](griffin-wooldridge-PQucl9LBAQ8.md): 9 UI animation libraries; added to reference-sites

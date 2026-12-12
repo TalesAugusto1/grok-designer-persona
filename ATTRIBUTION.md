@@ -15,6 +15,7 @@ Everything under `sources/` is third-party reference material copied as text sna
 | Impeccable | Paul Bakaus, https://github.com/pbakaus/impeccable | Apache-2.0 (see `NOTICE.md` there for third-party parts; the browser extension and fonts are not copied here) | `sources/new-short-insiderforce/impeccable/` |
 | Video transcripts | Auto-captions of YouTube Shorts by Nick Automates, InsiderForce and Better Stack | Quoted for study; video not stored | `sources/nick-automates-4IYe3bZytgs/`, `sources/new-short-insiderforce/captions/`, `sources/betterstack-J1RYxganY20/` |
 | Video transcripts (Charles Liu) | Auto-captions of three YouTube Shorts by Charles Liu (@charles.unemployed), shared by Tales 2026-12-12 | Quoted for study; video not stored | `sources/charles-liu-M4wg2qUXmu8/`, `sources/charles-liu-_RPqazVE9H0/`, `sources/charles-liu-ag5ziGt4NR8/` |
+| Video transcript (Griffin Wooldridge) | Auto-captions of a YouTube Short by Griffin Wooldridge (@griffinwdesigns), shared by Tales 2026-12-12 | Quoted for study; video not stored | `sources/griffin-wooldridge-PQucl9LBAQ8/` |
 | GSAP agent skills | GreenSock / GSAP (official skill pack) | MIT | `skills/animations/gsap-*`; index in `skills/animations/gsap-motion/` |
 | img2threejs | img2threejs project, https://github.com/img2threejs/img2 | Apache-2.0 | `skills/animations/img2threejs/` |
 | Reference bookmarks | Public sites (Aceternity, Stitch, 21st.dev, Framer, Uiverse, Awwwards, Mobbin, Pinterest, Dribbble, Subframe) | Browse only; each site has its own terms | `sources/design-tools/reference-sites.md` |
