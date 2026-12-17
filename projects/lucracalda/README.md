@@ -14,4 +14,5 @@ Status (2026-12-06): v4 approved and handed to Dev; logo direction B "Preço cir
 
 - [landing-pricing-v2.md](landing-pricing-v2.md): 2026-12-10 landing benefícios + planos v2 proposal (em-breve handling, aligned plan rows).
 - [landing-pricing-v3.md](landing-pricing-v3.md): 2026-12-10 v3 premium recomposition: one moment per section, R$ 3,80 thread, Pro dominant, motion spec.
+- [cream-transition.md](cream-transition.md): 2026-12-16 issue #99 cream-fill upward page transition landing to /signup (spec for Dev).
 - [og-image.md](og-image.md): 2026-12-16 Open Graph / WhatsApp 1200×630 share image; canonical icon Option B (whisk-in-droplet).
