@@ -1,6 +1,6 @@
 # LucraCalda · price block info as tags (direction, 2026-12-18)
 
-Status: **direction only**, waiting for Tales's go-ahead before polish. Renders: `/workspace/team/design/planos-price-block/` on the box.
+Status: **v3 approved by Tales** (2026-12-18, "perfect! pass it for me please!"). Implementation handoff spec: /workspace/team/design/planos-price-block/spec.md (box). Renders: `/workspace/team/design/planos-price-block/` on the box.
 
 ## Owner feedback
 - 2026-12-18 (Tales, desktop): the two raw lines under the price ("No anual, R$ 149/ano (≈ R$ 12,42/mês, economize ~38%)." and "Contas novas ganham 7 dias de teste do Pro, sem cartão e sem cobrança.") made the block "ugly as fuck". He asked whether the info is needed and, if it is, to blend it into the old UI, "as an tag on the price or something", instead of raw text.
@@ -47,3 +47,9 @@ Renders: /workspace/team/design/planos-price-block/v3/ (v1 and v2 kept), plus to
 - Mobile polish: in Anual the square "R$ 149/ano · cobrado 1x por ano" now sits beside the "/mês" tag (right of it, slightly tilted), not at the right edge next to the toggle. Desktop square unchanged.
 - Implementation note: the badge is a span inside .toggle, so it inherited the segment rule ".toggle span{min-width:76px;padding:9px 16px}" and first rendered 77px wide, covering "Anual". Scope the badge rule to .toggle .save and reset min-width/padding when building it.
 - Copy unchanged from v2.
+
+## v3 · approved (2026-12-18, 16:15)
+- Tales approved v3: "perfect! pass it for me please!".
+- Handoff spec for Dev and Money Maker: /workspace/team/design/planos-price-block/spec.md (box). Renders: /workspace/team/design/planos-price-block/v3/.
+- Polish check at other desktop widths: 1280 is fine at scale 1 (square clear of the cupcake, about 89px from the right edge). From 1024 to about 1160 the desktop layout already cuts the /mês tag and brigadeiro note on live main, and the square would be cut too. Spec fix: from 1024 to 1199 scale only the price cluster, from 0.80 at 1024 up to 1.0 at 1200. Check renders are in v3/checks/.
+- The two raw #146 lines are not in 3674acc but are on current origin/main (803c06f); the spec says to remove them.
