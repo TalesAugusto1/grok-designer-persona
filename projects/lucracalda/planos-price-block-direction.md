@@ -23,3 +23,15 @@ Status: **direction only**, waiting for Tales's go-ahead before polish. Renders:
 ## Open for polish
 - Desktop: the price group shifts 44px left so the wider second tag clears the edge. Check 1024–1280.
 - Whether the second tag should swap content with a short fade when the toggle changes (transform/opacity only, reduced motion static).
+
+## v2 · owner feedback (2026-12-18, 16:00)
+- Tales on v1: "i didn't like the visual polution of these 2 elements, maybe /ano could be a square on top right instead of another tag stacking under the month tag, evaluate with the whole skills you have". The two stacked hanging tags ("/mês" + the annual tag) read as clutter.
+
+## v2 · revision (direction, awaiting go-ahead)
+Renders: `/workspace/team/design/planos-price-block/v2/` (v1 kept alongside).
+- Second hanging tag removed. Only the single "/mês" tag stays, in its original place. The desktop price group is centred again (the v1 44px left shift is undone).
+- Toggle: a small "−38%" pill inside the Anual segment. It is emerald #157347 on emerald-soft #E3EFE7 while Mensal is selected (contrast 4.97:1). When Anual is selected the segment is espresso, so the pill switches to peach #F8CC94 with espresso text (12.3:1). Quiet, no outline.
+- Anual only: a small square cream sticker (#FFF8F1, 3px espresso stroke, 3/4 ink offset shadow, +6° tilt) at the top-right of the big price, clear of the digits and of the "/mês" tag. It reads "R$ 149/ano" with a tiny second line "cobrado 1x por ano", kept because the big number shows the monthly equivalent (12,42). On mobile (390) there is no room to the right of "12,42", so the sticker sits just above the price's top-right corner, to the right of the toggle.
+- Mensal: nothing extra near the price.
+- Trial chip "7 dias grátis" and microcopy unchanged.
+- Anti-slop check: one tag, one small pill, one sticker only in Anual. No new colours outside the tokens, two type families.
