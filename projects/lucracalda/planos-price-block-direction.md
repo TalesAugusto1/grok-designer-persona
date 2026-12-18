@@ -53,3 +53,11 @@ Renders: /workspace/team/design/planos-price-block/v3/ (v1 and v2 kept), plus to
 - Handoff spec for Dev and Money Maker: /workspace/team/design/planos-price-block/spec.md (box). Renders: /workspace/team/design/planos-price-block/v3/.
 - Polish check at other desktop widths: 1280 is fine at scale 1 (square clear of the cupcake, about 89px from the right edge). From 1024 to about 1160 the desktop layout already cuts the /mês tag and brigadeiro note on live main, and the square would be cut too. Spec fix: from 1024 to 1199 scale only the price cluster, from 0.80 at 1024 up to 1.0 at 1200. Check renders are in v3/checks/.
 - The two raw #146 lines are not in 3674acc but are on current origin/main (803c06f); the spec says to remove them.
+
+## v3 · OpenPaper digital twin updated (2026-12-18, 16:25)
+- Tales said yes to updating the OpenPaper twin. File "LucraCalda — Digital Twin", edited through the live MCP (backup: C:\Users\tales\.openpaper\backups\20261218-161801-designer-price-block\).
+- The twin had no raw #146 lines. The old "Pague com cartão ou saldo Mercado Pago" line became the two-line trial/payment microcopy.
+- Desktop "Landing · Desktop · v4 gumroad" › "Planos · v4 gumroad (calda)": toggle 161×42 at 28px under the headline, −38% corner badge, "7 dias grátis" chip on the CTA; price and everything below moved down 65px, lower block +24px for the second microcopy line. Mobile "Landing · Mobile · v4 gumroad" › "Planos · v4 gumroad (calda)": same, +44px; mobile microcopy 14px, broken as the mock (3 lines).
+- Anual states are separate artboards: "Planos · estado Anual" (page 01 · Landing, right of Motion · v4 gumroad) and "Planos · estado Anual · Mobile" (page 06 · Mobile, right of the mobile v4 gumroad).
+- Lesson: in the sticker, "R$ 149/ano" wraps as "R$" / "149/ano" in the mock. Set the line break explicitly in OpenPaper, otherwise it breaks as "R$ 149/an" / "o".
+- Exports: /workspace/team/design/planos-price-block/openpaper/ (box).
