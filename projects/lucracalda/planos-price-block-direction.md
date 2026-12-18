@@ -61,3 +61,9 @@ Renders: /workspace/team/design/planos-price-block/v3/ (v1 and v2 kept), plus to
 - Anual states are separate artboards: "Planos · estado Anual" (page 01 · Landing, right of Motion · v4 gumroad) and "Planos · estado Anual · Mobile" (page 06 · Mobile, right of the mobile v4 gumroad).
 - Lesson: in the sticker, "R$ 149/ano" wraps as "R$" / "149/ano" in the mock. Set the line break explicitly in OpenPaper, otherwise it breaks as "R$ 149/an" / "o".
 - Exports: /workspace/team/design/planos-price-block/openpaper/ (box).
+
+## Anual square copy fix · owner feedback (2026-12-18, 16:32)
+- Tales on the Anual state: "isn't that wrong? /mes /ano?" Next to the big "R$ 12,42" with the "/mês" tag, the square "R$ 149/ano · cobrado 1x por ano" read as a second, conflicting price unit.
+- Fix: the square now says **"R$ 149"** (Fraunces, big) over **"no ano"** (small). No "/ano" anywhere in the square. I compared it with "1x de / R$ 149 / no ano": that one is busier and shrinks the amount on mobile, so I kept the two-line version. Size, tilt and position are unchanged.
+- Applied to OpenPaper "Planos · estado Anual" and "Planos · estado Anual · Mobile" (backup: C:\Users\tales\.openpaper\backups\20261218-163224-designer-anual-sticker-copy\), to v3/mock.html (anual renders and contact sheet re-rendered), and to spec.md section 2.4.
+- Rule: when a price sticker sits next to a price shown per month, describe the billing ("R$ 149 no ano") instead of repeating a unit ("/ano").
