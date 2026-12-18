@@ -35,3 +35,15 @@ Renders: `/workspace/team/design/planos-price-block/v2/` (v1 kept alongside).
 - Mensal: nothing extra near the price.
 - Trial chip "7 dias grátis" and microcopy unchanged.
 - Anti-slop check: one tag, one small pill, one sticker only in Anual. No new colours outside the tokens, two type families.
+
+## v3 · owner feedback (2026-12-18, 16:12)
+- Tales on v2: "now we need to fit better this -38% so it don't ocupy the pill space". The "−38%" pill inside the Anual segment took up the segment's space: Anual was much wider than Mensal, and the pill dominated the segment.
+
+## v3 · revision (direction, awaiting go-ahead)
+Renders: /workspace/team/design/planos-price-block/v3/ (v1 and v2 kept), plus toggle-zoom.png (3x crops of the toggle, desktop and mobile, both states).
+- The pill is gone from inside the Anual segment. "−38%" is now a tiny notification-style badge on the top-right corner of the toggle, overlapping the toggle's outer edge: 10.5px/800 text, 18px tall, about 40px wide, −4° tilt, peach #F8CC94 with espresso #1C120E text in both states (contrast 12.3:1).
+- Mensal and Anual segments are equal again (77/76px), and the toggle is back to its main size (161×42px, white pill, 4px padding).
+- The badge is not clipped: it sits inside the section frame, 17px (desktop) and 8px (mobile) below the headline. It does not touch the "R$ 149/ano" square in Anual.
+- Mobile polish: in Anual the square "R$ 149/ano · cobrado 1x por ano" now sits beside the "/mês" tag (right of it, slightly tilted), not at the right edge next to the toggle. Desktop square unchanged.
+- Implementation note: the badge is a span inside .toggle, so it inherited the segment rule ".toggle span{min-width:76px;padding:9px 16px}" and first rendered 77px wide, covering "Anual". Scope the badge rule to .toggle .save and reset min-width/padding when building it.
+- Copy unchanged from v2.
