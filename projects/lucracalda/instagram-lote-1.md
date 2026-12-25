@@ -16,3 +16,11 @@
 ## Open
 - Free plan says 2 receitas (landing) vs 3 (handbook). Needs confirmation.
 - The art shows v2 screens, which are not in production yet.
+
+## Stories revision (2026-12-25, after contact-sheet review)
+The feed posts were approved; the 5 story frames looked unfinished (small type, empty lower half on 04a, 04d, 04e). Rebuilt at full-screen scale: headlines 100–124 px, supporting text 44 px or more, logo from 250 px, content ending around 1670 px.
+- 04a: "Você manda assim:" now leads into a drawn WhatsApp chat where the reply is a guessed price ("brigadeiro 3 / caixa depende / brownie uns 6 acho / te falo certinho dps"), with the footer "Preço de cabeça, sem a caixa e sem a sua hora." The stray dash is gone.
+- 04b: renamed to 04b-stories-tabela.png. Phone screen went from 440 to 752 px (frame 792 px), from the 3x v2 render, cropped just below the WhatsApp chat with a rounded bottom.
+- 04c: larger price card (prices 96 px) reaching near 1670 px.
+- 04d: poll placeholder at real sticker size (940 px wide, question 68 px, options 64 px). The publishing note stays in NOTES.md.
+- 04e: 124 px headline, benefit recap (7 dias grátis no Pro, sem cartão para começar, grátis para 2 receitas), larger button.
