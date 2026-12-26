@@ -162,3 +162,9 @@ Craft rules promoted into principles (keep dating new feedback here; extend the 
 - Learning: after an OpenPaper push, export and compare with the box render. The mobile tab bar did not paint until it was set to position:absolute; bottom:0 with display:flex and flex:1 items.
 - Learning: on 390 empty, keep quick-add chips and the illustrated empty state above the sticky summary bar.
 - Free plan is 2 recipes: fixed 73 text nodes and removed 27 third bar segments across the OpenPaper file, excluding onboarding artboards.
+
+## 2026-12-25 · Nova receita v2 follow-up (Money Maker answers)
+- Fixed costs now come from her #215 onboarding answers: R$ 1.200/mês ÷ 400 un/mês = R$ 3,00/un. Example rebalanced: custo R$ 5,35, lucro R$ 3,32, preço R$ 8,67/un, iFood R$ 10,84, lote custo R$ 160,50, lucro R$ 99,60. Line: "Custos fixos: R$ 3,00/un · das suas respostas do início, dá para mudar em Conta". Flag: R$ 8,67 per brigadeiro is high for a shop price.
+- Free-plan recipe lists show at most 2 cards; Recipes · Desktop/Mobile cut to 2, generic "Receita 2" renamed "Brownie de doce de leite".
+- Learning: OpenPaper write_html mode "replace" replaces the target artboard and gives it a new id. Afterwards rename the new board and re-apply any manual style fixes (mobile tab bar pin). Use insert-children into the existing board when ids must stay stable.
+- Learning: adding a breakdown row can push the note under a sticky ticket out of an 800px frame; re-check the bottom edge after content changes.
