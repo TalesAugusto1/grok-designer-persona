@@ -127,3 +127,11 @@ Craft rules promoted into principles (keep dating new feedback here; extend the 
 - **Decision:** Picked and polished **Direction 1 (*Cartão de Ateliê*)** because Direction 2 read closer to a dark-mode app UI card while Direction 1 reads as printed luxury patisserie stationery (`UI-1`, `UI-2`, `UI-3`, `UI-4`, `UI-5`, `UI-8`, `BRA-5`, `BRA-6`, `BRA-11`, `BRA-13`). Pure CSS/SVG, zero AI imagery, §5.2 overflow rules verified on 60-char business name + 9 long items.
 - **Deliverables:** `/workspace/team/design/post-auth-v2/menu-image/b-v2/` (4 PNGs + HTML sources, `before-after.png`, `notes.md`, `directions/`).
 - **OpenPaper ("LucraCalda — Digital Twin", page `03 · App`):** Added alongside untouched old B (`F94-0`..`F97-0`) at `y=2100`: `MWB-0` (4:5), `MZX-0` (9:16), `N3J-0` (4:5 long), `N7Z-0` (9:16 long).
+
+## 2026-12-25 (review feedback): Menu B v2 fix round
+
+- **Direction accepted** ("the direction is good"), with two fixes before shipping.
+- **Glyph bug:** "WhatsApp" in the Fraunces italic subtitle rendered as "WħatsApp". Rule: on Fraunces italic strings, turn off discretionary/historical ligatures and contextual alternates (`font-variant-ligatures: common-ligatures; font-feature-settings: "dlig" 0, "hlig" 0, "calt" 0, "ss01" 0`, plus `"WONK" 0`) and check every italic string at full size.
+- **Airy story layout:** `flex: 1` rows on a short 6-item list in 9:16 read empty, not luxurious. Rule: cap the row pitch (here 104px at 1080 wide) and spend the freed space on purpose: larger header (crest, title) and a list block with balanced space above and below, closed by a small ornament. The long-names 9:16 stays as it was.
+- **Dot leaders** must be visible but quiet: 1.7px dots at 62% peach, 11px pitch. 1px dots at 38% were too faint to read.
+- **OpenPaper:** updated `MWB-0`, `MZX-0`, `N3J-0`, `N7Z-0` in place. They now sit at `y=0` (moved by another job earlier). Backup `menu-b-v2-fix-20261225-205904`.
