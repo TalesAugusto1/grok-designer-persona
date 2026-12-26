@@ -145,3 +145,12 @@ Craft rules promoted into principles (keep dating new feedback here; extend the 
   3. **Menu F (*Cartão do Zap*):** Warm LucraCalda conversation-card language (no fake WhatsApp chrome, no WhatsApp logo): `Hoje · Cardápio atualizado` pill, incoming greeting bubble with Emerald whisk avatar, forwarded-style white menu card with 6px Emerald accent bar + soft Emerald unit-price pills + geometric double-check, and an outgoing-style reply-prompt sticker bubble.
 - **OpenPaper lesson:** When inserting `position: absolute` badges via `write_html` into OpenPaper, attach them to the root canvas frame (which preserves `relative`) rather than a nested flex child, because OpenPaper resolves absolute `top/left` against the root canvas when nested frames lose `position: relative`.
 - **Outputs:** `/workspace/team/design/post-auth-v2/menu-image/playful/` (12 PNGs + HTMLs + `build-playful.mjs` + `contact-sheet.png` + `notes.md`). OpenPaper page `03 · App`: `NZZ-0`, `O2V-0`, `O5V-0`, `O9U-0` (D); `ODT-0`, `OHG-0`, `OL3-0`, `OPE-0` (E); `OTP-0`, `OWT-0`, `OZX-0`, `P44-0` (F). Backup: `menu-playful-20261225-211439`.
+
+
+## 2026-12-25 (review): Playful menu 9:16 dead space
+
+- E judged excellent; 4:5 versions good. Regular 9:16 of D and F had dead space.
+- D 9:16: larger one-line title, larger doodle stickers beside the title, taller row cards (~152px), lower doodles beside the house note. Pill-to-header gap ~68px; note-to-footer gap under 120px.
+- F 9:16: date pill near y=216, extra incoming bubble, taller rows (142px), reply sticker plus second outgoing bubble "Quero 1 caixa com 6" without emoji.
+- E 9:16 checked and left as is: the vertical gaps are balanced, and taller tags only added empty space inside each tag.
+- Rule: on a story frame, do not center a short list inside leftover space. Grow the header and the rows, and place a closing element near the footer so the frame is filled on purpose.
