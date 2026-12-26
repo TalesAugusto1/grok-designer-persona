@@ -154,3 +154,11 @@ Craft rules promoted into principles (keep dating new feedback here; extend the 
 - F 9:16: date pill near y=216, extra incoming bubble, taller rows (142px), reply sticker plus second outgoing bubble "Quero 1 caixa com 6" without emoji.
 - E 9:16 checked and left as is: the vertical gaps are balanced, and taller tags only added empty space inside each tag.
 - Rule: on a story frame, do not center a short list inside leftover space. Grow the header and the rows, and place a closing element near the footer so the frame is filled on purpose.
+
+## 2026-12-25 · Nova receita v2
+- Owner critique: "can be better, more microanimations, more design, more visual that belongs to LucraCalda, less AI lookalike".
+- Answer: notebook form (O doce / Ingredientes / Embalagem e gás) + sticky espresso live price ticket with "Para onde vai cada real"; doodle empty state; chip ingredient rows with quick-add; CSS motion spec. Files: /workspace/team/design/nova-receita-v2/.
+- Learning: when pushing HTML to OpenPaper, inline the authored CSS rules (not computed styles) and resolve var() to literal values; custom properties like --scroll must be substituted.
+- Learning: after an OpenPaper push, export and compare with the box render. The mobile tab bar did not paint until it was set to position:absolute; bottom:0 with display:flex and flex:1 items.
+- Learning: on 390 empty, keep quick-add chips and the illustrated empty state above the sticky summary bar.
+- Free plan is 2 recipes: fixed 73 text nodes and removed 27 third bar segments across the OpenPaper file, excluding onboarding artboards.
