@@ -12,3 +12,11 @@
 6. **Conta & Pro (Planos Price Block v3):** Single-line `R$ 12,42` with tilted `/mês` and `R$ 149 no ano` stickers, `• 7 dias grátis` CTA badge, `Gerenciar no Mercado Pago` hidden during free trial, and dedicated Danger Zone card for `Excluir minha conta`.
 7. **QA loop:** All 46 findings from QA's first-time walkthrough mapped 1-to-1 in `/workspace/team/design/post-auth-v2/decisions.md`.
 8. **Menu Image v2 (#209):** Tabela & Zap Pro shares the menu as a PNG from fixed templates A Papel, B Cartão Espresso and C Etiqueta, at 1080×1350 and 1080×1920, with long-name stress variants. Overflow rules: max 8 items on 4:5 and 12 on 9:16, names wrap to up to 3 lines, and there are regular and dense type steps. The UI covers the preview with template picker and ratio switch, a calm Pro gate with Price Block v3, the mobile share sheet, the desktop Download PNG fallback, and a success toast. Details are in `/workspace/team/design/post-auth-v2/spec.md` §5.
+
+## MM-74 menu image export spec (2026-12-29, Designer)
+- Dev-ready spec: `/workspace/team/design/post-auth-v2/menu-image/spec-mm74.md`, UI mockups in `menu-image/mm74/`.
+- Templates are the approved set: B v2 Cartão de Ateliê (premium, default) + D Adesivos & Rabiscos, E Etiqueta de Preço, F Cartão do Zap. A/B/C superseded.
+- Texto | Imagem switch under the h1 only when the table is filled. Preview left, controls right on desktop (same columns as Texto). Mobile: Compartilhar imagem via Web Share file share, fallback download; desktop Baixar PNG.
+- Overflow: 9 items per image (proven by the long-name renders); 10+ split into evenly filled pages with a "1 de 2" footer marker. Never drop items; the old "+ K doces" rule is dropped.
+- Free gate: preview of her own items (max 2), Price Block v3 with Mensal default, CTA "Ver planos do Pro →" to /dashboard/planos. Only image export is Pro; text table stays free.
+- Price columns and footer note follow the selected formats and box/kit sizes.

@@ -15,3 +15,11 @@
 - **Approved Price Block v3:** Reused `BillingIntervalToggle` with `−38%` peach sticker, Fraunces `R$ 12,42` / `R$ 19,90`, tilted `/mês` and square `R$ 149 no ano` stickers (no `/ano` anywhere), Carmim CTA with `• 7 dias grátis` chip, and exact two-line microcopy. Scaled only `.price-cluster` to `0.80` at 1024–1199px (`UI-9`, `UI-7`, `UI-11`).
 - **Subordinate payment selector:** Replaced competing full-width payment pills with a quiet 2-option segmented radio tray (`Cartão ou MP — Renova sozinho` | `Pix — Pagamento único`).
 - **v2 taxonomy:** Replaced `"Cardápio para o Zap"` with `"Tabela de preços para o WhatsApp"`.
+
+## MM-73 spec refresh (2026-12-29, Designer)
+- Dev-ready spec: `/workspace/team/design/planos-v2/spec-mm73.md`, mockups in `/workspace/team/design/planos-v2/mm73/`.
+- Kept the Dec 25 v2 direction. Applied Tales's later decisions: Mensal default; no payment tray on public /planos for any auth state (tray stays only on /dashboard/planos checkout).
+- Fixes found in the refresh: mobile FAQ said "R$ 149 por ano" (now "no ano"); dialog footer said "Pro Anual" in Mensal (now follows the interval); the 390 dialog clipped table rows (card needs height auto).
+- Logged-in public /planos: header "Assinar", "Criar conta grátis" line hidden, CTAs go to /dashboard/planos. While auth loads, CTAs do not navigate.
+- #239 checkout error stays as shipped on /dashboard/planos.
+- Measured on mockups: 1280×720, 1024×720, 1440×900 fit with no scroll; 390 CTA bottom ≈626–636px.
